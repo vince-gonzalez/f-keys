@@ -1,21 +1,406 @@
 {
   "cloudflare": {
+    "bots_24h": {
+      "AI Assistant": 53,
+      "AI Crawler": 1429,
+      "AI Search": 60,
+      "Advertising & Marketing": 5,
+      "Feed Fetcher": 3,
+      "Monitoring & Analytics": 2,
+      "Page Preview": 30,
+      "Search Engine Crawler": 1059,
+      "Search Engine Optimization": 558,
+      "Security": 11,
+      "Unverified": 21817
+    },
+    "bots_error": null,
     "days": 7,
-    "error": "skipped: no CF_API_TOKEN",
-    "sites": [],
+    "error": null,
+    "sites": [
+      {
+        "days_returned": 7,
+        "page_views": 22113,
+        "requests": 45372,
+        "site": "5best2buy.com",
+        "threats": 32,
+        "top_countries": [
+          {
+            "country": "US",
+            "pct": 64.5,
+            "requests": 29272
+          },
+          {
+            "country": "BE",
+            "pct": 4.4,
+            "requests": 1991
+          },
+          {
+            "country": "RU",
+            "pct": 3.8,
+            "requests": 1738
+          },
+          {
+            "country": "BR",
+            "pct": 2.9,
+            "requests": 1338
+          },
+          {
+            "country": "NL",
+            "pct": 2.6,
+            "requests": 1199
+          }
+        ],
+        "uniques": 7881
+      },
+      {
+        "days_returned": 7,
+        "page_views": 7951,
+        "requests": 90372,
+        "site": "f-keys.com",
+        "threats": 29,
+        "top_countries": [
+          {
+            "country": "US",
+            "pct": 37.3,
+            "requests": 33729
+          },
+          {
+            "country": "HK",
+            "pct": 9.9,
+            "requests": 8953
+          },
+          {
+            "country": "IT",
+            "pct": 8.5,
+            "requests": 7723
+          },
+          {
+            "country": "ES",
+            "pct": 7.9,
+            "requests": 7159
+          },
+          {
+            "country": "IN",
+            "pct": 7.7,
+            "requests": 6977
+          }
+        ],
+        "uniques": 2668
+      },
+      {
+        "days_returned": 7,
+        "page_views": 2925,
+        "requests": 21510,
+        "site": "opticquiz.com",
+        "threats": 55,
+        "top_countries": [
+          {
+            "country": "US",
+            "pct": 33.1,
+            "requests": 7124
+          },
+          {
+            "country": "MX",
+            "pct": 9.2,
+            "requests": 1973
+          },
+          {
+            "country": "FR",
+            "pct": 8.9,
+            "requests": 1919
+          },
+          {
+            "country": "NL",
+            "pct": 6.4,
+            "requests": 1376
+          },
+          {
+            "country": "IN",
+            "pct": 4.6,
+            "requests": 997
+          }
+        ],
+        "uniques": 2151
+      },
+      {
+        "days_returned": 7,
+        "page_views": 1501,
+        "requests": 16390,
+        "site": "poticas.com",
+        "threats": 30,
+        "top_countries": [
+          {
+            "country": "US",
+            "pct": 36.9,
+            "requests": 6053
+          },
+          {
+            "country": "NL",
+            "pct": 7.7,
+            "requests": 1268
+          },
+          {
+            "country": "SG",
+            "pct": 7.0,
+            "requests": 1153
+          },
+          {
+            "country": "BR",
+            "pct": 6.4,
+            "requests": 1045
+          },
+          {
+            "country": "HK",
+            "pct": 5.1,
+            "requests": 844
+          }
+        ],
+        "uniques": 1693
+      },
+      {
+        "days_returned": 7,
+        "page_views": 643,
+        "requests": 11168,
+        "site": "trailer-load.com",
+        "threats": 21,
+        "top_countries": [
+          {
+            "country": "US",
+            "pct": 44.7,
+            "requests": 4990
+          },
+          {
+            "country": "CA",
+            "pct": 12.2,
+            "requests": 1364
+          },
+          {
+            "country": "CH",
+            "pct": 6.0,
+            "requests": 671
+          },
+          {
+            "country": "BR",
+            "pct": 5.0,
+            "requests": 560
+          },
+          {
+            "country": "DE",
+            "pct": 3.9,
+            "requests": 441
+          }
+        ],
+        "uniques": 1201
+      },
+      {
+        "days_returned": 7,
+        "page_views": 322,
+        "requests": 25429,
+        "site": "zengine.org",
+        "threats": 20,
+        "top_countries": [
+          {
+            "country": "US",
+            "pct": 39.9,
+            "requests": 10144
+          },
+          {
+            "country": "MX",
+            "pct": 7.3,
+            "requests": 1866
+          },
+          {
+            "country": "IT",
+            "pct": 6.0,
+            "requests": 1519
+          },
+          {
+            "country": "PL",
+            "pct": 5.6,
+            "requests": 1412
+          },
+          {
+            "country": "CH",
+            "pct": 5.0,
+            "requests": 1259
+          }
+        ],
+        "uniques": 1154
+      },
+      {
+        "days_returned": 7,
+        "page_views": 584,
+        "requests": 18706,
+        "site": "tipstreams.com",
+        "threats": 40,
+        "top_countries": [
+          {
+            "country": "US",
+            "pct": 35.1,
+            "requests": 6568
+          },
+          {
+            "country": "FR",
+            "pct": 23.7,
+            "requests": 4430
+          },
+          {
+            "country": "CA",
+            "pct": 5.0,
+            "requests": 940
+          },
+          {
+            "country": "MX",
+            "pct": 5.0,
+            "requests": 929
+          },
+          {
+            "country": "BR",
+            "pct": 4.3,
+            "requests": 800
+          }
+        ],
+        "uniques": 859
+      },
+      {
+        "days_returned": 7,
+        "page_views": 592,
+        "requests": 6835,
+        "site": "dogefundme.com",
+        "threats": 13,
+        "top_countries": [
+          {
+            "country": "US",
+            "pct": 36.2,
+            "requests": 2477
+          },
+          {
+            "country": "FR",
+            "pct": 20.6,
+            "requests": 1408
+          },
+          {
+            "country": "CN",
+            "pct": 13.4,
+            "requests": 913
+          },
+          {
+            "country": "MY",
+            "pct": 6.2,
+            "requests": 421
+          },
+          {
+            "country": "PL",
+            "pct": 4.4,
+            "requests": 303
+          }
+        ],
+        "uniques": 628
+      },
+      {
+        "days_returned": 7,
+        "page_views": 320,
+        "requests": 9047,
+        "site": "sympolar.com",
+        "threats": 26,
+        "top_countries": [
+          {
+            "country": "SG",
+            "pct": 21.2,
+            "requests": 1918
+          },
+          {
+            "country": "US",
+            "pct": 17.4,
+            "requests": 1577
+          },
+          {
+            "country": "CH",
+            "pct": 11.0,
+            "requests": 994
+          },
+          {
+            "country": "PL",
+            "pct": 5.9,
+            "requests": 537
+          },
+          {
+            "country": "BE",
+            "pct": 5.7,
+            "requests": 513
+          }
+        ],
+        "uniques": 623
+      },
+      {
+        "days_returned": 7,
+        "page_views": 230,
+        "requests": 7596,
+        "site": "epistemend.org",
+        "threats": 25,
+        "top_countries": [
+          {
+            "country": "US",
+            "pct": 31.3,
+            "requests": 2381
+          },
+          {
+            "country": "SG",
+            "pct": 21.6,
+            "requests": 1638
+          },
+          {
+            "country": "IT",
+            "pct": 4.6,
+            "requests": 348
+          },
+          {
+            "country": "ES",
+            "pct": 4.6,
+            "requests": 346
+          },
+          {
+            "country": "CH",
+            "pct": 4.5,
+            "requests": 343
+          }
+        ],
+        "uniques": 588
+      },
+      {
+        "days_returned": 7,
+        "page_views": 0,
+        "requests": 93,
+        "site": "goy-slop.org",
+        "threats": 0,
+        "top_countries": [
+          {
+            "country": "RU",
+            "pct": 100.0,
+            "requests": 93
+          }
+        ],
+        "uniques": 7
+      }
+    ],
     "totals": {
-      "page_views": null,
-      "uniques": null
+      "page_views": 37181,
+      "threats": 291,
+      "uniques": 19453
+    },
+    "window": {
+      "since": "2026-08-14",
+      "until": "2026-08-20"
     }
   },
-  "date": "2026-08-20",
-  "generated_at": "2026-08-20 12:49 UTC",
+  "date": "2026-08-21",
+  "generated_at": "2026-08-21 01:40 UTC",
   "github": [
     {
       "archived": false,
       "forks": 0,
       "open_issues": 0,
-      "pushed_at": "2026-08-20T09:55:36Z",
+      "pushed_at": "2026-08-21T00:14:51Z",
       "repo": "f-keys",
       "stars": 1
     },
@@ -23,7 +408,7 @@
       "archived": false,
       "forks": 0,
       "open_issues": 0,
-      "pushed_at": "2026-08-13T06:47:24Z",
+      "pushed_at": "2026-08-20T16:23:47Z",
       "repo": "gonzalgo",
       "stars": 2
     },
@@ -31,7 +416,7 @@
       "archived": false,
       "forks": 0,
       "open_issues": 0,
-      "pushed_at": "2026-08-20T11:25:18Z",
+      "pushed_at": "2026-08-20T22:34:01Z",
       "repo": "opticquiz.com",
       "stars": 1
     },
@@ -39,7 +424,7 @@
       "archived": false,
       "forks": 0,
       "open_issues": 0,
-      "pushed_at": "2026-08-13T14:52:41Z",
+      "pushed_at": "2026-08-20T16:22:52Z",
       "repo": "tip-widget",
       "stars": 1
     },
@@ -47,7 +432,7 @@
       "archived": false,
       "forks": 0,
       "open_issues": 0,
-      "pushed_at": "2026-08-18T16:30:06Z",
+      "pushed_at": "2026-08-20T16:22:59Z",
       "repo": "poticas",
       "stars": 1
     },
@@ -55,7 +440,7 @@
       "archived": false,
       "forks": 0,
       "open_issues": 0,
-      "pushed_at": "2026-08-19T08:11:43Z",
+      "pushed_at": "2026-08-20T16:25:56Z",
       "repo": "5best2buy.com",
       "stars": 1
     },
@@ -63,7 +448,7 @@
       "archived": false,
       "forks": 0,
       "open_issues": 1,
-      "pushed_at": "2026-08-20T01:20:57Z",
+      "pushed_at": "2026-08-20T16:25:57Z",
       "repo": "trailer-load.com",
       "stars": 1
     },
@@ -71,7 +456,7 @@
       "archived": false,
       "forks": 0,
       "open_issues": 0,
-      "pushed_at": "2026-08-18T16:30:11Z",
+      "pushed_at": "2026-08-20T23:36:53Z",
       "repo": "tipstreams.com",
       "stars": 1
     },
@@ -79,7 +464,7 @@
       "archived": false,
       "forks": 0,
       "open_issues": 0,
-      "pushed_at": "2026-08-18T16:30:08Z",
+      "pushed_at": "2026-08-20T16:22:45Z",
       "repo": "prompt-game",
       "stars": 1
     },
@@ -87,7 +472,7 @@
       "archived": false,
       "forks": 0,
       "open_issues": 0,
-      "pushed_at": "2026-08-18T16:32:02Z",
+      "pushed_at": "2026-08-20T16:22:50Z",
       "repo": "daisupop",
       "stars": 1
     },
@@ -95,7 +480,7 @@
       "archived": false,
       "forks": 0,
       "open_issues": 0,
-      "pushed_at": "2026-08-20T11:37:56Z",
+      "pushed_at": "2026-08-20T16:24:17Z",
       "repo": "qv",
       "stars": 1
     },
@@ -103,7 +488,7 @@
       "archived": false,
       "forks": 0,
       "open_issues": 0,
-      "pushed_at": "2026-08-18T16:35:31Z",
+      "pushed_at": "2026-08-20T16:25:58Z",
       "repo": "fytecraft.com",
       "stars": 0
     },
@@ -111,7 +496,7 @@
       "archived": false,
       "forks": 0,
       "open_issues": 0,
-      "pushed_at": "2026-08-18T16:35:24Z",
+      "pushed_at": "2026-08-20T16:22:56Z",
       "repo": "modulign.org",
       "stars": 1
     },
@@ -119,7 +504,7 @@
       "archived": false,
       "forks": 0,
       "open_issues": 0,
-      "pushed_at": "2025-08-30T22:59:38Z",
+      "pushed_at": "2026-08-20T16:22:47Z",
       "repo": "Moonbeam-NerdMiner",
       "stars": 2
     }
@@ -153,54 +538,78 @@
   ],
   "pypi": [
     {
-      "all_time": 888,
-      "daily": null,
-      "error": "HTTP 429",
-      "monthly": null,
+      "all_time": 895,
+      "daily": 7,
+      "error": null,
+      "monthly": 895,
       "package": "gonzalgo",
-      "weekly": null
+      "weekly": 59
     },
     {
       "all_time": 384,
       "daily": 0,
       "error": null,
-      "monthly": 152,
+      "monthly": 148,
       "package": "opticquiz-cvd",
-      "weekly": 8
+      "weekly": 7
+    },
+    {
+      "all_time": 148,
+      "daily": 26,
+      "error": null,
+      "monthly": 148,
+      "package": "moonbeam-miner",
+      "weekly": 148
+    },
+    {
+      "all_time": 186,
+      "daily": 86,
+      "error": null,
+      "monthly": 186,
+      "package": "plumhud",
+      "weekly": 186
+    },
+    {
+      "all_time": 100,
+      "daily": 100,
+      "error": null,
+      "monthly": 100,
+      "package": "keyj",
+      "weekly": 100
     }
   ],
   "redacted": "GitHub repo traffic is owner-only and lives in the private KPI repo, not here.",
   "summary": {
     "github_stars": 15,
     "npm_weekly": 343,
-    "package_weekly": 351,
-    "page_views_7d": null,
+    "package_weekly": 843,
+    "page_views_7d": 37181,
     "properties_total": 11,
     "properties_up": 11,
-    "pypi_weekly": 8,
-    "visitors_7d": null,
+    "pypi_weekly": 500,
+    "visitors_7d": 19453,
     "zenodo_downloads": 363,
     "zenodo_records": 35,
-    "zenodo_views": 916
+    "zenodo_views": 920
   },
   "uptime": [
     {
       "error": null,
-      "ms": 172,
+      "ms": 270,
       "name": "f-keys.com",
       "up": true,
       "url": "https://f-keys.com"
     },
     {
       "error": null,
-      "ms": 548,
+      "ms": 201,
       "name": "opticquiz.com",
       "up": true,
       "url": "https://opticquiz.com"
     },
     {
       "error": null,
-      "ms": 164,
+      "ms": 391,
       "name": "poticas.com",
       "up": true,
       "url": "https://poticas.com"
@@ -214,49 +623,49 @@
     },
     {
       "error": null,
-      "ms": 175,
+      "ms": 447,
       "name": "trailer-load.com",
       "up": true,
       "url": "https://trailer-load.com"
     },
     {
       "error": null,
-      "ms": 201,
+      "ms": 455,
       "name": "tipstreams.com",
       "up": true,
       "url": "https://tipstreams.com"
     },
     {
       "error": null,
-      "ms": 122,
+      "ms": 205,
       "name": "dogefundme.com",
       "up": true,
       "url": "https://dogefundme.com"
     },
     {
       "error": null,
-      "ms": 284,
+      "ms": 469,
       "name": "modulign.org",
       "up": true,
       "url": "https://modulign.org"
     },
     {
       "error": null,
-      "ms": 136,
+      "ms": 192,
       "name": "prompt.f-keys.com",
       "up": true,
       "url": "https://prompt.f-keys.com"
     },
     {
       "error": null,
-      "ms": 76,
+      "ms": 156,
       "name": "dp.f-keys.com",
       "up": true,
       "url": "https://dp.f-keys.com"
     },
     {
       "error": null,
-      "ms": 252,
+      "ms": 195,
       "name": "zengin.es",
       "up": true,
       "url": "https://zengin.es"
@@ -278,16 +687,16 @@
         "id": "19350848",
         "title": "The Formal Logic of Modulign",
         "unique_downloads": 20,
-        "unique_views": 46,
-        "views": 46
+        "unique_views": 47,
+        "views": 47
       },
       {
         "downloads": 18,
         "id": "19351055",
         "title": "Synthetic Content As Epistemic Category",
         "unique_downloads": 17,
-        "unique_views": 56,
-        "views": 57
+        "unique_views": 57,
+        "views": 58
       },
       {
         "downloads": 17,
@@ -430,8 +839,8 @@
         "id": "20013336",
         "title": "Competitive Context as a Jailbreak Accelerant: Inter-Model Rivalry as a Novel Adversarial Vector in Large Language Model Safety",
         "unique_downloads": 15,
-        "unique_views": 20,
-        "views": 21
+        "unique_views": 21,
+        "views": 22
       },
       {
         "downloads": 4,
@@ -454,8 +863,8 @@
         "id": "21568684",
         "title": "A certified opaque barrier for the unit disc of length 4.79984937\u2026",
         "unique_downloads": 5,
-        "unique_views": 12,
-        "views": 12
+        "unique_views": 13,
+        "views": 13
       },
       {
         "downloads": 4,
