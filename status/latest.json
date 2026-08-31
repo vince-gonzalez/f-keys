@@ -1,15 +1,15 @@
 {
   "cloudflare": {
     "bots_24h": {
-      "AI Assistant": 67,
-      "AI Crawler": 740,
-      "AI Search": 9837,
+      "AI Assistant": 102,
+      "AI Crawler": 467,
+      "AI Search": 261,
       "Accessibility": 1,
-      "Advertising & Marketing": 5,
-      "Page Preview": 24,
-      "Search Engine Crawler": 1018,
-      "Search Engine Optimization": 730,
-      "Unverified": 37364
+      "Advertising & Marketing": 180,
+      "Page Preview": 19,
+      "Search Engine Crawler": 1161,
+      "Search Engine Optimization": 1520,
+      "Unverified": 43596
     },
     "bots_error": null,
     "days": 7,
@@ -17,333 +17,333 @@
     "sites": [
       {
         "days_returned": 7,
-        "page_views": 22467,
-        "requests": 53104,
+        "page_views": 21806,
+        "requests": 52975,
         "site": "5best2buy.com",
-        "threats": 109,
+        "threats": 150,
         "top_countries": [
           {
             "country": "US",
-            "pct": 69.3,
-            "requests": 36809
+            "pct": 54.4,
+            "requests": 28836
           },
           {
             "country": "FR",
-            "pct": 14.1,
-            "requests": 7474
-          },
-          {
-            "country": "CA",
-            "pct": 2.4,
-            "requests": 1267
+            "pct": 14.2,
+            "requests": 7522
           },
           {
             "country": "BR",
-            "pct": 1.6,
-            "requests": 837
+            "pct": 4.6,
+            "requests": 2435
           },
           {
-            "country": "ES",
-            "pct": 1.2,
-            "requests": 612
-          }
-        ],
-        "uniques": 7316
-      },
-      {
-        "days_returned": 7,
-        "page_views": 11048,
-        "requests": 75036,
-        "site": "f-keys.com",
-        "threats": 171,
-        "top_countries": [
-          {
-            "country": "US",
-            "pct": 29.9,
-            "requests": 22405
-          },
-          {
-            "country": "MX",
-            "pct": 22.1,
-            "requests": 16620
+            "country": "HK",
+            "pct": 2.6,
+            "requests": 1355
           },
           {
             "country": "CA",
-            "pct": 15.2,
-            "requests": 11397
+            "pct": 2.0,
+            "requests": 1038
+          }
+        ],
+        "uniques": 12461
+      },
+      {
+        "days_returned": 7,
+        "page_views": 10342,
+        "requests": 73627,
+        "site": "f-keys.com",
+        "threats": 163,
+        "top_countries": [
+          {
+            "country": "US",
+            "pct": 26.3,
+            "requests": 19337
+          },
+          {
+            "country": "MX",
+            "pct": 23.0,
+            "requests": 16931
+          },
+          {
+            "country": "CA",
+            "pct": 16.4,
+            "requests": 12086
+          },
+          {
+            "country": "FR",
+            "pct": 6.7,
+            "requests": 4960
           },
           {
             "country": "IN",
-            "pct": 5.5,
-            "requests": 4128
-          },
-          {
-            "country": "PL",
-            "pct": 5.3,
-            "requests": 3961
+            "pct": 5.6,
+            "requests": 4140
           }
         ],
-        "uniques": 3976
+        "uniques": 4163
       },
       {
         "days_returned": 7,
-        "page_views": 3684,
-        "requests": 24628,
+        "page_views": 3740,
+        "requests": 23794,
         "site": "opticquiz.com",
-        "threats": 87,
+        "threats": 96,
         "top_countries": [
           {
             "country": "US",
-            "pct": 31.3,
-            "requests": 7719
+            "pct": 31.9,
+            "requests": 7602
           },
           {
             "country": "CA",
-            "pct": 13.1,
-            "requests": 3236
-          },
-          {
-            "country": "FR",
-            "pct": 11.3,
-            "requests": 2781
+            "pct": 13.9,
+            "requests": 3300
           },
           {
             "country": "SG",
+            "pct": 6.4,
+            "requests": 1523
+          },
+          {
+            "country": "NL",
             "pct": 6.2,
-            "requests": 1522
+            "requests": 1467
           },
           {
             "country": "TW",
-            "pct": 5.7,
+            "pct": 5.9,
             "requests": 1393
           }
         ],
-        "uniques": 2796
+        "uniques": 2760
       },
       {
         "days_returned": 7,
-        "page_views": 1652,
-        "requests": 14154,
+        "page_views": 1842,
+        "requests": 15529,
         "site": "poticas.com",
-        "threats": 61,
+        "threats": 64,
         "top_countries": [
           {
             "country": "US",
-            "pct": 34.3,
-            "requests": 4850
+            "pct": 30.9,
+            "requests": 4797
+          },
+          {
+            "country": "NL",
+            "pct": 19.3,
+            "requests": 3003
           },
           {
             "country": "CA",
-            "pct": 12.2,
-            "requests": 1720
+            "pct": 12.9,
+            "requests": 2000
           },
           {
             "country": "MX",
-            "pct": 10.8,
+            "pct": 9.8,
             "requests": 1529
           },
           {
-            "country": "NL",
-            "pct": 9.7,
-            "requests": 1369
-          },
-          {
             "country": "TW",
-            "pct": 9.1,
-            "requests": 1294
+            "pct": 8.3,
+            "requests": 1296
           }
         ],
-        "uniques": 1812
+        "uniques": 1781
       },
       {
         "days_returned": 7,
-        "page_views": 957,
-        "requests": 22777,
+        "page_views": 820,
+        "requests": 24942,
         "site": "trailer-load.com",
-        "threats": 82,
+        "threats": 590,
         "top_countries": [
           {
             "country": "FR",
-            "pct": 45.3,
-            "requests": 10326
+            "pct": 47.3,
+            "requests": 11790
           },
           {
             "country": "US",
-            "pct": 27.9,
-            "requests": 6352
+            "pct": 26.9,
+            "requests": 6715
+          },
+          {
+            "country": "NL",
+            "pct": 5.3,
+            "requests": 1323
           },
           {
             "country": "ID",
-            "pct": 4.4,
-            "requests": 1011
+            "pct": 4.1,
+            "requests": 1013
           },
           {
             "country": "CA",
-            "pct": 4.0,
-            "requests": 917
-          },
-          {
-            "country": "GB",
-            "pct": 2.9,
-            "requests": 650
+            "pct": 3.4,
+            "requests": 840
           }
         ],
-        "uniques": 1445
+        "uniques": 1465
       },
       {
         "days_returned": 7,
-        "page_views": 425,
-        "requests": 19471,
+        "page_views": 466,
+        "requests": 21400,
         "site": "epistemend.org",
-        "threats": 108,
+        "threats": 135,
         "top_countries": [
           {
             "country": "FR",
-            "pct": 59.3,
-            "requests": 11555
+            "pct": 54.0,
+            "requests": 11552
           },
           {
             "country": "US",
-            "pct": 14.1,
-            "requests": 2750
+            "pct": 15.8,
+            "requests": 3377
+          },
+          {
+            "country": "MX",
+            "pct": 5.6,
+            "requests": 1193
           },
           {
             "country": "KR",
-            "pct": 4.1,
-            "requests": 805
-          },
-          {
-            "country": "MX",
-            "pct": 3.5,
-            "requests": 676
+            "pct": 3.8,
+            "requests": 804
           },
           {
             "country": "GB",
-            "pct": 3.0,
-            "requests": 587
+            "pct": 2.7,
+            "requests": 588
           }
         ],
-        "uniques": 1084
+        "uniques": 1259
       },
       {
-        "days_returned": 7,
-        "page_views": 560,
-        "requests": 13945,
-        "site": "tipstreams.com",
-        "threats": 287,
-        "top_countries": [
-          {
-            "country": "CA",
-            "pct": 35.2,
-            "requests": 4913
-          },
-          {
-            "country": "US",
-            "pct": 24.7,
-            "requests": 3450
-          },
-          {
-            "country": "MX",
-            "pct": 12.2,
-            "requests": 1699
-          },
-          {
-            "country": "NL",
-            "pct": 9.6,
-            "requests": 1332
-          },
-          {
-            "country": "BR",
-            "pct": 5.0,
-            "requests": 692
-          }
-        ],
-        "uniques": 795
-      },
-      {
-        "days_returned": 3,
-        "page_views": 207,
-        "requests": 9971,
+        "days_returned": 4,
+        "page_views": 289,
+        "requests": 13500,
         "site": "modulign.org",
-        "threats": 45,
+        "threats": 55,
         "top_countries": [
           {
+            "country": "FR",
+            "pct": 26.5,
+            "requests": 3584
+          },
+          {
             "country": "US",
-            "pct": 29.1,
-            "requests": 2900
+            "pct": 22.5,
+            "requests": 3043
           },
           {
             "country": "CA",
-            "pct": 21.4,
-            "requests": 2133
+            "pct": 17.5,
+            "requests": 2361
           },
           {
             "country": "ES",
-            "pct": 17.9,
+            "pct": 13.2,
             "requests": 1780
           },
           {
-            "country": "FR",
-            "pct": 5.9,
-            "requests": 585
-          },
-          {
             "country": "DE",
-            "pct": 4.2,
-            "requests": 421
+            "pct": 3.3,
+            "requests": 449
           }
         ],
-        "uniques": 739
+        "uniques": 886
       },
       {
         "days_returned": 7,
-        "page_views": 615,
-        "requests": 8562,
+        "page_views": 579,
+        "requests": 13693,
+        "site": "tipstreams.com",
+        "threats": 288,
+        "top_countries": [
+          {
+            "country": "CA",
+            "pct": 37.6,
+            "requests": 5143
+          },
+          {
+            "country": "US",
+            "pct": 23.8,
+            "requests": 3263
+          },
+          {
+            "country": "MX",
+            "pct": 13.6,
+            "requests": 1869
+          },
+          {
+            "country": "NL",
+            "pct": 10.0,
+            "requests": 1376
+          },
+          {
+            "country": "BR",
+            "pct": 4.3,
+            "requests": 589
+          }
+        ],
+        "uniques": 792
+      },
+      {
+        "days_returned": 7,
+        "page_views": 514,
+        "requests": 9567,
         "site": "dogefundme.com",
         "threats": 58,
         "top_countries": [
           {
             "country": "US",
-            "pct": 40.9,
-            "requests": 3499
+            "pct": 39.7,
+            "requests": 3798
           },
           {
             "country": "CA",
-            "pct": 26.7,
-            "requests": 2287
+            "pct": 26.2,
+            "requests": 2506
           },
           {
             "country": "MX",
-            "pct": 8.9,
-            "requests": 761
-          },
-          {
-            "country": "DE",
-            "pct": 3.6,
-            "requests": 304
+            "pct": 16.4,
+            "requests": 1572
           },
           {
             "country": "IE",
-            "pct": 3.2,
+            "pct": 2.9,
             "requests": 276
+          },
+          {
+            "country": "NL",
+            "pct": 2.7,
+            "requests": 255
           }
         ],
-        "uniques": 694
+        "uniques": 654
       }
     ],
     "sites_omitted": 3,
     "totals": {
-      "page_views": 41953,
-      "threats": 1111,
-      "uniques": 22351
+      "page_views": 40750,
+      "threats": 2295,
+      "uniques": 27945
     },
     "window": {
-      "since": "2026-08-23",
-      "until": "2026-08-29"
+      "since": "2026-08-24",
+      "until": "2026-08-30"
     }
   },
-  "date": "2026-08-30",
-  "generated_at": "2026-08-30 00:09 UTC",
+  "date": "2026-08-31",
+  "generated_at": "2026-08-31 00:10 UTC",
   "github": [
     {
       "archived": false,
@@ -356,9 +356,9 @@
       "license": null,
       "open_issues": 0,
       "owner": "vince-gonzalez",
-      "pushed_at": "2026-08-29T05:12:27Z",
+      "pushed_at": "2026-08-30T10:00:27Z",
       "repo": "f-keys",
-      "size_kb": 75404,
+      "size_kb": 75543,
       "stars": 1,
       "topics": [
         "formal-verification",
@@ -818,9 +818,9 @@
       "license": "MIT",
       "open_issues": 0,
       "owner": "vince-gonzalez",
-      "pushed_at": "2026-08-28T07:54:16Z",
+      "pushed_at": "2026-08-30T09:05:28Z",
       "repo": "epistemend.org",
-      "size_kb": 438,
+      "size_kb": 442,
       "stars": 1,
       "topics": [
         "epistemology",
@@ -942,6 +942,57 @@
       "stars": 0,
       "topics": [],
       "url": "https://github.com/vince-gonzalez/cvd-palette",
+      "watchers": 0
+    },
+    {
+      "archived": false,
+      "created_at": "2026-08-29T22:59:00Z",
+      "description": "A behavioral warranty layer for AI tools: a signed contract per tool, a harness that tests conformance against it, and a hash-chained receipt anyone can verify.",
+      "forks": 0,
+      "full_name": "vince-gonzalez/saydo",
+      "homepage": null,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "open_issues": 0,
+      "owner": "vince-gonzalez",
+      "pushed_at": "2026-08-30T18:40:05Z",
+      "repo": "saydo",
+      "size_kb": 1036,
+      "stars": 0,
+      "topics": [
+        "agent-security",
+        "ai-agents",
+        "ai-security",
+        "conformance-testing",
+        "github-actions",
+        "llm-security",
+        "mcp",
+        "mcp-security",
+        "mcp-server",
+        "model-context-protocol",
+        "sandbox",
+        "supply-chain-security"
+      ],
+      "url": "https://github.com/vince-gonzalez/saydo",
+      "watchers": 0
+    },
+    {
+      "archived": false,
+      "created_at": "2026-08-29T06:15:10Z",
+      "description": "Measure what a formal library assumes: Rocq, Agda and Isabelle, from source, with nothing built",
+      "forks": 0,
+      "full_name": "vince-gonzalez/axsent",
+      "homepage": null,
+      "language": "Python",
+      "license": "MIT",
+      "open_issues": 0,
+      "owner": "vince-gonzalez",
+      "pushed_at": "2026-08-29T06:15:13Z",
+      "repo": "axsent",
+      "size_kb": 14,
+      "stars": 0,
+      "topics": [],
+      "url": "https://github.com/vince-gonzalez/axsent",
       "watchers": 0
     }
   ],
@@ -1645,12 +1696,26 @@
       "visitors_7d": 22351,
       "zenodo_downloads": 485,
       "zenodo_views": 1191
+    },
+    {
+      "backfilled": false,
+      "date": "2026-08-31",
+      "github_stars": 17,
+      "package_daily": null,
+      "package_weekly": 611,
+      "page_views_7d": 40750,
+      "properties_total": 11,
+      "properties_up": 11,
+      "releases_published": null,
+      "visitors_7d": 27945,
+      "zenodo_downloads": 490,
+      "zenodo_views": 1210
     }
   ],
   "mode": "daily",
   "npm": [
     {
-      "all_time": 433,
+      "all_time": 435,
       "error": null,
       "license": "MIT",
       "package": "@f-keys/tip-widget",
@@ -1659,10 +1724,10 @@
       "summary": "Embeddable multi-method tip QR web component for streamers and creators. One <script> tag, zero dependencies, nothing leaves the browser. Deep-links to crypto (BIP-21) + PayPal, Cash App, Venmo, Ko-fi. No account, no custody, no fees.",
       "url": "https://www.npmjs.com/package/@f-keys/tip-widget",
       "version": "0.1.3",
-      "weekly": 17
+      "weekly": 16
     },
     {
-      "all_time": 698,
+      "all_time": 701,
       "error": null,
       "license": "MIT",
       "package": "opticquiz-eye",
@@ -1671,10 +1736,10 @@
       "summary": "One-line colorblind accessibility widget: a floating eye that lets visitors re-color your page (daltonization) for their type of color-vision deficiency. Zero dependencies, zero tracking, SSR-safe.",
       "url": "https://www.npmjs.com/package/opticquiz-eye",
       "version": "1.2.1",
-      "weekly": 9
+      "weekly": 12
     },
     {
-      "all_time": 256,
+      "all_time": 257,
       "error": null,
       "license": "MIT",
       "package": "opticquiz-cvd",
@@ -1686,7 +1751,7 @@
       "weekly": 7
     },
     {
-      "all_time": 364,
+      "all_time": 365,
       "error": null,
       "license": "MIT",
       "package": "opticquiz-cvd-mcp",
@@ -1695,10 +1760,10 @@
       "summary": "MCP server exposing the OpticQuiz color-accessibility engine as callable tools for LLMs (Claude, Cursor, etc.): colorblind-safe palette checks, color simulation, and WCAG contrast.",
       "url": "https://www.npmjs.com/package/opticquiz-cvd-mcp",
       "version": "1.1.0",
-      "weekly": 6
+      "weekly": 7
     },
     {
-      "all_time": 129,
+      "all_time": 137,
       "error": null,
       "license": "MIT",
       "package": "keyjockey",
@@ -1707,12 +1772,12 @@
       "summary": "Read guitar tablature and convert notes: eight tunings, capo offsets, MIDI and frequency. The same reader the Key-J browser app runs, lifted from it so the two cannot disagree.",
       "url": "https://www.npmjs.com/package/keyjockey",
       "version": "0.1.0",
-      "weekly": 129
+      "weekly": 137
     }
   ],
   "pypi": [
     {
-      "all_time": 1273,
+      "all_time": 1299,
       "daily": null,
       "error": "HTTP 429",
       "license": null,
@@ -1727,11 +1792,11 @@
       "weekly": null
     },
     {
-      "all_time": 605,
-      "daily": 2,
+      "all_time": 623,
+      "daily": 18,
       "error": null,
       "license": null,
-      "monthly": 356,
+      "monthly": 372,
       "package": "opticquiz-cvd",
       "registry": "PyPI",
       "released": "2026-08-22T00:35:23.834985Z",
@@ -1739,14 +1804,14 @@
       "summary": "Color accessibility engine: colorblind-safety (protan/deutan/tritan, Machado 2009 + CIEDE2000), palette fixing, and WCAG contrast. Zero dependencies; drops into any matplotlib/plotly workflow.",
       "url": "https://pypi.org/project/opticquiz-cvd/",
       "version": "1.1.3",
-      "weekly": 140
+      "weekly": 65
     },
     {
-      "all_time": 417,
-      "daily": 7,
+      "all_time": 436,
+      "daily": 19,
       "error": null,
       "license": "MIT",
-      "monthly": 417,
+      "monthly": 436,
       "package": "moonbeam-miner",
       "registry": "PyPI",
       "released": "2026-08-22T00:35:34.832631Z",
@@ -1754,10 +1819,10 @@
       "summary": "Find the NerdMiners on your network and read their vitals, from the terminal.",
       "url": "https://pypi.org/project/moonbeam-miner/",
       "version": "1.0.2",
-      "weekly": 177
+      "weekly": 61
     },
     {
-      "all_time": 435,
+      "all_time": 460,
       "daily": null,
       "error": "HTTP 429",
       "license": "MIT",
@@ -1772,7 +1837,7 @@
       "weekly": null
     },
     {
-      "all_time": 345,
+      "all_time": 359,
       "daily": null,
       "error": "HTTP 429",
       "license": "MIT",
@@ -1787,7 +1852,7 @@
       "weekly": null
     },
     {
-      "all_time": 460,
+      "all_time": 497,
       "daily": null,
       "error": "HTTP 429",
       "license": "MIT",
@@ -1802,7 +1867,7 @@
       "weekly": null
     },
     {
-      "all_time": 431,
+      "all_time": 466,
       "daily": null,
       "error": "HTTP 429",
       "license": "MIT",
@@ -1817,11 +1882,11 @@
       "weekly": null
     },
     {
-      "all_time": 297,
-      "daily": 8,
+      "all_time": 323,
+      "daily": 26,
       "error": null,
       "license": "MIT",
-      "monthly": 297,
+      "monthly": 323,
       "package": "ishihara",
       "registry": "PyPI",
       "released": "2026-08-22T00:35:20.752265Z",
@@ -1829,10 +1894,10 @@
       "summary": "Generate pseudoisochromatic (Ishihara-style) colour vision plates. Reproducible from a seed, no dependencies.",
       "url": "https://pypi.org/project/ishihara/",
       "version": "0.1.2",
-      "weekly": 139
+      "weekly": 62
     },
     {
-      "all_time": 904,
+      "all_time": 954,
       "daily": null,
       "error": "HTTP 429",
       "license": "MIT",
@@ -1847,11 +1912,11 @@
       "weekly": null
     },
     {
-      "all_time": 108,
-      "daily": 12,
-      "error": null,
+      "all_time": 110,
+      "daily": null,
+      "error": "HTTP 429",
       "license": "MIT",
-      "monthly": 108,
+      "monthly": null,
       "package": "legible",
       "registry": "PyPI",
       "released": "2026-08-26T06:48:27.808008Z",
@@ -1859,10 +1924,10 @@
       "summary": "Three build gates for things a linter will not catch: type below a readable floor, colour that cannot be read on the surface it sits on, and a retired name reaching anything a human reads.",
       "url": "https://pypi.org/project/legible/",
       "version": "0.1.0",
-      "weekly": 108
+      "weekly": null
     },
     {
-      "all_time": 111,
+      "all_time": 114,
       "daily": null,
       "error": "HTTP 429",
       "license": "MIT",
@@ -1877,7 +1942,7 @@
       "weekly": null
     },
     {
-      "all_time": 109,
+      "all_time": 114,
       "daily": null,
       "error": "HTTP 429",
       "license": "MIT",
@@ -1890,40 +1955,70 @@
       "url": "https://pypi.org/project/changewatch/",
       "version": "0.1.0",
       "weekly": null
+    },
+    {
+      "all_time": 462,
+      "daily": 17,
+      "error": null,
+      "license": "MIT",
+      "monthly": 462,
+      "package": "authorecon",
+      "registry": "PyPI",
+      "released": "2026-08-26T16:00:02.735099Z",
+      "requires_python": ">=3.10",
+      "summary": "Reconcile a body of published work against every place it lives - for any ORCID, from public sources - plus the gates that run before research output leaves your hands.",
+      "url": "https://pypi.org/project/authorecon/",
+      "version": "1.1.0",
+      "weekly": 244
+    },
+    {
+      "all_time": 99,
+      "daily": null,
+      "error": "HTTP 429",
+      "license": null,
+      "monthly": null,
+      "package": "axsent",
+      "registry": "PyPI",
+      "released": "2026-08-29T06:16:40.122562Z",
+      "requires_python": ">=3.9",
+      "summary": "Measure what a formal library assumes: Rocq, Agda and Isabelle, from source, with nothing built",
+      "url": "https://pypi.org/project/axsent/",
+      "version": "0.1.0",
+      "weekly": null
     }
   ],
   "redacted": "GitHub repo traffic is owner-only and lives in the private KPI repo, not here. Cloudflare zones that are not published F-Keys properties are omitted from this file entirely.",
   "summary": {
-    "bot_requests_24h": 49786,
+    "bot_requests_24h": 47307,
     "github_forks": 0,
-    "github_repos": 27,
+    "github_repos": 29,
     "github_stars": 17,
-    "median_response_ms": 250,
-    "npm_all_time": 1880,
-    "npm_weekly": 168,
+    "median_response_ms": 292,
+    "npm_all_time": 1895,
+    "npm_weekly": 179,
     "open_issues": 1,
-    "package_all_time": 7375,
-    "package_weekly": 732,
-    "packages_total": 17,
-    "page_views_7d": 41953,
+    "package_all_time": 8211,
+    "package_weekly": 611,
+    "packages_total": 19,
+    "page_views_7d": 40750,
     "properties_total": 11,
     "properties_up": 11,
-    "pypi_all_time": 5495,
-    "pypi_monthly": 1178,
-    "pypi_weekly": 564,
+    "pypi_all_time": 6316,
+    "pypi_monthly": 1593,
+    "pypi_weekly": 432,
     "repos_archived": 0,
     "repos_unlicensed": 6,
-    "threats_7d": 1111,
-    "visitors_7d": 22351,
-    "zenodo_downloads": 485,
+    "threats_7d": 2295,
+    "visitors_7d": 27945,
+    "zenodo_downloads": 490,
     "zenodo_records": 35,
-    "zenodo_views": 1191
+    "zenodo_views": 1210
   },
   "uptime": [
     {
       "code": 200,
       "error": null,
-      "ms": 258,
+      "ms": 292,
       "name": "f-keys.com",
       "up": true,
       "url": "https://f-keys.com"
@@ -1931,7 +2026,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 226,
+      "ms": 204,
       "name": "opticquiz.com",
       "up": true,
       "url": "https://opticquiz.com"
@@ -1939,7 +2034,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 306,
+      "ms": 383,
       "name": "poticas.com",
       "up": true,
       "url": "https://poticas.com"
@@ -1947,7 +2042,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 145,
+      "ms": 200,
       "name": "5best2buy.com",
       "up": true,
       "url": "https://www.5best2buy.com"
@@ -1955,7 +2050,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 469,
+      "ms": 437,
       "name": "trailer-load.com",
       "up": true,
       "url": "https://trailer-load.com"
@@ -1963,7 +2058,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 242,
+      "ms": 266,
       "name": "tipstreams.com",
       "up": true,
       "url": "https://tipstreams.com"
@@ -1971,7 +2066,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 227,
+      "ms": 249,
       "name": "dogefundme.com",
       "up": true,
       "url": "https://dogefundme.com"
@@ -1979,7 +2074,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 434,
+      "ms": 627,
       "name": "modulign.org",
       "up": true,
       "url": "https://modulign.org"
@@ -1987,7 +2082,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 250,
+      "ms": 384,
       "name": "prompt.f-keys.com",
       "up": true,
       "url": "https://prompt.f-keys.com"
@@ -1995,7 +2090,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 102,
+      "ms": 236,
       "name": "dp.f-keys.com",
       "up": true,
       "url": "https://dp.f-keys.com"
@@ -2003,7 +2098,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 321,
+      "ms": 399,
       "name": "zengin.es",
       "up": true,
       "url": "https://zengin.es"
@@ -2017,56 +2112,56 @@
         "id": "19348704",
         "title": "MODULIGN Standard, A Dimensional Address Grammar for Observable Reality",
         "unique_downloads": 23,
-        "unique_views": 70,
-        "views": 72
+        "unique_views": 71,
+        "views": 73
       },
       {
         "downloads": 25,
         "id": "19350848",
         "title": "The Formal Logic of Modulign",
         "unique_downloads": 24,
-        "unique_views": 58,
-        "views": 58
+        "unique_views": 59,
+        "views": 59
       },
       {
         "downloads": 23,
         "id": "19351055",
         "title": "Synthetic Content As Epistemic Category",
         "unique_downloads": 21,
-        "unique_views": 69,
-        "views": 70
+        "unique_views": 70,
+        "views": 71
       },
       {
         "downloads": 23,
         "id": "19351250",
         "title": "Modulign As Evidence",
         "unique_downloads": 21,
-        "unique_views": 60,
-        "views": 61
+        "unique_views": 61,
+        "views": 62
       },
       {
         "downloads": 31,
         "id": "19432926",
         "title": "Structural Dissolution of the Gettier Problem through Address-Theoretic Epistemology",
         "unique_downloads": 28,
-        "unique_views": 53,
-        "views": 53
+        "unique_views": 54,
+        "views": 54
       },
       {
         "downloads": 22,
         "id": "19557382",
         "title": "Dimensional Address as Rigid Designation: How DAG-OR Grounds Reference Without Metaphysical Posit",
         "unique_downloads": 21,
-        "unique_views": 42,
-        "views": 42
+        "unique_views": 43,
+        "views": 43
       },
       {
         "downloads": 19,
         "id": "19559602",
         "title": "Modulign Standard:  Automated Classifier Certification Framework",
         "unique_downloads": 18,
-        "unique_views": 42,
-        "views": 42
+        "unique_views": 43,
+        "views": 43
       },
       {
         "downloads": 12,
@@ -2081,40 +2176,40 @@
         "id": "19578570",
         "title": "THE CLASSIFICATION DEFICIT Article 50 of the EU AI Act, the Epistemic Gap It Cannot Close, and the Formal Standard That Does",
         "unique_downloads": 29,
-        "unique_views": 49,
-        "views": 50
+        "unique_views": 50,
+        "views": 51
       },
       {
         "downloads": 15,
         "id": "19642385",
         "title": "Chain of Custody Formalisation in Digital Forensics: The Modulign ^EVID Architecture as a Registry-Based Evidentiary Framework",
         "unique_downloads": 13,
-        "unique_views": 37,
-        "views": 39
+        "unique_views": 38,
+        "views": 40
       },
       {
         "downloads": 14,
         "id": "19642437",
         "title": "AI-Generated Evidence Admissibility:  A Formal Classification Framework for Synthetic Content",
         "unique_downloads": 13,
-        "unique_views": 40,
-        "views": 41
+        "unique_views": 41,
+        "views": 42
       },
       {
         "downloads": 19,
         "id": "19642557",
         "title": "Architecture, Epistemic Enforcement, and Empirical Implementation of a Universal Classification System for Sensor-Heterogeneous Environments",
         "unique_downloads": 17,
-        "unique_views": 36,
-        "views": 37
+        "unique_views": 37,
+        "views": 38
       },
       {
         "downloads": 17,
         "id": "19643322",
         "title": "Inter-Rater Reliability of Automated Modulign Standard Classifiers",
         "unique_downloads": 15,
-        "unique_views": 27,
-        "views": 28
+        "unique_views": 28,
+        "views": 29
       },
       {
         "downloads": 6,
@@ -2129,8 +2224,8 @@
         "id": "19644070",
         "title": "On The Record: Toward a Formal Epistemology of Journalistic Attestation",
         "unique_downloads": 11,
-        "unique_views": 42,
-        "views": 43
+        "unique_views": 43,
+        "views": 44
       },
       {
         "downloads": 8,
@@ -2197,12 +2292,12 @@
         "views": 94
       },
       {
-        "downloads": 9,
+        "downloads": 10,
         "id": "21568684",
         "title": "A certified opaque barrier for the unit disc of length 4.79984937\u2026",
-        "unique_downloads": 7,
-        "unique_views": 23,
-        "views": 23
+        "unique_downloads": 8,
+        "unique_views": 25,
+        "views": 25
       },
       {
         "downloads": 6,
@@ -2253,20 +2348,20 @@
         "views": 11
       },
       {
-        "downloads": 15,
+        "downloads": 16,
         "id": "21769846",
         "title": "Where Formal Libraries Spend Their Axioms: A Cross-Foundation Measurement, and an Avoidable Classical Dependency in Lean's omega",
-        "unique_downloads": 13,
+        "unique_downloads": 14,
         "unique_views": 79,
         "views": 94
       },
       {
-        "downloads": 18,
+        "downloads": 21,
         "id": "21853489",
         "title": "Why Tactic-Level Rates Cannot Attribute Classical Dependencies in Lean",
-        "unique_downloads": 16,
-        "unique_views": 37,
-        "views": 38
+        "unique_downloads": 19,
+        "unique_views": 41,
+        "views": 42
       },
       {
         "downloads": 7,
