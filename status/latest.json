@@ -1,16 +1,17 @@
 {
   "cloudflare": {
     "bots_24h": {
-      "AI Assistant": 63,
-      "AI Crawler": 456,
-      "AI Search": 349,
-      "Accessibility": 1,
-      "Advertising & Marketing": 25,
-      "Monitoring & Analytics": 3,
-      "Page Preview": 33,
-      "Search Engine Crawler": 1139,
-      "Search Engine Optimization": 1017,
-      "Unverified": 26467
+      "AI Assistant": 93,
+      "AI Crawler": 632,
+      "AI Search": 303,
+      "Accessibility": 3,
+      "Advertising & Marketing": 2,
+      "Monitoring & Analytics": 2,
+      "Page Preview": 65,
+      "Search Engine Crawler": 1135,
+      "Search Engine Optimization": 687,
+      "Security": 3,
+      "Unverified": 27406
     },
     "bots_error": null,
     "days": 7,
@@ -18,195 +19,160 @@
     "sites": [
       {
         "days_returned": 7,
-        "page_views": 23287,
-        "requests": 59144,
+        "page_views": 23557,
+        "requests": 62691,
         "site": "5best2buy.com",
-        "threats": 520,
+        "threats": 882,
         "top_countries": [
           {
             "country": "US",
-            "pct": 48.9,
-            "requests": 28933
+            "pct": 49.5,
+            "requests": 31022
           },
           {
             "country": "FR",
-            "pct": 12.6,
-            "requests": 7466
+            "pct": 11.8,
+            "requests": 7381
           },
           {
             "country": "BR",
-            "pct": 5.9,
-            "requests": 3480
+            "pct": 5.8,
+            "requests": 3636
           },
           {
             "country": "NL",
             "pct": 3.4,
-            "requests": 1998
+            "requests": 2114
           },
           {
             "country": "HK",
             "pct": 3.0,
-            "requests": 1792
+            "requests": 1862
           }
         ],
-        "uniques": 15202
+        "uniques": 15673
       },
       {
         "days_returned": 7,
-        "page_views": 11167,
-        "requests": 65423,
+        "page_views": 11002,
+        "requests": 62425,
         "site": "f-keys.com",
-        "threats": 188,
+        "threats": 209,
         "top_countries": [
           {
             "country": "MX",
-            "pct": 27.4,
-            "requests": 17936
+            "pct": 27.7,
+            "requests": 17300
           },
           {
             "country": "US",
-            "pct": 24.2,
-            "requests": 15826
+            "pct": 26.0,
+            "requests": 16251
           },
           {
             "country": "CA",
-            "pct": 19.1,
-            "requests": 12515
-          },
-          {
-            "country": "FR",
-            "pct": 7.6,
-            "requests": 4964
+            "pct": 20.0,
+            "requests": 12493
           },
           {
             "country": "PL",
-            "pct": 5.5,
-            "requests": 3589
+            "pct": 5.7,
+            "requests": 3572
+          },
+          {
+            "country": "FR",
+            "pct": 2.9,
+            "requests": 1820
           }
         ],
-        "uniques": 4470
+        "uniques": 4627
       },
       {
         "days_returned": 7,
-        "page_views": 3744,
-        "requests": 21317,
+        "page_views": 3644,
+        "requests": 22658,
         "site": "opticquiz.com",
-        "threats": 95,
+        "threats": 111,
         "top_countries": [
           {
             "country": "US",
-            "pct": 32.9,
-            "requests": 7007
+            "pct": 29.4,
+            "requests": 6665
           },
           {
             "country": "CA",
-            "pct": 15.6,
-            "requests": 3317
+            "pct": 14.3,
+            "requests": 3251
           },
           {
             "country": "NL",
-            "pct": 7.1,
-            "requests": 1516
+            "pct": 7.5,
+            "requests": 1710
           },
           {
             "country": "SG",
-            "pct": 7.1,
-            "requests": 1511
+            "pct": 6.7,
+            "requests": 1507
           },
           {
-            "country": "FR",
-            "pct": 5.7,
-            "requests": 1220
+            "country": "MX",
+            "pct": 6.0,
+            "requests": 1350
           }
         ],
-        "uniques": 2765
+        "uniques": 2682
       },
       {
         "days_returned": 7,
-        "page_views": 1936,
-        "requests": 15588,
+        "page_views": 1960,
+        "requests": 16351,
         "site": "poticas.com",
-        "threats": 70,
+        "threats": 82,
         "top_countries": [
           {
             "country": "US",
-            "pct": 33.2,
-            "requests": 5175
+            "pct": 34.0,
+            "requests": 5552
           },
           {
             "country": "NL",
-            "pct": 19.4,
-            "requests": 3021
+            "pct": 19.1,
+            "requests": 3116
           },
           {
             "country": "CA",
-            "pct": 12.8,
-            "requests": 2001
+            "pct": 12.2,
+            "requests": 1990
           },
           {
             "country": "MX",
-            "pct": 12.0,
-            "requests": 1877
+            "pct": 11.1,
+            "requests": 1818
           },
           {
-            "country": "JP",
+            "country": "SE",
             "pct": 3.5,
-            "requests": 546
+            "requests": 575
           }
         ],
-        "uniques": 1847
+        "uniques": 1835
       },
       {
         "days_returned": 7,
-        "page_views": 819,
-        "requests": 21516,
-        "site": "trailer-load.com",
-        "threats": 1106,
-        "top_countries": [
-          {
-            "country": "FR",
-            "pct": 45.2,
-            "requests": 9716
-          },
-          {
-            "country": "US",
-            "pct": 30.3,
-            "requests": 6516
-          },
-          {
-            "country": "NL",
-            "pct": 10.7,
-            "requests": 2312
-          },
-          {
-            "country": "CA",
-            "pct": 2.6,
-            "requests": 555
-          },
-          {
-            "country": "MX",
-            "pct": 2.2,
-            "requests": 482
-          }
-        ],
-        "uniques": 1471
-      },
-      {
-        "days_returned": 7,
-        "page_views": 474,
-        "requests": 21735,
+        "page_views": 477,
+        "requests": 21730,
         "site": "epistemend.org",
         "threats": 137,
         "top_countries": [
           {
             "country": "FR",
-            "pct": 53.1,
-            "requests": 11541
+            "pct": 53.2,
+            "requests": 11568
           },
           {
             "country": "US",
-            "pct": 17.3,
-            "requests": 3753
+            "pct": 17.1,
+            "requests": 3715
           },
           {
             "country": "KR",
@@ -216,135 +182,170 @@
           {
             "country": "GB",
             "pct": 2.7,
-            "requests": 581
+            "requests": 579
           },
           {
-            "country": "JP",
-            "pct": 2.5,
-            "requests": 553
+            "country": "NL",
+            "pct": 2.7,
+            "requests": 576
           }
         ],
-        "uniques": 1406
+        "uniques": 1505
       },
       {
-        "days_returned": 5,
-        "page_views": 354,
-        "requests": 15491,
-        "site": "modulign.org",
-        "threats": 67,
+        "days_returned": 7,
+        "page_views": 825,
+        "requests": 21944,
+        "site": "trailer-load.com",
+        "threats": 1418,
         "top_countries": [
-          {
-            "country": "US",
-            "pct": 24.4,
-            "requests": 3781
-          },
           {
             "country": "FR",
-            "pct": 23.3,
-            "requests": 3606
-          },
-          {
-            "country": "CA",
-            "pct": 16.5,
-            "requests": 2553
-          },
-          {
-            "country": "ES",
-            "pct": 11.5,
-            "requests": 1782
-          },
-          {
-            "country": "MX",
-            "pct": 5.4,
-            "requests": 843
-          }
-        ],
-        "uniques": 1025
-      },
-      {
-        "days_returned": 7,
-        "page_views": 623,
-        "requests": 15681,
-        "site": "tipstreams.com",
-        "threats": 1624,
-        "top_countries": [
-          {
-            "country": "CA",
-            "pct": 32.8,
-            "requests": 5144
-          },
-          {
-            "country": "NL",
-            "pct": 24.5,
-            "requests": 3845
+            "pct": 44.4,
+            "requests": 9751
           },
           {
             "country": "US",
-            "pct": 19.7,
-            "requests": 3090
-          },
-          {
-            "country": "MX",
-            "pct": 13.1,
-            "requests": 2058
-          },
-          {
-            "country": "BR",
-            "pct": 1.6,
-            "requests": 248
-          }
-        ],
-        "uniques": 813
-      },
-      {
-        "days_returned": 7,
-        "page_views": 526,
-        "requests": 8632,
-        "site": "dogefundme.com",
-        "threats": 65,
-        "top_countries": [
-          {
-            "country": "US",
-            "pct": 47.6,
-            "requests": 4105
-          },
-          {
-            "country": "CA",
-            "pct": 29.3,
-            "requests": 2525
-          },
-          {
-            "country": "MX",
-            "pct": 10.9,
-            "requests": 943
+            "pct": 29.0,
+            "requests": 6361
           },
           {
             "country": "NL",
-            "pct": 3.0,
-            "requests": 257
+            "pct": 14.2,
+            "requests": 3114
+          },
+          {
+            "country": "CA",
+            "pct": 2.5,
+            "requests": 555
           },
           {
             "country": "DE",
             "pct": 1.8,
-            "requests": 157
+            "requests": 396
           }
         ],
-        "uniques": 643
+        "uniques": 1471
+      },
+      {
+        "days_returned": 6,
+        "page_views": 437,
+        "requests": 16373,
+        "site": "modulign.org",
+        "threats": 87,
+        "top_countries": [
+          {
+            "country": "US",
+            "pct": 24.0,
+            "requests": 3927
+          },
+          {
+            "country": "FR",
+            "pct": 22.0,
+            "requests": 3607
+          },
+          {
+            "country": "CA",
+            "pct": 17.7,
+            "requests": 2902
+          },
+          {
+            "country": "ES",
+            "pct": 10.9,
+            "requests": 1784
+          },
+          {
+            "country": "MX",
+            "pct": 5.1,
+            "requests": 843
+          }
+        ],
+        "uniques": 1186
+      },
+      {
+        "days_returned": 7,
+        "page_views": 675,
+        "requests": 17664,
+        "site": "tipstreams.com",
+        "threats": 1978,
+        "top_countries": [
+          {
+            "country": "CA",
+            "pct": 28.2,
+            "requests": 4976
+          },
+          {
+            "country": "NL",
+            "pct": 27.6,
+            "requests": 4874
+          },
+          {
+            "country": "US",
+            "pct": 16.4,
+            "requests": 2895
+          },
+          {
+            "country": "MX",
+            "pct": 15.3,
+            "requests": 2699
+          },
+          {
+            "country": "BR",
+            "pct": 3.0,
+            "requests": 525
+          }
+        ],
+        "uniques": 853
+      },
+      {
+        "days_returned": 7,
+        "page_views": 535,
+        "requests": 10014,
+        "site": "dogefundme.com",
+        "threats": 97,
+        "top_countries": [
+          {
+            "country": "US",
+            "pct": 43.1,
+            "requests": 4312
+          },
+          {
+            "country": "CA",
+            "pct": 25.1,
+            "requests": 2511
+          },
+          {
+            "country": "MX",
+            "pct": 14.7,
+            "requests": 1471
+          },
+          {
+            "country": "NL",
+            "pct": 6.8,
+            "requests": 682
+          },
+          {
+            "country": "ES",
+            "pct": 2.8,
+            "requests": 278
+          }
+        ],
+        "uniques": 622
       }
     ],
     "sites_omitted": 3,
     "totals": {
-      "page_views": 43278,
-      "threats": 5090,
-      "uniques": 31367
+      "page_views": 43466,
+      "threats": 6618,
+      "uniques": 32178
     },
     "window": {
-      "since": "2026-08-25",
-      "until": "2026-08-31"
+      "since": "2026-08-26",
+      "until": "2026-09-01"
     }
   },
-  "date": "2026-09-01",
-  "generated_at": "2026-09-01 00:24 UTC",
+  "date": "2026-09-02",
+  "generated_at": "2026-09-02 00:23 UTC",
   "github": [
     {
       "archived": false,
@@ -357,9 +358,9 @@
       "license": null,
       "open_issues": 0,
       "owner": "vince-gonzalez",
-      "pushed_at": "2026-08-31T17:52:35Z",
+      "pushed_at": "2026-09-01T00:46:37Z",
       "repo": "f-keys",
-      "size_kb": 76481,
+      "size_kb": 76494,
       "stars": 1,
       "topics": [
         "formal-verification",
@@ -434,9 +435,9 @@
       "license": "MIT",
       "open_issues": 0,
       "owner": "vince-gonzalez",
-      "pushed_at": "2026-08-31T19:30:10Z",
+      "pushed_at": "2026-09-01T13:26:46Z",
       "repo": "poticas",
-      "size_kb": 5049,
+      "size_kb": 5051,
       "stars": 1,
       "topics": [
         "food-history",
@@ -956,9 +957,9 @@
       "license": "Apache-2.0",
       "open_issues": 0,
       "owner": "vince-gonzalez",
-      "pushed_at": "2026-08-31T19:36:33Z",
+      "pushed_at": "2026-09-01T08:37:55Z",
       "repo": "saydo",
-      "size_kb": 875,
+      "size_kb": 1091,
       "stars": 0,
       "topics": [
         "agent-security",
@@ -1725,12 +1726,26 @@
       "visitors_7d": 31367,
       "zenodo_downloads": 495,
       "zenodo_views": 1217
+    },
+    {
+      "backfilled": false,
+      "date": "2026-09-02",
+      "github_stars": 17,
+      "package_daily": null,
+      "package_weekly": 884,
+      "page_views_7d": 43466,
+      "properties_total": 11,
+      "properties_up": 11,
+      "releases_published": null,
+      "visitors_7d": 32178,
+      "zenodo_downloads": 498,
+      "zenodo_views": 1234
     }
   ],
   "mode": "daily",
   "npm": [
     {
-      "all_time": 443,
+      "all_time": 445,
       "error": null,
       "license": "MIT",
       "package": "@f-keys/tip-widget",
@@ -1742,7 +1757,7 @@
       "weekly": 16
     },
     {
-      "all_time": 702,
+      "all_time": 706,
       "error": null,
       "license": "MIT",
       "package": "opticquiz-eye",
@@ -1754,7 +1769,7 @@
       "weekly": 12
     },
     {
-      "all_time": 262,
+      "all_time": 328,
       "error": null,
       "license": "MIT",
       "package": "opticquiz-cvd",
@@ -1766,7 +1781,7 @@
       "weekly": 7
     },
     {
-      "all_time": 366,
+      "all_time": 368,
       "error": null,
       "license": "MIT",
       "package": "opticquiz-cvd-mcp",
@@ -1778,7 +1793,7 @@
       "weekly": 7
     },
     {
-      "all_time": 144,
+      "all_time": 147,
       "error": null,
       "license": "MIT",
       "package": "keyjockey",
@@ -1792,11 +1807,11 @@
   ],
   "pypi": [
     {
-      "all_time": 1319,
-      "daily": 20,
-      "error": null,
+      "all_time": 1323,
+      "daily": null,
+      "error": "HTTP 429",
       "license": null,
-      "monthly": 1319,
+      "monthly": null,
       "package": "gonzalgo",
       "registry": "PyPI",
       "released": "2026-08-24T04:49:25.070559Z",
@@ -1804,10 +1819,10 @@
       "summary": "Measure where a formal library spends its axioms: Lean 4 and Metamath.",
       "url": "https://pypi.org/project/gonzalgo/",
       "version": "0.5.5",
-      "weekly": 219
+      "weekly": null
     },
     {
-      "all_time": 629,
+      "all_time": 662,
       "daily": null,
       "error": "HTTP 429",
       "license": null,
@@ -1823,10 +1838,10 @@
     },
     {
       "all_time": null,
-      "daily": 3,
-      "error": null,
+      "daily": null,
+      "error": "HTTP 429",
       "license": "MIT",
-      "monthly": 439,
+      "monthly": null,
       "package": "moonbeam-miner",
       "registry": "PyPI",
       "released": "2026-08-22T00:35:34.832631Z",
@@ -1834,7 +1849,7 @@
       "summary": "Find the NerdMiners on your network and read their vitals, from the terminal.",
       "url": "https://pypi.org/project/moonbeam-miner/",
       "version": "1.0.2",
-      "weekly": 54
+      "weekly": null
     },
     {
       "all_time": 461,
@@ -1852,11 +1867,11 @@
       "weekly": null
     },
     {
-      "all_time": 365,
-      "daily": null,
-      "error": "HTTP 429",
+      "all_time": null,
+      "daily": 0,
+      "error": null,
       "license": "MIT",
-      "monthly": null,
+      "monthly": 365,
       "package": "keyj",
       "registry": "PyPI",
       "released": "2026-08-22T00:35:26.782174Z",
@@ -1864,14 +1879,14 @@
       "summary": "Turn guitar tablature into notes, render it, and play it back with any keystroke.",
       "url": "https://pypi.org/project/keyj/",
       "version": "0.1.2",
-      "weekly": null
+      "weekly": 47
     },
     {
-      "all_time": 503,
-      "daily": 6,
+      "all_time": 506,
+      "daily": 3,
       "error": null,
       "license": "MIT",
-      "monthly": 503,
+      "monthly": 506,
       "package": "mmforge",
       "registry": "PyPI",
       "released": "2026-08-26T17:10:29.162922Z",
@@ -1879,14 +1894,14 @@
       "summary": "Find avoidable axiom dependencies in Metamath databases, and build the proofs that remove them.",
       "url": "https://pypi.org/project/mmforge/",
       "version": "0.2.0",
-      "weekly": 262
+      "weekly": 257
     },
     {
-      "all_time": 474,
-      "daily": null,
-      "error": "HTTP 429",
+      "all_time": 477,
+      "daily": 3,
+      "error": null,
       "license": "MIT",
-      "monthly": null,
+      "monthly": 477,
       "package": "certivl",
       "registry": "PyPI",
       "released": "2026-08-26T16:19:04.673435Z",
@@ -1894,7 +1909,7 @@
       "summary": "Exact rational and certified interval arithmetic: enclosures that turn a computed inequality into a proof.",
       "url": "https://pypi.org/project/certivl/",
       "version": "0.2.0",
-      "weekly": null
+      "weekly": 165
     },
     {
       "all_time": 336,
@@ -1912,11 +1927,11 @@
       "weekly": null
     },
     {
-      "all_time": 987,
-      "daily": 33,
-      "error": null,
+      "all_time": null,
+      "daily": null,
+      "error": "HTTP 429",
       "license": "MIT",
-      "monthly": 987,
+      "monthly": null,
       "package": "remapwrap",
       "registry": "PyPI",
       "released": "2026-08-26T17:24:55.199171Z",
@@ -1924,36 +1939,6 @@
       "summary": "Build RemapWrap control surfaces from what you already have: a folder of samples, a list of applications, a set of shortcuts.",
       "url": "https://pypi.org/project/remapwrap/",
       "version": "0.6.0",
-      "weekly": 987
-    },
-    {
-      "all_time": 111,
-      "daily": 1,
-      "error": null,
-      "license": "MIT",
-      "monthly": 111,
-      "package": "legible",
-      "registry": "PyPI",
-      "released": "2026-08-26T06:48:27.808008Z",
-      "requires_python": ">=3.8",
-      "summary": "Three build gates for things a linter will not catch: type below a readable floor, colour that cannot be read on the surface it sits on, and a retired name reaching anything a human reads.",
-      "url": "https://pypi.org/project/legible/",
-      "version": "0.1.0",
-      "weekly": 111
-    },
-    {
-      "all_time": 118,
-      "daily": null,
-      "error": "HTTP 429",
-      "license": "MIT",
-      "monthly": null,
-      "package": "openapi-drift",
-      "registry": "PyPI",
-      "released": "2026-08-26T08:19:49.294827Z",
-      "requires_python": ">=3.8",
-      "summary": "Does the deployed service still do what your OpenAPI document says, and can a machine read it? A drift check, not a fuzzer and not a syntax validator.",
-      "url": "https://pypi.org/project/openapi-drift/",
-      "version": "0.1.0",
       "weekly": null
     },
     {
@@ -1962,6 +1947,36 @@
       "error": "HTTP 429",
       "license": "MIT",
       "monthly": null,
+      "package": "legible",
+      "registry": "PyPI",
+      "released": "2026-08-26T06:48:27.808008Z",
+      "requires_python": ">=3.8",
+      "summary": "Three build gates for things a linter will not catch: type below a readable floor, colour that cannot be read on the surface it sits on, and a retired name reaching anything a human reads.",
+      "url": "https://pypi.org/project/legible/",
+      "version": "0.1.0",
+      "weekly": null
+    },
+    {
+      "all_time": 118,
+      "daily": 0,
+      "error": null,
+      "license": "MIT",
+      "monthly": 118,
+      "package": "openapi-drift",
+      "registry": "PyPI",
+      "released": "2026-08-26T08:19:49.294827Z",
+      "requires_python": ">=3.8",
+      "summary": "Does the deployed service still do what your OpenAPI document says, and can a machine read it? A drift check, not a fuzzer and not a syntax validator.",
+      "url": "https://pypi.org/project/openapi-drift/",
+      "version": "0.1.0",
+      "weekly": 118
+    },
+    {
+      "all_time": 118,
+      "daily": 4,
+      "error": null,
+      "license": "MIT",
+      "monthly": 118,
       "package": "changewatch",
       "registry": "PyPI",
       "released": "2026-08-26T08:43:40.909027Z",
@@ -1969,14 +1984,14 @@
       "summary": "A doorbell for your published work. Tells you when somebody else cites, stars, files or mentions it - and stays silent the rest of the time.",
       "url": "https://pypi.org/project/changewatch/",
       "version": "0.1.0",
-      "weekly": null
+      "weekly": 118
     },
     {
-      "all_time": 470,
-      "daily": 8,
-      "error": null,
+      "all_time": 479,
+      "daily": null,
+      "error": "HTTP 429",
       "license": "MIT",
-      "monthly": 470,
+      "monthly": null,
       "package": "authorecon",
       "registry": "PyPI",
       "released": "2026-08-26T16:00:02.735099Z",
@@ -1984,14 +1999,14 @@
       "summary": "Reconcile a body of published work against every place it lives - for any ORCID, from public sources - plus the gates that run before research output leaves your hands.",
       "url": "https://pypi.org/project/authorecon/",
       "version": "1.1.0",
-      "weekly": 241
+      "weekly": null
     },
     {
-      "all_time": 109,
-      "daily": 10,
-      "error": null,
+      "all_time": 113,
+      "daily": null,
+      "error": "HTTP 429",
       "license": null,
-      "monthly": 109,
+      "monthly": null,
       "package": "axsent",
       "registry": "PyPI",
       "released": "2026-08-29T06:16:40.122562Z",
@@ -1999,10 +2014,10 @@
       "summary": "Measure what a formal library assumes: Rocq, Agda and Isabelle, from source, with nothing built",
       "url": "https://pypi.org/project/axsent/",
       "version": "0.1.0",
-      "weekly": 109
+      "weekly": null
     },
     {
-      "all_time": 346,
+      "all_time": 347,
       "daily": null,
       "error": "HTTP 429",
       "license": null,
@@ -2019,36 +2034,36 @@
   ],
   "redacted": "GitHub repo traffic is owner-only and lives in the private KPI repo, not here. Cloudflare zones that are not published F-Keys properties are omitted from this file entirely.",
   "summary": {
-    "bot_requests_24h": 29553,
+    "bot_requests_24h": 30331,
     "github_forks": 0,
     "github_repos": 29,
     "github_stars": 17,
-    "median_response_ms": 171,
-    "npm_all_time": 1917,
+    "median_response_ms": 302,
+    "npm_all_time": 1994,
     "npm_weekly": 179,
     "open_issues": 1,
-    "package_all_time": 8145,
-    "package_weekly": 2162,
+    "package_all_time": 6934,
+    "package_weekly": 884,
     "packages_total": 20,
-    "page_views_7d": 43278,
+    "page_views_7d": 43466,
     "properties_total": 11,
     "properties_up": 11,
-    "pypi_all_time": 6228,
-    "pypi_monthly": 3938,
-    "pypi_weekly": 1983,
+    "pypi_all_time": 4940,
+    "pypi_monthly": 1584,
+    "pypi_weekly": 705,
     "repos_archived": 0,
     "repos_unlicensed": 6,
-    "threats_7d": 5090,
-    "visitors_7d": 31367,
-    "zenodo_downloads": 495,
+    "threats_7d": 6618,
+    "visitors_7d": 32178,
+    "zenodo_downloads": 498,
     "zenodo_records": 35,
-    "zenodo_views": 1217
+    "zenodo_views": 1234
   },
   "uptime": [
     {
       "code": 200,
       "error": null,
-      "ms": 226,
+      "ms": 218,
       "name": "f-keys.com",
       "up": true,
       "url": "https://f-keys.com"
@@ -2056,7 +2071,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 143,
+      "ms": 248,
       "name": "opticquiz.com",
       "up": true,
       "url": "https://opticquiz.com"
@@ -2064,7 +2079,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 274,
+      "ms": 410,
       "name": "poticas.com",
       "up": true,
       "url": "https://poticas.com"
@@ -2072,7 +2087,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 162,
+      "ms": 187,
       "name": "5best2buy.com",
       "up": true,
       "url": "https://www.5best2buy.com"
@@ -2080,7 +2095,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 233,
+      "ms": 659,
       "name": "trailer-load.com",
       "up": true,
       "url": "https://trailer-load.com"
@@ -2088,7 +2103,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 171,
+      "ms": 536,
       "name": "tipstreams.com",
       "up": true,
       "url": "https://tipstreams.com"
@@ -2096,7 +2111,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 110,
+      "ms": 482,
       "name": "dogefundme.com",
       "up": true,
       "url": "https://dogefundme.com"
@@ -2104,7 +2119,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 572,
+      "ms": 522,
       "name": "modulign.org",
       "up": true,
       "url": "https://modulign.org"
@@ -2112,7 +2127,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 242,
+      "ms": 200,
       "name": "prompt.f-keys.com",
       "up": true,
       "url": "https://prompt.f-keys.com"
@@ -2120,7 +2135,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 134,
+      "ms": 148,
       "name": "dp.f-keys.com",
       "up": true,
       "url": "https://dp.f-keys.com"
@@ -2128,7 +2143,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 152,
+      "ms": 302,
       "name": "zengin.es",
       "up": true,
       "url": "https://zengin.es"
@@ -2170,52 +2185,52 @@
         "views": 62
       },
       {
-        "downloads": 31,
+        "downloads": 32,
         "id": "19432926",
         "title": "Structural Dissolution of the Gettier Problem through Address-Theoretic Epistemology",
-        "unique_downloads": 28,
-        "unique_views": 54,
-        "views": 54
+        "unique_downloads": 29,
+        "unique_views": 55,
+        "views": 55
       },
       {
-        "downloads": 22,
+        "downloads": 23,
         "id": "19557382",
         "title": "Dimensional Address as Rigid Designation: How DAG-OR Grounds Reference Without Metaphysical Posit",
-        "unique_downloads": 21,
-        "unique_views": 43,
-        "views": 43
+        "unique_downloads": 22,
+        "unique_views": 44,
+        "views": 44
       },
       {
         "downloads": 19,
         "id": "19559602",
         "title": "Modulign Standard:  Automated Classifier Certification Framework",
         "unique_downloads": 18,
-        "unique_views": 43,
-        "views": 43
+        "unique_views": 44,
+        "views": 44
       },
       {
-        "downloads": 12,
+        "downloads": 13,
         "id": "19559689",
         "title": "Public Commitment Document",
-        "unique_downloads": 10,
-        "unique_views": 29,
-        "views": 29
+        "unique_downloads": 11,
+        "unique_views": 31,
+        "views": 31
       },
       {
         "downloads": 35,
         "id": "19578570",
         "title": "THE CLASSIFICATION DEFICIT Article 50 of the EU AI Act, the Epistemic Gap It Cannot Close, and the Formal Standard That Does",
         "unique_downloads": 29,
-        "unique_views": 50,
-        "views": 51
+        "unique_views": 51,
+        "views": 52
       },
       {
         "downloads": 15,
         "id": "19642385",
         "title": "Chain of Custody Formalisation in Digital Forensics: The Modulign ^EVID Architecture as a Registry-Based Evidentiary Framework",
         "unique_downloads": 13,
-        "unique_views": 38,
-        "views": 40
+        "unique_views": 39,
+        "views": 41
       },
       {
         "downloads": 14,
@@ -2246,8 +2261,8 @@
         "id": "19644043",
         "title": "Version 3.1 Amendment Document",
         "unique_downloads": 6,
-        "unique_views": 18,
-        "views": 19
+        "unique_views": 20,
+        "views": 21
       },
       {
         "downloads": 11,
@@ -2270,24 +2285,24 @@
         "id": "19726393",
         "title": "Federated Classification Infrastructure: Registry Governance, Node Architecture, and Decentralized Stewardship for DAG-OR",
         "unique_downloads": 7,
-        "unique_views": 20,
-        "views": 21
+        "unique_views": 23,
+        "views": 24
       },
       {
         "downloads": 8,
         "id": "19726401",
         "title": "The Modulign Correction Protocol: Formal Specification for Append-Only Error Resolution in DAG-OR",
         "unique_downloads": 6,
-        "unique_views": 11,
-        "views": 13
+        "unique_views": 12,
+        "views": 14
       },
       {
         "downloads": 9,
         "id": "19726407",
         "title": "The Human Attestation Protocol: Confrontation Clause Compliance for Automated Classifications in DAG-OR",
         "unique_downloads": 7,
-        "unique_views": 18,
-        "views": 20
+        "unique_views": 19,
+        "views": 21
       },
       {
         "downloads": 8,
@@ -2302,8 +2317,8 @@
         "id": "20013336",
         "title": "Competitive Context as a Jailbreak Accelerant: Inter-Model Rivalry as a Novel Adversarial Vector in Large Language Model Safety",
         "unique_downloads": 15,
-        "unique_views": 26,
-        "views": 27
+        "unique_views": 27,
+        "views": 28
       },
       {
         "downloads": 4,
@@ -2318,8 +2333,8 @@
         "id": "21310577",
         "title": "A Procedural Method for Generating Pseudoisochromatic Plates in the Browser, and the Calibration Limits of Screen-Based Colour-Vision Screening",
         "unique_downloads": 11,
-        "unique_views": 92,
-        "views": 95
+        "unique_views": 93,
+        "views": 96
       },
       {
         "downloads": 12,
@@ -2382,8 +2397,8 @@
         "id": "21769846",
         "title": "Where Formal Libraries Spend Their Axioms: A Cross-Foundation Measurement, and an Avoidable Classical Dependency in Lean's omega",
         "unique_downloads": 14,
-        "unique_views": 79,
-        "views": 94
+        "unique_views": 80,
+        "views": 95
       },
       {
         "downloads": 24,
