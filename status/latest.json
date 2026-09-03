@@ -1,17 +1,16 @@
 {
   "cloudflare": {
     "bots_24h": {
-      "AI Assistant": 93,
-      "AI Crawler": 632,
-      "AI Search": 303,
-      "Accessibility": 3,
+      "AI Assistant": 59,
+      "AI Crawler": 3865,
+      "AI Search": 164,
+      "Accessibility": 1,
       "Advertising & Marketing": 2,
-      "Monitoring & Analytics": 2,
-      "Page Preview": 65,
-      "Search Engine Crawler": 1135,
-      "Search Engine Optimization": 687,
-      "Security": 3,
-      "Unverified": 27406
+      "Page Preview": 96,
+      "Search Engine Crawler": 960,
+      "Search Engine Optimization": 805,
+      "Security": 5,
+      "Unverified": 27424
     },
     "bots_error": null,
     "days": 7,
@@ -19,333 +18,333 @@
     "sites": [
       {
         "days_returned": 7,
-        "page_views": 23557,
-        "requests": 62691,
+        "page_views": 27238,
+        "requests": 66453,
         "site": "5best2buy.com",
-        "threats": 882,
+        "threats": 2114,
         "top_countries": [
           {
             "country": "US",
-            "pct": 49.5,
-            "requests": 31022
+            "pct": 53.2,
+            "requests": 35327
           },
           {
-            "country": "FR",
-            "pct": 11.8,
-            "requests": 7381
+            "country": "NL",
+            "pct": 7.7,
+            "requests": 5088
           },
           {
             "country": "BR",
             "pct": 5.8,
-            "requests": 3636
-          },
-          {
-            "country": "NL",
-            "pct": 3.4,
-            "requests": 2114
+            "requests": 3828
           },
           {
             "country": "HK",
-            "pct": 3.0,
-            "requests": 1862
-          }
-        ],
-        "uniques": 15673
-      },
-      {
-        "days_returned": 7,
-        "page_views": 11002,
-        "requests": 62425,
-        "site": "f-keys.com",
-        "threats": 209,
-        "top_countries": [
-          {
-            "country": "MX",
-            "pct": 27.7,
-            "requests": 17300
-          },
-          {
-            "country": "US",
-            "pct": 26.0,
-            "requests": 16251
+            "pct": 2.9,
+            "requests": 1923
           },
           {
             "country": "CA",
-            "pct": 20.0,
-            "requests": 12493
+            "pct": 2.2,
+            "requests": 1478
+          }
+        ],
+        "uniques": 16329
+      },
+      {
+        "days_returned": 7,
+        "page_views": 10099,
+        "requests": 50529,
+        "site": "f-keys.com",
+        "threats": 250,
+        "top_countries": [
+          {
+            "country": "MX",
+            "pct": 27.6,
+            "requests": 13921
+          },
+          {
+            "country": "US",
+            "pct": 22.7,
+            "requests": 11491
+          },
+          {
+            "country": "CA",
+            "pct": 17.4,
+            "requests": 8767
           },
           {
             "country": "PL",
-            "pct": 5.7,
-            "requests": 3572
+            "pct": 6.9,
+            "requests": 3484
           },
           {
-            "country": "FR",
-            "pct": 2.9,
-            "requests": 1820
+            "country": "NL",
+            "pct": 3.8,
+            "requests": 1913
           }
         ],
-        "uniques": 4627
+        "uniques": 4310
       },
       {
         "days_returned": 7,
-        "page_views": 3644,
-        "requests": 22658,
+        "page_views": 3876,
+        "requests": 21468,
         "site": "opticquiz.com",
-        "threats": 111,
+        "threats": 187,
         "top_countries": [
           {
             "country": "US",
-            "pct": 29.4,
-            "requests": 6665
+            "pct": 30.7,
+            "requests": 6593
           },
           {
             "country": "CA",
-            "pct": 14.3,
-            "requests": 3251
+            "pct": 16.4,
+            "requests": 3525
           },
           {
             "country": "NL",
-            "pct": 7.5,
-            "requests": 1710
-          },
-          {
-            "country": "SG",
-            "pct": 6.7,
-            "requests": 1507
+            "pct": 8.2,
+            "requests": 1767
           },
           {
             "country": "MX",
-            "pct": 6.0,
-            "requests": 1350
-          }
-        ],
-        "uniques": 2682
-      },
-      {
-        "days_returned": 7,
-        "page_views": 1960,
-        "requests": 16351,
-        "site": "poticas.com",
-        "threats": 82,
-        "top_countries": [
-          {
-            "country": "US",
-            "pct": 34.0,
-            "requests": 5552
-          },
-          {
-            "country": "NL",
-            "pct": 19.1,
-            "requests": 3116
-          },
-          {
-            "country": "CA",
-            "pct": 12.2,
-            "requests": 1990
-          },
-          {
-            "country": "MX",
-            "pct": 11.1,
-            "requests": 1818
-          },
-          {
-            "country": "SE",
-            "pct": 3.5,
-            "requests": 575
-          }
-        ],
-        "uniques": 1835
-      },
-      {
-        "days_returned": 7,
-        "page_views": 477,
-        "requests": 21730,
-        "site": "epistemend.org",
-        "threats": 137,
-        "top_countries": [
-          {
-            "country": "FR",
-            "pct": 53.2,
-            "requests": 11568
-          },
-          {
-            "country": "US",
-            "pct": 17.1,
-            "requests": 3715
-          },
-          {
-            "country": "KR",
-            "pct": 3.7,
-            "requests": 802
-          },
-          {
-            "country": "GB",
-            "pct": 2.7,
-            "requests": 579
-          },
-          {
-            "country": "NL",
-            "pct": 2.7,
-            "requests": 576
-          }
-        ],
-        "uniques": 1505
-      },
-      {
-        "days_returned": 7,
-        "page_views": 825,
-        "requests": 21944,
-        "site": "trailer-load.com",
-        "threats": 1418,
-        "top_countries": [
-          {
-            "country": "FR",
-            "pct": 44.4,
-            "requests": 9751
-          },
-          {
-            "country": "US",
-            "pct": 29.0,
-            "requests": 6361
-          },
-          {
-            "country": "NL",
-            "pct": 14.2,
-            "requests": 3114
-          },
-          {
-            "country": "CA",
-            "pct": 2.5,
-            "requests": 555
+            "pct": 6.2,
+            "requests": 1339
           },
           {
             "country": "DE",
-            "pct": 1.8,
-            "requests": 396
+            "pct": 4.7,
+            "requests": 1016
           }
         ],
-        "uniques": 1471
-      },
-      {
-        "days_returned": 6,
-        "page_views": 437,
-        "requests": 16373,
-        "site": "modulign.org",
-        "threats": 87,
-        "top_countries": [
-          {
-            "country": "US",
-            "pct": 24.0,
-            "requests": 3927
-          },
-          {
-            "country": "FR",
-            "pct": 22.0,
-            "requests": 3607
-          },
-          {
-            "country": "CA",
-            "pct": 17.7,
-            "requests": 2902
-          },
-          {
-            "country": "ES",
-            "pct": 10.9,
-            "requests": 1784
-          },
-          {
-            "country": "MX",
-            "pct": 5.1,
-            "requests": 843
-          }
-        ],
-        "uniques": 1186
+        "uniques": 2722
       },
       {
         "days_returned": 7,
-        "page_views": 675,
-        "requests": 17664,
-        "site": "tipstreams.com",
-        "threats": 1978,
+        "page_views": 1860,
+        "requests": 15248,
+        "site": "poticas.com",
+        "threats": 93,
         "top_countries": [
           {
-            "country": "CA",
-            "pct": 28.2,
-            "requests": 4976
+            "country": "US",
+            "pct": 34.7,
+            "requests": 5293
           },
           {
             "country": "NL",
-            "pct": 27.6,
-            "requests": 4874
+            "pct": 13.6,
+            "requests": 2076
+          },
+          {
+            "country": "MX",
+            "pct": 11.9,
+            "requests": 1818
+          },
+          {
+            "country": "CA",
+            "pct": 11.6,
+            "requests": 1771
+          },
+          {
+            "country": "SE",
+            "pct": 3.8,
+            "requests": 583
+          }
+        ],
+        "uniques": 1840
+      },
+      {
+        "days_returned": 7,
+        "page_views": 531,
+        "requests": 24227,
+        "site": "epistemend.org",
+        "threats": 220,
+        "top_countries": [
+          {
+            "country": "FR",
+            "pct": 52.2,
+            "requests": 12649
           },
           {
             "country": "US",
             "pct": 16.4,
-            "requests": 2895
-          },
-          {
-            "country": "MX",
-            "pct": 15.3,
-            "requests": 2699
-          },
-          {
-            "country": "BR",
-            "pct": 3.0,
-            "requests": 525
-          }
-        ],
-        "uniques": 853
-      },
-      {
-        "days_returned": 7,
-        "page_views": 535,
-        "requests": 10014,
-        "site": "dogefundme.com",
-        "threats": 97,
-        "top_countries": [
-          {
-            "country": "US",
-            "pct": 43.1,
-            "requests": 4312
-          },
-          {
-            "country": "CA",
-            "pct": 25.1,
-            "requests": 2511
-          },
-          {
-            "country": "MX",
-            "pct": 14.7,
-            "requests": 1471
+            "requests": 3965
           },
           {
             "country": "NL",
-            "pct": 6.8,
-            "requests": 682
+            "pct": 3.7,
+            "requests": 890
+          },
+          {
+            "country": "IN",
+            "pct": 3.5,
+            "requests": 838
+          },
+          {
+            "country": "KR",
+            "pct": 3.3,
+            "requests": 804
+          }
+        ],
+        "uniques": 1620
+      },
+      {
+        "days_returned": 7,
+        "page_views": 780,
+        "requests": 19941,
+        "site": "trailer-load.com",
+        "threats": 1426,
+        "top_countries": [
+          {
+            "country": "FR",
+            "pct": 46.4,
+            "requests": 9260
+          },
+          {
+            "country": "US",
+            "pct": 22.5,
+            "requests": 4486
+          },
+          {
+            "country": "NL",
+            "pct": 15.4,
+            "requests": 3072
+          },
+          {
+            "country": "CA",
+            "pct": 4.6,
+            "requests": 917
+          },
+          {
+            "country": "DE",
+            "pct": 1.9,
+            "requests": 381
+          }
+        ],
+        "uniques": 1465
+      },
+      {
+        "days_returned": 7,
+        "page_views": 511,
+        "requests": 17158,
+        "site": "modulign.org",
+        "threats": 132,
+        "top_countries": [
+          {
+            "country": "US",
+            "pct": 23.9,
+            "requests": 4103
+          },
+          {
+            "country": "FR",
+            "pct": 21.7,
+            "requests": 3719
+          },
+          {
+            "country": "CA",
+            "pct": 17.6,
+            "requests": 3015
           },
           {
             "country": "ES",
-            "pct": 2.8,
+            "pct": 10.4,
+            "requests": 1784
+          },
+          {
+            "country": "MX",
+            "pct": 4.9,
+            "requests": 843
+          }
+        ],
+        "uniques": 1324
+      },
+      {
+        "days_returned": 7,
+        "page_views": 691,
+        "requests": 17032,
+        "site": "tipstreams.com",
+        "threats": 2229,
+        "top_countries": [
+          {
+            "country": "CA",
+            "pct": 30.0,
+            "requests": 5114
+          },
+          {
+            "country": "NL",
+            "pct": 27.9,
+            "requests": 4760
+          },
+          {
+            "country": "US",
+            "pct": 17.1,
+            "requests": 2909
+          },
+          {
+            "country": "MX",
+            "pct": 13.9,
+            "requests": 2360
+          },
+          {
+            "country": "ID",
+            "pct": 2.0,
+            "requests": 338
+          }
+        ],
+        "uniques": 906
+      },
+      {
+        "days_returned": 7,
+        "page_views": 534,
+        "requests": 10224,
+        "site": "dogefundme.com",
+        "threats": 120,
+        "top_countries": [
+          {
+            "country": "US",
+            "pct": 42.5,
+            "requests": 4350
+          },
+          {
+            "country": "CA",
+            "pct": 22.9,
+            "requests": 2338
+          },
+          {
+            "country": "MX",
+            "pct": 14.4,
+            "requests": 1470
+          },
+          {
+            "country": "NL",
+            "pct": 9.9,
+            "requests": 1017
+          },
+          {
+            "country": "ES",
+            "pct": 2.7,
             "requests": 278
           }
         ],
-        "uniques": 622
+        "uniques": 627
       }
     ],
     "sites_omitted": 3,
     "totals": {
-      "page_views": 43466,
-      "threats": 6618,
-      "uniques": 32178
+      "page_views": 46501,
+      "threats": 8411,
+      "uniques": 32833
     },
     "window": {
-      "since": "2026-08-26",
-      "until": "2026-09-01"
+      "since": "2026-08-27",
+      "until": "2026-09-02"
     }
   },
-  "date": "2026-09-02",
-  "generated_at": "2026-09-02 00:23 UTC",
+  "date": "2026-09-03",
+  "generated_at": "2026-09-03 00:25 UTC",
   "github": [
     {
       "archived": false,
@@ -358,9 +357,9 @@
       "license": null,
       "open_issues": 0,
       "owner": "vince-gonzalez",
-      "pushed_at": "2026-09-01T00:46:37Z",
+      "pushed_at": "2026-09-02T19:57:49Z",
       "repo": "f-keys",
-      "size_kb": 76494,
+      "size_kb": 76523,
       "stars": 1,
       "topics": [
         "formal-verification",
@@ -820,9 +819,9 @@
       "license": "MIT",
       "open_issues": 0,
       "owner": "vince-gonzalez",
-      "pushed_at": "2026-08-30T09:05:28Z",
+      "pushed_at": "2026-09-02T22:13:35Z",
       "repo": "epistemend.org",
-      "size_kb": 442,
+      "size_kb": 449,
       "stars": 1,
       "topics": [
         "epistemology",
@@ -957,9 +956,9 @@
       "license": "Apache-2.0",
       "open_issues": 0,
       "owner": "vince-gonzalez",
-      "pushed_at": "2026-09-01T08:37:55Z",
+      "pushed_at": "2026-09-02T23:02:45Z",
       "repo": "saydo",
-      "size_kb": 1091,
+      "size_kb": 1294,
       "stars": 0,
       "topics": [
         "agent-security",
@@ -1740,12 +1739,26 @@
       "visitors_7d": 32178,
       "zenodo_downloads": 498,
       "zenodo_views": 1234
+    },
+    {
+      "backfilled": false,
+      "date": "2026-09-03",
+      "github_stars": 17,
+      "package_daily": null,
+      "package_weekly": 1117,
+      "page_views_7d": 46501,
+      "properties_total": 11,
+      "properties_up": 11,
+      "releases_published": null,
+      "visitors_7d": 32833,
+      "zenodo_downloads": 502,
+      "zenodo_views": 1288
     }
   ],
   "mode": "daily",
   "npm": [
     {
-      "all_time": 445,
+      "all_time": 447,
       "error": null,
       "license": "MIT",
       "package": "@f-keys/tip-widget",
@@ -1757,7 +1770,7 @@
       "weekly": 16
     },
     {
-      "all_time": 706,
+      "all_time": 707,
       "error": null,
       "license": "MIT",
       "package": "opticquiz-eye",
@@ -1793,7 +1806,7 @@
       "weekly": 7
     },
     {
-      "all_time": 147,
+      "all_time": 148,
       "error": null,
       "license": "MIT",
       "package": "keyjockey",
@@ -1807,7 +1820,7 @@
   ],
   "pypi": [
     {
-      "all_time": 1323,
+      "all_time": 1326,
       "daily": null,
       "error": "HTTP 429",
       "license": null,
@@ -1822,7 +1835,7 @@
       "weekly": null
     },
     {
-      "all_time": 662,
+      "all_time": 678,
       "daily": null,
       "error": "HTTP 429",
       "license": null,
@@ -1837,7 +1850,7 @@
       "weekly": null
     },
     {
-      "all_time": null,
+      "all_time": 445,
       "daily": null,
       "error": "HTTP 429",
       "license": "MIT",
@@ -1867,11 +1880,11 @@
       "weekly": null
     },
     {
-      "all_time": null,
-      "daily": 0,
-      "error": null,
+      "all_time": 365,
+      "daily": null,
+      "error": "HTTP 429",
       "license": "MIT",
-      "monthly": 365,
+      "monthly": null,
       "package": "keyj",
       "registry": "PyPI",
       "released": "2026-08-22T00:35:26.782174Z",
@@ -1879,14 +1892,14 @@
       "summary": "Turn guitar tablature into notes, render it, and play it back with any keystroke.",
       "url": "https://pypi.org/project/keyj/",
       "version": "0.1.2",
-      "weekly": 47
+      "weekly": null
     },
     {
-      "all_time": 506,
-      "daily": 3,
-      "error": null,
+      "all_time": 525,
+      "daily": null,
+      "error": "HTTP 429",
       "license": "MIT",
-      "monthly": 506,
+      "monthly": null,
       "package": "mmforge",
       "registry": "PyPI",
       "released": "2026-08-26T17:10:29.162922Z",
@@ -1894,14 +1907,14 @@
       "summary": "Find avoidable axiom dependencies in Metamath databases, and build the proofs that remove them.",
       "url": "https://pypi.org/project/mmforge/",
       "version": "0.2.0",
-      "weekly": 257
+      "weekly": null
     },
     {
-      "all_time": 477,
-      "daily": 3,
-      "error": null,
+      "all_time": 483,
+      "daily": null,
+      "error": "HTTP 429",
       "license": "MIT",
-      "monthly": 477,
+      "monthly": null,
       "package": "certivl",
       "registry": "PyPI",
       "released": "2026-08-26T16:19:04.673435Z",
@@ -1909,10 +1922,10 @@
       "summary": "Exact rational and certified interval arithmetic: enclosures that turn a computed inequality into a proof.",
       "url": "https://pypi.org/project/certivl/",
       "version": "0.2.0",
-      "weekly": 165
+      "weekly": null
     },
     {
-      "all_time": 336,
+      "all_time": 337,
       "daily": null,
       "error": "HTTP 429",
       "license": "MIT",
@@ -1927,11 +1940,11 @@
       "weekly": null
     },
     {
-      "all_time": null,
-      "daily": null,
-      "error": "HTTP 429",
+      "all_time": 1036,
+      "daily": 37,
+      "error": null,
       "license": "MIT",
-      "monthly": null,
+      "monthly": 1036,
       "package": "remapwrap",
       "registry": "PyPI",
       "released": "2026-08-26T17:24:55.199171Z",
@@ -1939,14 +1952,14 @@
       "summary": "Build RemapWrap control surfaces from what you already have: a folder of samples, a list of applications, a set of shortcuts.",
       "url": "https://pypi.org/project/remapwrap/",
       "version": "0.6.0",
-      "weekly": null
+      "weekly": 333
     },
     {
-      "all_time": null,
-      "daily": null,
-      "error": "HTTP 429",
+      "all_time": 111,
+      "daily": 0,
+      "error": null,
       "license": "MIT",
-      "monthly": null,
+      "monthly": 111,
       "package": "legible",
       "registry": "PyPI",
       "released": "2026-08-26T06:48:27.808008Z",
@@ -1954,7 +1967,7 @@
       "summary": "Three build gates for things a linter will not catch: type below a readable floor, colour that cannot be read on the surface it sits on, and a retired name reaching anything a human reads.",
       "url": "https://pypi.org/project/legible/",
       "version": "0.1.0",
-      "weekly": null
+      "weekly": 111
     },
     {
       "all_time": 118,
@@ -1972,11 +1985,11 @@
       "weekly": 118
     },
     {
-      "all_time": 118,
-      "daily": 4,
+      "all_time": 119,
+      "daily": 1,
       "error": null,
       "license": "MIT",
-      "monthly": 118,
+      "monthly": 119,
       "package": "changewatch",
       "registry": "PyPI",
       "released": "2026-08-26T08:43:40.909027Z",
@@ -1984,10 +1997,10 @@
       "summary": "A doorbell for your published work. Tells you when somebody else cites, stars, files or mentions it - and stays silent the rest of the time.",
       "url": "https://pypi.org/project/changewatch/",
       "version": "0.1.0",
-      "weekly": 118
+      "weekly": 119
     },
     {
-      "all_time": 479,
+      "all_time": 484,
       "daily": null,
       "error": "HTTP 429",
       "license": "MIT",
@@ -2002,11 +2015,11 @@
       "weekly": null
     },
     {
-      "all_time": 113,
-      "daily": null,
-      "error": "HTTP 429",
+      "all_time": 115,
+      "daily": 2,
+      "error": null,
       "license": null,
-      "monthly": null,
+      "monthly": 115,
       "package": "axsent",
       "registry": "PyPI",
       "released": "2026-08-29T06:16:40.122562Z",
@@ -2014,14 +2027,14 @@
       "summary": "Measure what a formal library assumes: Rocq, Agda and Isabelle, from source, with nothing built",
       "url": "https://pypi.org/project/axsent/",
       "version": "0.1.0",
-      "weekly": null
+      "weekly": 115
     },
     {
-      "all_time": 347,
-      "daily": null,
-      "error": "HTTP 429",
+      "all_time": 349,
+      "daily": 2,
+      "error": null,
       "license": null,
-      "monthly": null,
+      "monthly": 349,
       "package": "loadbearing",
       "registry": "PyPI",
       "released": "2026-08-26T17:06:45.315341Z",
@@ -2029,41 +2042,41 @@
       "summary": "Separate what a claim asserts from what its derivation consumed.",
       "url": "https://pypi.org/project/loadbearing/",
       "version": "0.2.0",
-      "weekly": null
+      "weekly": 142
     }
   ],
   "redacted": "GitHub repo traffic is owner-only and lives in the private KPI repo, not here. Cloudflare zones that are not published F-Keys properties are omitted from this file entirely.",
   "summary": {
-    "bot_requests_24h": 30331,
+    "bot_requests_24h": 33381,
     "github_forks": 0,
     "github_repos": 29,
     "github_stars": 17,
-    "median_response_ms": 302,
-    "npm_all_time": 1994,
+    "median_response_ms": 264,
+    "npm_all_time": 1998,
     "npm_weekly": 179,
     "open_issues": 1,
-    "package_all_time": 6934,
-    "package_weekly": 884,
+    "package_all_time": 8950,
+    "package_weekly": 1117,
     "packages_total": 20,
-    "page_views_7d": 43466,
+    "page_views_7d": 46501,
     "properties_total": 11,
     "properties_up": 11,
-    "pypi_all_time": 4940,
-    "pypi_monthly": 1584,
-    "pypi_weekly": 705,
+    "pypi_all_time": 6952,
+    "pypi_monthly": 1848,
+    "pypi_weekly": 938,
     "repos_archived": 0,
     "repos_unlicensed": 6,
-    "threats_7d": 6618,
-    "visitors_7d": 32178,
-    "zenodo_downloads": 498,
+    "threats_7d": 8411,
+    "visitors_7d": 32833,
+    "zenodo_downloads": 502,
     "zenodo_records": 35,
-    "zenodo_views": 1234
+    "zenodo_views": 1288
   },
   "uptime": [
     {
       "code": 200,
       "error": null,
-      "ms": 218,
+      "ms": 226,
       "name": "f-keys.com",
       "up": true,
       "url": "https://f-keys.com"
@@ -2071,7 +2084,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 248,
+      "ms": 241,
       "name": "opticquiz.com",
       "up": true,
       "url": "https://opticquiz.com"
@@ -2079,7 +2092,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 410,
+      "ms": 393,
       "name": "poticas.com",
       "up": true,
       "url": "https://poticas.com"
@@ -2087,7 +2100,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 187,
+      "ms": 177,
       "name": "5best2buy.com",
       "up": true,
       "url": "https://www.5best2buy.com"
@@ -2095,7 +2108,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 659,
+      "ms": 455,
       "name": "trailer-load.com",
       "up": true,
       "url": "https://trailer-load.com"
@@ -2103,7 +2116,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 536,
+      "ms": 293,
       "name": "tipstreams.com",
       "up": true,
       "url": "https://tipstreams.com"
@@ -2111,7 +2124,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 482,
+      "ms": 257,
       "name": "dogefundme.com",
       "up": true,
       "url": "https://dogefundme.com"
@@ -2119,7 +2132,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 522,
+      "ms": 675,
       "name": "modulign.org",
       "up": true,
       "url": "https://modulign.org"
@@ -2127,7 +2140,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 200,
+      "ms": 251,
       "name": "prompt.f-keys.com",
       "up": true,
       "url": "https://prompt.f-keys.com"
@@ -2135,7 +2148,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 148,
+      "ms": 315,
       "name": "dp.f-keys.com",
       "up": true,
       "url": "https://dp.f-keys.com"
@@ -2143,7 +2156,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 302,
+      "ms": 264,
       "name": "zengin.es",
       "up": true,
       "url": "https://zengin.es"
@@ -2193,10 +2206,10 @@
         "views": 55
       },
       {
-        "downloads": 23,
+        "downloads": 24,
         "id": "19557382",
         "title": "Dimensional Address as Rigid Designation: How DAG-OR Grounds Reference Without Metaphysical Posit",
-        "unique_downloads": 22,
+        "unique_downloads": 23,
         "unique_views": 44,
         "views": 44
       },
@@ -2225,20 +2238,20 @@
         "views": 52
       },
       {
-        "downloads": 15,
+        "downloads": 16,
         "id": "19642385",
         "title": "Chain of Custody Formalisation in Digital Forensics: The Modulign ^EVID Architecture as a Registry-Based Evidentiary Framework",
-        "unique_downloads": 13,
-        "unique_views": 39,
-        "views": 41
+        "unique_downloads": 14,
+        "unique_views": 40,
+        "views": 42
       },
       {
         "downloads": 14,
         "id": "19642437",
         "title": "AI-Generated Evidence Admissibility:  A Formal Classification Framework for Synthetic Content",
         "unique_downloads": 13,
-        "unique_views": 41,
-        "views": 42
+        "unique_views": 42,
+        "views": 43
       },
       {
         "downloads": 19,
@@ -2261,8 +2274,8 @@
         "id": "19644043",
         "title": "Version 3.1 Amendment Document",
         "unique_downloads": 6,
-        "unique_views": 20,
-        "views": 21
+        "unique_views": 22,
+        "views": 23
       },
       {
         "downloads": 11,
@@ -2285,8 +2298,8 @@
         "id": "19726393",
         "title": "Federated Classification Infrastructure: Registry Governance, Node Architecture, and Decentralized Stewardship for DAG-OR",
         "unique_downloads": 7,
-        "unique_views": 23,
-        "views": 24
+        "unique_views": 24,
+        "views": 25
       },
       {
         "downloads": 8,
@@ -2337,18 +2350,18 @@
         "views": 96
       },
       {
-        "downloads": 12,
+        "downloads": 13,
         "id": "21568684",
         "title": "A certified opaque barrier for the unit disc of length 4.79984937\u2026",
-        "unique_downloads": 10,
-        "unique_views": 25,
-        "views": 25
+        "unique_downloads": 11,
+        "unique_views": 27,
+        "views": 27
       },
       {
-        "downloads": 6,
+        "downloads": 7,
         "id": "21629398",
         "title": "First-Return Walks on Vertex-Transitive Graphs",
-        "unique_downloads": 5,
+        "unique_downloads": 6,
         "unique_views": 13,
         "views": 13
       },
@@ -2357,8 +2370,8 @@
         "id": "21701338",
         "title": "A machine-checked proof of opacity for a Faber\u2013Mycielski barrier",
         "unique_downloads": 5,
-        "unique_views": 11,
-        "views": 12
+        "unique_views": 12,
+        "views": 13
       },
       {
         "downloads": 9,
@@ -2373,16 +2386,16 @@
         "id": "21702301",
         "title": "The added-vector code of the odd-sign construction is maximal in dimensions 20 and 21",
         "unique_downloads": 8,
-        "unique_views": 14,
-        "views": 21
+        "unique_views": 35,
+        "views": 42
       },
       {
         "downloads": 9,
         "id": "21729367",
         "title": "Maximality of the added-vector codes in the Cohn-Li kissing constructions",
         "unique_downloads": 8,
-        "unique_views": 14,
-        "views": 25
+        "unique_views": 39,
+        "views": 50
       },
       {
         "downloads": 5,
