@@ -2633,6 +2633,7 @@ gaming &middot; formal methods &middot; the open web.</p>
 # asks for an email instead, so the page is never a dead end.
 PAY_AUDIT = "https://buy.stripe.com/bJecN54tY6oD8vJd3N4Ni06"
 PAY_BUILD = "https://buy.stripe.com/3cIaEXd0u00fh2fe7R4Ni07"
+PAY_HOST  = "https://buy.stripe.com/eVq5kD5y200f27l8Nx4Ni08"
 
 AUDIT_DOC = """
 <div class="setup">
@@ -2739,6 +2740,7 @@ INTAKE_DOC = """
   <div class="setup-foot" style="border-top:none;padding-top:0;">
     <span class="grow">Already know you want it? The build is payable here.</span>
     <a class="btn" href="%%PAY_BUILD%%">Pay the $100 build</a>
+    <a class="btn" href="%%PAY_HOST%%">Start the $75/mo</a>
   </div>
 </div>
 
@@ -3950,7 +3952,7 @@ def main():
 
     written.append((os.path.join("intake", "index.html"), shell(
         "Websites for local business \u2014 F-Keys", "F-Keys\\Websites",
-        INTAKE_DOC.replace("%%PAY_BUILD%%", PAY_BUILD), "1 item",
+        INTAKE_DOC.replace("%%PAY_BUILD%%", PAY_BUILD).replace("%%PAY_HOST%%", PAY_HOST), "1 item",
         description="$100 to build your website. $75/month to keep it "
                     "running. Punta Gorda and Southwest Florida.",
         canonical="https://f-keys.com/intake/", ld=organization())))
