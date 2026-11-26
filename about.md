@@ -1,6 +1,6 @@
 # Record — F-Keys Creative
 
-> The record of Vincent Gonzalez and F-Keys Creative LLC: contributions merged into curl, Caddy and Metamath, published research with DOIs, and the business filings.
+> The record of F-Keys Creative LLC: the Florida and federal filings, and fixes merged into curl and Caddy.
 
 Canonical: https://f-keys.com/about.html
 

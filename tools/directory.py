@@ -29,7 +29,6 @@ WINGS = [
       ("Security Check", "Security headers read against the OWASP standard, with the fix applied.", "early", "/securitycheck/"),
       ("Prompt Check", "A system prompt run against a live model: which rules hold, which break, and the rewrite.", "early", "/promptcheck/"),
       ("Custom engineering", "Quoted per job.", "paid", "/contact.html"),
-      ("Pre-publish gate", "A check that runs before anything is published.", "coming", None),
     ]),
   ]),
   ("software", "F2", "Software", "Applications and the packages behind them.", [
@@ -47,6 +46,14 @@ WINGS = [
       ("keyjockey", "Guitar tablature to notes: eight tunings, capo offsets, MIDI and frequency.", "pkg", "/keyjockey/"),
       ("LeadSeer", "Finds the local businesses that still have no website.", "work", "/leadseer/"),
     ]),
+    ("Build checks", False, [
+      ("a11yhat", "An open WCAG 2.2 accessibility machine.", "pub", GH + "a11yhat"),
+      ("legible", "Three build gates: unreadable type, unreadable color, a retired name.", "pkg", "/legible/"),
+      ("contrast-gate", "Fails a build when a declared color cannot be read on its surface.", "pub", GH + "contrast-gate"),
+      ("typefloor", "Fails a build when type is declared below a readable floor.", "pub", GH + "typefloor"),
+      ("openapi-drift", "Has your API drifted from its spec, and can a machine still read it?", "pkg", "/openapi-drift/"),
+      ("changewatch", "A doorbell for your published work. Silent until somebody else acts.", "pkg", "/changewatch/"),
+    ]),
   ]),
   ("hardware", "F3", "Hardware", "Devices, and the software that runs them.", [
     ("", False, [
@@ -57,108 +64,7 @@ WINGS = [
       ("Stream Sniper", "A spare mini PC shows a channel fullscreen the moment it goes live.", "device", "/streamsniper/"),
     ]),
   ]),
-  ("engineering", "F4", "Engineering", "Formal mathematics, measurement, and the checks this work ships through.", [
-    ("Research tools", False, [
-      ("gonzalgo", "Which axioms a Lean 4 or Metamath theorem spends rather than inherits. With the Kernel Index tables.", "pub", "/gonzalgo/"),
-      ("mmforge", "Finds avoidable axiom dependencies in Metamath and builds the proofs that remove them.", "pkg", "/mmforge/"),
-      ("axsent", "What a formal library assumes, measured from source: Rocq, Agda and Isabelle.", "pkg", "/axsent/"),
-      ("rocqaxioms", "Source-only axiom readers that separate mathematical assumptions from interface obligations.", "pub", GH + "rocqaxioms"),
-      ("mmrewrap", "Rewraps Metamath comments byte-exact, and names every case it refuses.", "pub", GH + "mmrewrap"),
-      ("loadbearing", "What a claim asserts, separated from what its derivation consumed.", "pkg", "/loadbearing/"),
-      ("certivl", "Certified interval arithmetic: an enclosure that turns a computed inequality into a proof.", "pkg", "/certivl/"),
-      ("certified-covers", "Certified computation for the Lebesgue universal cover and related problems.", "pub", GH + "certified-covers"),
-      ("plateaudit", "Measures color-vision plates from the stimulus a browser actually delivers.", "pub", GH + "plateaudit"),
-      ("ishihara", "Generates color-vision plates, reproducible from a seed.", "pkg", "/ishihara/"),
-      ("Modulign", "A dimensional address grammar for observable reality.", "pub", "https://modulign.org"),
-      ("the-record", "Modulign's hash-chained legal ledger.", "pub", GH + "the-record"),
-      ("Prompt Atoms", "Instruction atoms and measured conflicts mined from public prompt libraries. CC BY 4.0.", "pub", "/prompt-atoms/"),
-      ("Independent US food makers", "Open datasets of independent makers, certifications recorded with their certifying body. CC BY 4.0.", "pub", "https://www.5best2buy.com/data/"),
-    ]),
-    ("Build checks", False, [
-      ("a11yhat", "An open WCAG 2.2 accessibility machine.", "pub", GH + "a11yhat"),
-      ("hardHats", "Crews of checkers, each an instruction or a deterministic gate.", "pub", GH + "hardhats"),
-      ("legible", "Three build gates: unreadable type, unreadable color, a retired name.", "pkg", "/legible/"),
-      ("contrast-gate", "Fails a build when a declared color cannot be read on its surface.", "pub", GH + "contrast-gate"),
-      ("typefloor", "Fails a build when type is declared below a readable floor.", "pub", GH + "typefloor"),
-      ("deadname-gate", "Fails a build when a name that should be gone reaches a reader.", "pub", GH + "deadname-gate"),
-      ("openapi-drift", "Has your API drifted from its spec, and can a machine still read it?", "pkg", "/openapi-drift/"),
-      ("changewatch", "A doorbell for your published work. Silent until somebody else acts.", "pkg", "/changewatch/"),
-      ("authorecon", "Reconciles published work against every place it lives, for any ORCID.", "pkg", "/authorecon/"),
-      ("promptcheck-action", "Prompt Check as a CI step.", "pub", GH + "promptcheck-action"),
-    ]),
-    ("Measurements", False, [
-      ("d1bench", "Which Cloudflare D1 write strategy wins, and which limit stops you first.", "pub", "/d1bench/"),
-      ("kv-bench", "Read-after-write and cross-region staleness for Cloudflare Workers KV.", "pub", GH + "kv-bench"),
-      ("d1-replica-bench", "Cloudflare D1 read-replica lag, with a reproducible harness.", "pub", GH + "d1-replica-bench"),
-      ("locationhint-bench", "Where each Durable Objects location hint actually lands.", "pub", GH + "locationhint-bench"),
-    ]),
-    ("Accepted by maintainers", False, [
-      ("set.mm proofs", "Proofs merged into the Metamath set.mm library.", "merged", "/about.html"),
-      ("metamath-exe fix", "A fix merged into the Metamath program.", "merged", "/about.html"),
-      ("curl and Caddy websites", "Accessibility fixes merged into both projects' sites.", "merged", "/about.html"),
-      ("Windows package manager", "Key-J and OpticQuiz Corrector listings.", "merged", "/about.html"),
-      ("Documentation and lists", "Two documentation fixes, a data-science list, two server lists.", "merged", "/about.html"),
-    ]),
-    ("Published", False, [
-      ("Papers", "Full text with DOIs, listed on ORCID.", "pub", "https://orcid.org/0009-0005-3640-014X"),
-      ("OEIS A398262", "An integer sequence in the On-Line Encyclopedia.", "pub", "https://oeis.org/A398262"),
-    ]),
-  ]),
-  ("sites", "F5", "Sites", "Standalone sites, built and operated.", [
-    ("", False, [
-      ("opticquiz.com", "Color-vision and acuity tests.", "live", "https://opticquiz.com"),
-      ("5best2buy.com", "A sourcing map for independent American food.", "live", "https://www.5best2buy.com"),
-      ("poticas.com", "The home of potica: history, method, and who still ships one.", "live", "https://poticas.com"),
-      ("tipstreams.com", "Branded tip pages and stream overlays. The widget never touches money.", "live", "https://tipstreams.com"),
-      ("dogefundme.com", "FunDoge: free isometric mini-golf in the browser.", "live", "https://dogefundme.com"),
-      ("epistemend.org", "Reference checks for published papers.", "live", "https://epistemend.org"),
-      ("modulign.org", "The Modulign standard.", "live", "https://modulign.org"),
-      ("trailer-load.com", "Warehouse load training and LOCK IN.", "live", "https://trailer-load.com"),
-      ("Lotfile", "House checks against the public record.", "live", "https://lotfile.f-keys.com"),
-      ("sympolar.com", "Home checks and websites for Southwest Florida.", "coming", None),
-    ]),
-  ]),
-  ("arcade", "F6", "Arcade", "Games. Each one gets its own page.", [
-    ("Fortnite islands", True, [
-      ("MicDrop", "1534-0440-5810", "live", "/micdrop/"),
-      ("TAG", "8134-9047-4850", "live", "/tag/"),
-      ("TAG PRO", "5571-1708-8987", "live", "/tagpro/"),
-      ("Box Lacrosse", "", "test", None),
-      ("Golf Kicks", "", "home", None),
-      ("Barrel Hammer", "", "proto", None),
-    ]),
-    ("Discord", True, [
-      ("PROMPT", "", "live", "https://prompt.f-keys.com"),
-      ("DaisuPop", "", "live", "https://dp.f-keys.com"),
-    ]),
-    ("In the browser", True, [
-      ("LOCK IN", "", "live", "https://trailer-load.com/lock-in.html"),
-      ("FunDoge mini-golf", "", "live", "https://dogefundme.com/game.html"),
-      ("Word Forge", "", "live", "https://vince-gonzalez.github.io/word-forge/"),
-      ("Who Wants to Know a Million Brands?", "", "live", "https://www.5best2buy.com/game/"),
-    ]),
-    ("The Stables", True, [
-      ("Steed Trek", "", "home", None),
-      ("Off to the Races", "", "home", None),
-      ("Knightfall", "", "home", None),
-    ]),
-    ("The arcade, moving here", True, [(n, "", "moving", None) for n in [
-      "Zen Orbits", "Astro Trap", "Iron Serpent", "Zen Stonks", "Sk8 Tide", "Windsurf", "Wavy",
-      "MotoPipe", "Mini Links", "FoosFriends", "Zen Strikers", "Knight Sprint", "Zen Travels",
-      "Showdown Saloon"]]),
-    ("Built, getting pages", True, [(n, "", "home", None) for n in [
-      "Smalls Sort", "ForkLift", "Discord Craps", "Halls of History", "Asterisk Billiards",
-      "RPS Revolution", "GlideFury", "Wiki-Clicker", "Vandalism Hunter", "Wiki-Ancestry",
-      "Wiki-Liar", "Wiki-Battle", "Mini-Pool", "vchess", "Knight's Tour Dungeon Quest",
-      "Chess Royale"]]),
-    ("In development", True, [
-      ("FyteCraft", "", "dev", GH + "fytecraft.com"),
-      ("Bumper Blader", "", "dev", None),
-      ("Pick-Pull", "", "dev", None),
-      ("Nerdball", "", "dev", None),
-    ]),
-  ]),
-  ("company", "F7", "Company", "F-Keys Creative LLC.", [
+  ("company", "F4", "Company", "F-Keys Creative LLC.", [
     ("", True, [
       ("Record", "", "live", "/about.html"),
       ("Capability statement", "", "coming", None),
@@ -228,16 +134,15 @@ def keys_nav():
 
 
 def home_body():
-    """The homepage: who the company is in one line, the wing keys, a
-    search over every row, the mall's door, then every wing."""
+    """The directory: the wing keys, a search over every row, then every
+    wing. Research and games are footnoted; they live on their own."""
     return """<div class="dir">
-<div class="intro"><h1>Directory</h1>
-<p class="lede">Software. Hardware. Engineering.</p>
-<p>Everything F-Keys Creative has made, by wing: what is for sale, what is live, and what is still being built.</p></div>
+<div class="intro"><h1>Services</h1>
+<p class="lede">Services, software, hardware.</p>
+<p>What F-Keys Creative sells and ships, with each one's status.</p></div>
 <nav class="keys" aria-label="Wings"><ul>%s</ul></nav>
 <div class="find" role="search"><label for="q">Find</label><input id="q" type="search" autocomplete="off" placeholder="a name, a tool, a status"></div>
 <p id="said" aria-live="polite"></p>
-<aside class="mall" aria-labelledby="h-mall"><div><h2 id="h-mall">The Mall</h2><p>The same directory as a place to walk through, with a shop for each wing. Works on a phone.</p></div><span class="door">OPENING SOON</span></aside>
 %s
 </div>
 <script>%s</script>""" % (keys_nav(), NL.join(wing(*w) for w in WINGS), JS)

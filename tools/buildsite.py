@@ -181,6 +181,10 @@ CATALOGUE = [
      "https://authorecon.f-keys.com"),
 ]
 
+# Categories that are not the business. They keep their pages, but no
+# business page lists them; the footer footnotes them instead.
+APART = {"research", "play"}
+
 CATEGORIES = [
     ("tools", "Software",
      "Desktop and web applications, and the packages behind them."),
@@ -2686,56 +2690,15 @@ def counted(text):
     tables, docs = api_counts()
     return (text.replace("%%PRODUCTS%%", count_word(len(CATALOGUE)))
                 .replace("%%LIVE%%", count_word(live_count()).lower())
-                .replace("%%SHELVES%%", count_word(len(CATEGORIES)).lower())
+                .replace("%%SHELVES%%", count_word(len([c for c in CATEGORIES if c[0] not in APART])).lower())
                 .replace("%%TABLES%%", count_word(tables))
                 .replace("%%DOCS_N%%", str(docs)))
 
 
 ABOUT_DOC = """
 <div class="doc"><h1>Record</h1>
-<p class="sub">Vincent Gonzalez and F-Keys Creative LLC. What has been merged,
-published and filed, each with a link that lets you check it.</p>
-
-<h2>Merged into other projects</h2>
-<table class="facts">
-<tr><th>Caddy</th><td>Alt text for the home-page and footer images, and a language
-    attribute on the home page, merged into the Caddy web server's website,
-    2026-11-04.
-    <a href="https://github.com/caddyserver/website/pull/589" rel="noopener">#589</a>,
-    <a href="https://github.com/caddyserver/website/pull/590" rel="noopener">#590</a></td></tr>
-<tr><th>curl</th><td>Alt text for three home-page images, merged 2026-11-02.
-    <a href="https://github.com/curl/curl-www/pull/669" rel="noopener">curl/curl-www #669</a></td></tr>
-<tr><th>metamath-exe</th><td>A memory-layout fix in the reference Metamath proof
-    verifier, merged 2026-10-24.
-    <a href="https://github.com/metamath/metamath-exe/pull/203" rel="noopener">#203</a></td></tr>
-<tr><th>set.mm</th><td>Proofs that remove avoidable uses of the axiom of choice from
-    the main Metamath library, merged August and September 2026.
-    <a href="https://github.com/metamath/set.mm/pulls?q=is%3Apr+author%3Avince-gonzalez+is%3Amerged" rel="noopener">The pull requests</a></td></tr>
-</table>
-
-<h2>Published research</h2>
-<table class="facts">
-<tr><th>2026-08-28</th><td>Interface Assumptions Are Not Mathematical Assumptions: An Axiom
-    Census of Five Libraries Across Four Proof Systems.
-    <a href="https://doi.org/10.5281/zenodo.22148932" rel="noopener">10.5281/zenodo.22148932</a></td></tr>
-<tr><th>2026-08-24</th><td>Filtering and Generating: Two Roles for Method-Specification in
-    Epistemic-Possibility Anti-Luck Conditions.
-    <a href="https://doi.org/10.5281/zenodo.22072131" rel="noopener">10.5281/zenodo.22072131</a></td></tr>
-<tr><th>2026-08-10</th><td>Where Formal Libraries Spend Their Axioms: A Cross-Foundation
-    Measurement, and an Avoidable Classical Dependency in Lean's omega.
-    <a href="https://doi.org/10.5281/zenodo.21769846" rel="noopener">10.5281/zenodo.21769846</a></td></tr>
-<tr><th>2026-07-11</th><td>A Procedural Method for Generating Pseudoisochromatic Plates in the
-    Browser, and the Calibration Limits of Screen-Based Colour-Vision Screening.
-    <a href="https://doi.org/10.5281/zenodo.21310578" rel="noopener">10.5281/zenodo.21310578</a></td></tr>
-<tr><th>2026-05-03</th><td>Competitive Context as a Jailbreak Accelerant: Inter-Model Rivalry as
-    a Novel Adversarial Vector in Large Language Model Safety.
-    <a href="https://doi.org/10.5281/zenodo.20013336" rel="noopener">10.5281/zenodo.20013336</a></td></tr>
-<tr><th>OEIS</th><td>A398262: closed walks on the 4-cube that return to their start only on
-    the last step. <a href="https://oeis.org/A398262" rel="noopener">oeis.org/A398262</a></td></tr>
-</table>
-<p class="sub">Every paper is deposited on Zenodo with a DOI, and the full
-list is on the <a href="https://orcid.org/0009-0005-3640-014X" rel="noopener">ORCID
-record</a>.</p>
+<p class="sub">F-Keys Creative LLC: what is filed, and what has been accepted by
+other projects, each with a link that lets you check it.</p>
 
 <h2>The business</h2>
 <table class="facts">
@@ -2746,18 +2709,30 @@ record</a>.</p>
 <tr><th>Source</th><td><a href="https://github.com/vince-gonzalez" rel="noopener">github.com/vince-gonzalez</a></td></tr>
 </table>
 
-<h2>The person</h2>
+<h2>Merged into other projects</h2>
 <table class="facts">
+<tr><th>Caddy</th><td>Alt text for the home-page and footer images, and a language
+    attribute on the home page, merged into the Caddy web server's website,
+    2026-11-04.
+    <a href="https://github.com/caddyserver/website/pull/589" rel="noopener">#589</a>,
+    <a href="https://github.com/caddyserver/website/pull/590" rel="noopener">#590</a></td></tr>
+<tr><th>curl</th><td>Alt text for three home-page images, merged 2026-11-02.
+    <a href="https://github.com/curl/curl-www/pull/669" rel="noopener">curl/curl-www #669</a></td></tr>
+</table>
+
+<h2>The principal</h2>
+<table class="facts">
+<tr><th>Name</th><td>Vincent Gonzalez, Operations President</td></tr>
 <tr><th>Education</th><td>B.A. in Philosophy (Pre-Law), minor in History, Ohio University</td></tr>
-<tr><th>ORCID</th><td><a href="https://orcid.org/0009-0005-3640-014X" rel="noopener">0009-0005-3640-014X</a></td></tr>
-<tr><th>Work history</th><td><a href="/cv/">Four CVs</a>: founder, operations, research and writing</td></tr>
+<tr><th>Work history</th><td><a href="/cv/">CV</a></td></tr>
 <tr><th>Contact</th><td><!--email_off--><a href="mailto:hello@f-keys.com">hello@f-keys.com</a><!--/email_off--></td></tr>
 </table>
+<p class="sub">Academic research, including the papers and the Metamath proofs, is
+published separately on <a href="https://orcid.org/0009-0005-3640-014X" rel="noopener">ORCID</a>.</p>
 <div class="btnrow">
-  <a class="btn default" href="/work.html">Open the work</a>
-  <a class="btn" href="/cv/">CV</a>
+  <a class="btn default" href="/directory/">Services</a>
+  <a class="btn" href="/contact.html">Contact</a>
   <a class="btn" href="/status/">Status</a>
-  <a class="btn" href="/log/">Log</a>
 </div>
 </div>
 """
@@ -4203,6 +4178,10 @@ def tree(active_cat=None, active_slug=None, in_work=False):
         if href == "/work.html" and (in_work or active_cat):
             out.append('<ul class="kids">')
             for cid, label2, _ in CATEGORIES:
+                # Research and games are separate bodies of work: their
+                # folders show only when you are already inside one.
+                if cid in APART and active_cat != cid:
+                    continue
                 on = " on" if (active_cat == cid and not active_slug) else ""
                 out.append(f'<li><a class="{on.strip()}" href="/{cid}.html">'
                            f'<span class="ic" aria-hidden="true">&#128193;'
@@ -4294,11 +4273,14 @@ def trail(path_label):
     return '<span class="sl" aria-hidden="true">/</span>'.join(out)
 
 
-# The masthead's destinations. Five, because a buyer reads five; the rest
-# of the site is one click further, in the footer and on the Work page.
-PRIMARY = [("/directory/", "Directory"), ("/about.html", "Record"),
-           ("/shop/", "Shop"), ("/research.html", "Research"),
-           ("/contact.html", "Contact")]
+# The masthead's destinations: the business only. Research and games are
+# separate bodies of work and appear only as a footnote (FOOTNOTE below).
+PRIMARY = [("/directory/", "Services"), ("/shop/", "Shop"),
+           ("/about.html", "Record"), ("/contact.html", "Contact")]
+
+FOOTNOTE = ('<p class="apart">Academic research is published separately, on '
+            '<a href="https://orcid.org/0009-0005-3640-014X" rel="noopener">ORCID</a>. '
+            'Games are listed in the <a href="/play.html">arcade</a>.</p>')
 
 # Cloudflare rewrites a plain mailto into a script-decoded placeholder, and
 # a reader without scripts sees "[email protected]" where the only contact
@@ -4404,7 +4386,7 @@ def shell(title, path_label, body, count_label, active_cat=None,
 <footer class="sitefoot">
   <div class="in">
     <nav aria-label="More of this site">
-      <a href="/work.html">Work</a>
+      <a href="/directory/">Services</a>
       <a href="/about.html">Record</a>
       <a href="/cv/">CV</a>
       <a href="/shop/">Shop</a>
@@ -4420,6 +4402,7 @@ def shell(title, path_label, body, count_label, active_cat=None,
     <p class="legal"><b>F-Keys Creative LLC</b>, a Florida limited liability
     company, document L26000436157. Punta Gorda, Florida.
     {MAILTO}</p>
+    {FOOTNOTE}
   </div>
 </footer>
 </body>
@@ -4625,10 +4608,10 @@ def main():
     written.append(("work.html", shell(
         "Work — F-Keys Creative",
         "F-Keys\\Work",
-        counted(WORK_DOC) + file_pane(CATALOGUE),
+        counted(WORK_DOC) + file_pane([c for c in CATALOGUE if c[2] not in APART]),
         f"{len(CATEGORIES)} object(s)", in_work=True,
-        description="Applications, packages, datasets, games and published "
-                    "research from F-Keys Creative LLC.",
+        description="Applications, packages, services and websites from "
+                    "F-Keys Creative LLC.",
         canonical="https://f-keys.com/work.html")))
 
     # The front page is one idea shown working: every claim rests on
@@ -4637,18 +4620,17 @@ def main():
     import directory
     import landing
     written.append((os.path.join("directory", "index.html"), shell(
-        "Directory — F-Keys Creative",
-        "F-Keys\\Directory", directory.home_body(), "",
-        description="Everything F-Keys Creative has made, by wing: what is "
-                    "for sale, what is live, and what is still being built.",
+        "Services — F-Keys Creative",
+        "F-Keys\\Services", directory.home_body(), "",
+        description="What F-Keys Creative LLC sells and ships: services, "
+                    "software and hardware, each with its status.",
         canonical="https://f-keys.com/directory/", app="home")))
     written.append(("index.html", shell(
         "F-Keys Creative — what does it actually rest on?",
         "F-Keys", landing.home_body(), "",
-        description="F-Keys Creative LLC, Punta Gorda, Florida, builds checks "
-                    "that trace a claim to its source: a home listing to the "
-                    "county record, a bibliography to the literature, a proof "
-                    "to the axioms it spends.",
+        description="F-Keys Creative LLC, Punta Gorda, Florida: house checks "
+                    "against the public record, reference checks, websites and "
+                    "custom engineering, with prices.",
         canonical="https://f-keys.com", ld=organization(), app="home")))
 
     # one page per category
@@ -4664,9 +4646,8 @@ def main():
 
     written.append(("about.html", shell(
         "Record \u2014 F-Keys", "F-Keys\\Record", ABOUT_DOC, "",
-        description="The record of Vincent Gonzalez and F-Keys Creative LLC: "
-                    "contributions merged into curl, Caddy and Metamath, "
-                    "published research with DOIs, and the business filings.",
+        description="The record of F-Keys Creative LLC: the Florida and "
+                    "federal filings, and fixes merged into curl and Caddy.",
         canonical="https://f-keys.com/about.html", ld=organization(),
         app=NODE_APP[node_kind("/about.html")])))
 

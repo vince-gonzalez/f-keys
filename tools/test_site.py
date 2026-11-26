@@ -776,7 +776,8 @@ def counts_in_prose():
 
     products = buildsite.count_word(len(buildsite.CATALOGUE))
     live = buildsite.count_word(buildsite.live_count()).lower()
-    shelves = buildsite.count_word(len(buildsite.CATEGORIES)).lower()
+    shelves = buildsite.count_word(len([c for c in buildsite.CATEGORIES
+                                        if c[0] not in buildsite.APART])).lower()
 
     for path in html_files():
         source = read(path)
