@@ -500,6 +500,8 @@ a.tile:hover{border-color:var(--accent);transform:translateY(-2px)}
 .sitefoot nav a:hover{color:var(--ink)}
 .sitefoot p{margin:0;max-width:52ch;line-height:1.6}
 .sitefoot .legal b{color:var(--ink);font-weight:600}
+.sitefoot .apart{font-size:14px;color:var(--dim);border:0;padding:0;margin-top:10px}
+.sitefoot .apart a{color:var(--dim);text-decoration:underline}
 
 /* ── narrow screens ───────────────────────────────────────── */
 @media (max-width:900px){
