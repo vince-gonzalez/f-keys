@@ -1,10 +1,10 @@
-# The f-keys.com front page. One idea: every claim rests on something, and
-# each product here shows what. Everything else is one click in, at /directory/.
+# The f-keys.com front page: the business and nothing else. What it sells,
+# what it costs, and the registration. Research and games are footnoted at
+# the bottom and live on their own.
 #
 # Every example on this page is real. The house rows come from the Lotfile
 # sample report for parcel 114523C1017300120 (owner removed, listing entry
-# marked as a sample); the proof row is the published omega finding
-# (10.5281/zenodo.21769846); the bibliography scene shows Epistemend's three
+# marked as a sample); the bibliography scene shows Epistemend's three
 # outcomes with no invented reference in it.
 import html
 
@@ -24,35 +24,40 @@ SCENES = [
         ("Reference", "cited", "no record anywhere", "missing", "every index searched"),
         ("Reference", "cited", "retracted", "retracted", "the retraction notice"),
     ], "The three answers an Epistemend check gives, shown without a real bibliography."),
-    ("proofs", "Proofs", "A theorem, against what it spends", [
-        ("omega, Lean 4", "an arithmetic tactic", "spends a classical axiom", "mismatch", "measured from source"),
-        ("That dependency", "taken as given", "avoidable", "found", "the published measurement"),
-    ], "Published 2026-08-10, DOI 10.5281/zenodo.21769846."),
 ]
 
 VERDICT = {"match": "MATCH", "mismatch": "MISMATCH", "open": "OPEN", "missing": "NOT FOUND",
            "retracted": "RETRACTED", "found": "FOUND"}
 
+# What the company sells today, each with its price. Only rows marked for
+# sale in tools/directory.py; nothing early, nothing coming.
 CHECKS = [
-    ("House", "Lotfile", "Before you make an offer.",
-     "The listing, line by line, against the public record: permits, flood zone, sales, "
-     "what is owed. Charlotte, Lee and Sarasota (North Port) counties.",
+    ("House check", "Lotfile", "Before you make an offer.",
+     "A Florida listing, line by line, against the public record: permits, flood zone, sales, "
+     "what is owed. Every fact names its source and the date it was read.",
      "$29.99 a report", "https://lotfile.f-keys.com", "Check a house"),
-    ("Papers", "Epistemend", "Before you submit.",
+    ("Reference check", "Epistemend", "Before you submit.",
      "Paste a bibliography. Find out which references are real, which cannot be found, "
      "and which were retracted, with a corrected list back.",
-     "From $5", "/shop/", "Check references"),
-    ("Proofs", "gonzalgo", "Before you build on a theorem.",
-     "Which axioms a Lean 4 or Metamath result spends rather than inherits, measured "
-     "from the source and published with the data.",
-     "Open source", "/gonzalgo/", "Read the method"),
+     "$5 / $25", "https://epistemend.org", "Check references"),
+    ("Publication record", "Authorecon", "For a researcher's own record.",
+     "One ORCID in, one document out: a published record checked against every place the "
+     "work lives.",
+     "$1.99 / $9.99", "https://authorecon.f-keys.com", "Read a record"),
+    ("Websites", "Built and kept running", "For a business that needs one.",
+     "A site built, hosted and kept running. One page: $40 + $20 a month.",
+     "$100 + $75 a month", "/intake/", "Start a website"),
+    ("Website audit", "A written report", "For a site that already exists.",
+     "What is broken on your site, what it costs you, and what to fix. Three business days.",
+     "$50", "/audit/", "Order an audit"),
+    ("Engineering", "Custom work", "For anything else.",
+     "Software and data work quoted per job, invoiced by F-Keys Creative LLC.",
+     "Quoted per job", "/contact.html", "Ask for a quote"),
 ]
 
 MERGED = [
     ("curl", "Alt text for the project's home page, merged 2026-11-02."),
     ("Caddy", "Alt text and a language attribute for the web server's site, merged 2026-11-04."),
-    ("Metamath", "Proofs that remove avoidable uses of the axiom of choice, merged into set.mm."),
-    ("metamath-exe", "A memory-layout fix in the reference proof verifier, merged 2026-10-24."),
 ]
 
 
@@ -120,26 +125,17 @@ def home_body():
     return """<div class="land">
 <section class="hero">
   <div class="hero-copy">
-    <h1 class="eyebrow">F-Keys Creative · Punta Gorda, Florida</h1>
+    <h1 class="eyebrow">F-Keys Creative LLC · Punta Gorda, Florida</h1>
     <p class="big">What does it actually rest&nbsp;on?</p>
-    <p class="lede">Every claim comes from somewhere. F-Keys Creative builds the tools that trace it back: a home listing to the county record, a bibliography to the papers it cites, a proof to the axioms it spends. Every answer names its source and the date it was read.</p>
-    <p class="ctas"><a class="go" href="https://lotfile.f-keys.com" rel="noopener">Check a house</a><a class="go2" href="/directory/">Browse the work</a></p>
+    <p class="lede">F-Keys Creative builds checks that trace a claim back to its source: a home listing to the county record, a bibliography to the papers it cites. Every answer names its source and the date it was read.</p>
+    <p class="ctas"><a class="go" href="https://lotfile.f-keys.com" rel="noopener">Check a house</a><a class="go2" href="#h-three">Services and prices</a></p>
   </div>
   %s
 </section>
 
 <section class="three" aria-labelledby="h-three">
-  <h2 id="h-three">Three checks, one habit</h2>
+  <h2 id="h-three">Services and prices</h2>
   <div class="cks">%s</div>
-</section>
-
-<section class="kept" aria-labelledby="h-kept">
-  <div>
-    <h2 id="h-kept">The same habit, in other people's code</h2>
-    <p>Fixes sent to projects the world depends on, reviewed and merged by the people who maintain them.</p>
-  </div>
-  <ul class="merged">%s</ul>
-  <p class="more"><a href="/about.html">The full record, with every link</a></p>
 </section>
 
 <section class="reg" aria-labelledby="h-reg">
@@ -155,10 +151,14 @@ def home_body():
   <p class="more"><a href="/contact.html">Ask for the capability statement</a></p>
 </section>
 
-<section class="door" aria-labelledby="h-door">
-  <h2 id="h-door">Everything else is one door in</h2>
-  <p>The software, the hardware, the research tools and the games, every one with its status, in the directory.</p>
-  <p class="ctas"><a class="go" href="/directory/">Open the directory</a><span class="soon">The Mall · opening soon</span></p>
+<section class="kept" aria-labelledby="h-kept">
+  <div>
+    <h2 id="h-kept">Accepted upstream</h2>
+    <p>Accessibility fixes, reviewed and merged by the projects' maintainers.</p>
+  </div>
+  <ul class="merged">%s</ul>
+  <p class="more"><a href="/about.html">The record, with every link</a></p>
 </section>
+
 </div>
 <script>%s</script>""" % (instrument(), checks(), merged(), JS)
