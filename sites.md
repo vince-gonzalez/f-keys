@@ -1,6 +1,6 @@
 # Websites — F-Keys Creative
 
-> Standalone sites: a sourcing map for American food, the history of potica, tip pages for streamers, and browser mini-golf.
+> Standalone sites: a sourcing map for American food, the history of potica, and tip pages for streamers.
 
 Canonical: https://f-keys.com/sites.html
 

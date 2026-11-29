@@ -24,7 +24,7 @@ WINGS = [
       ("Website audit", "A written report: what is broken on your site, what it costs you, what I would fix. $50, three business days.", "paid", "/audit/"),
       ("Authorecon reports", "One ORCID in, one document out: a published record checked against where the work lives. $1.99 / $9.99.", "paid", "https://authorecon.f-keys.com"),
       ("Epistemend reference checks", "Paste a bibliography: which references are real, which cannot be found, which were retracted. $5 / $25.", "paid", "https://epistemend.org"),
-      ("Color palette check", "The written version of the free palette check, read by a person. $25.", "paid", "/shop/"),
+      ("Color palette check", "A color palette read by a person, with a written report. $25.", "paid", "/shop/"),
       ("Trailer Load licence", "Warehouse load training for the institutions that teach it.", "paid", "https://trailer-load.com"),
       ("Security Check", "Security headers read against the OWASP standard, with the fix applied.", "early", "/securitycheck/"),
       ("Prompt Check", "A system prompt run against a live model: which rules hold, which break, and the rewrite.", "early", "/promptcheck/"),
@@ -35,7 +35,7 @@ WINGS = [
     ("", False, [
       ("Key-J", "Every keystroke plays a note, in any application. Live staff, WAV export.", "live", "/keyj/"),
       ("Pixel Staff", "An 8-bit composer. Piano roll, waveform per channel, WAV or ringtone out.", "live", "/pixelstaff/"),
-      ("RemapWrap", "Any smartphone becomes a programmable macro pad. No app, no dongle.", "alpha", "/remapwrap/"),
+      ("RemapWrap", "Any smartphone becomes a programmable macro pad.", "alpha", "/remapwrap/"),
       ("QV", "Live ballots. Put a question to a room and watch the count move.", "live", "/qv/"),
       ("OpticQuiz", "Color-vision and acuity tests that run entirely in the browser.", "live", "https://opticquiz.com"),
       ("OpticQuiz Corrector", "The correction app, listed in the Windows package manager.", "live", "/opticquiz/"),
