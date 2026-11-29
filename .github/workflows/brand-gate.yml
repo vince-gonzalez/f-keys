@@ -17,6 +17,18 @@ on:
     types: [completed]
 
 jobs:
+  # Prose that reads as generated costs the reader's trust before the price
+  # does. The site does not go live with a page over the slop threshold.
+  slopgate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check the prose for generated tells
+        run: python tools/slopgate.py
+
   brand-gate:
     runs-on: ubuntu-latest
     steps:
@@ -248,7 +260,7 @@ jobs:
   # only when every job above has passed; one failure and the live site stays
   # as it was. Pages is set to build from Actions, so a push alone publishes nothing.
   publish:
-    needs: [brand-gate, renderer-in-sync, type-floor, readme-standard, site-claims, markdown-negotiation, keyj-parity]
+    needs: [slopgate, brand-gate, renderer-in-sync, type-floor, readme-standard, site-claims, markdown-negotiation, keyj-parity]
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     permissions:

@@ -108,7 +108,7 @@
   <main id="content" class="content app-explorer">
 
 <div class="doc"><h1>F-Keys developer resources</h1>
-<p class="sub">Install or fetch. Nothing to sign up for.</p>
+<p class="sub">The public documents, their schemas and where the source lives.</p>
 
 <h2>Start here</h2>
 <table class="facts">
@@ -124,17 +124,11 @@ configuration and troubleshooting</td></tr>
 </table>
 
 <h2>Authentication</h2>
-<p><b>There is none, and none is required.</b> No API key, no token, no OAuth
-flow, no signup. Every request below works from a cold start with no
-credentials and no headers:</p>
+<p>The documents on this page are static files. Every request below works
+with no credentials and no headers:</p>
 <pre>curl https://f-keys.com/gonzalgo/kernel-index/kernel-index.json</pre>
-<p>This is not a free tier with a paid one behind it. Every F-Keys product runs
-in your browser or installs on your machine, so nothing calls a server of ours
-&mdash; this site is a folder of static files behind a CDN. There is nothing to
-authenticate against because there is nothing running.</p>
-<p>What that buys you: the packages work offline, they keep working if this site
-goes away, and nothing you compute is reported back here. What it costs you:
-there is no endpoint to POST to. If you need one, the source is public.</p>
+<p>The paid services (house checks, reference checks, publication records) are
+ordered from their own pages and are not part of this surface.</p>
 
 <h2>Rate limits</h2>
 <p><b>None.</b> No quota, no <code>429</code>, and deliberately no
@@ -146,8 +140,7 @@ use them and a repeat fetch costs you a <code>304</code> and no body:</p>
      https://f-keys.com/status/latest.json</pre>
 
 <h2>Versioning and deprecation</h2>
-<p><b>The URLs are permanent; the data carries the version.</b> There is no
-<code>/v1/</code> prefix because there is no server to route one.</p>
+<p><b>The URLs are permanent; the data carries the version.</b></p>
 <p>Every document is served twice, byte for byte: at its bare path, and
 under <code>/v1</code>. Integrate against whichever suits you.</p>
 <pre># the same bytes, and the second carries a version stamp
