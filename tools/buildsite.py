@@ -72,6 +72,7 @@ READY = ("Ready", "st-ready")
 DISCORD = ("In Discord", "st-plat")
 FORTNITE = ("In Fortnite", "st-plat")
 SETUP = ("Needs setup", "st-setup")
+EARLY = ("Early orders", "st-setup")
 ALPHA = ("Alpha", "st-setup")
 PIP = ("pip install", "st-ready")
 NPM = ("npm install", "st-ready")
@@ -90,7 +91,7 @@ CATALOGUE = [
     ("qv", "QV", "tools", "Web app", READY,
      "Live ballots. Put a question to a room and watch the count move.", "/qv/"),
     ("remapwrap", "RemapWrap", "hardware", "Application", ALPHA,
-     "Any smartphone becomes a programmable macro pad. No app, no dongle.", "/remapwrap/"),
+     "Any smartphone becomes a programmable macro pad.", "/remapwrap/"),
 
     ("trailer-load", "Trailer Load", "training", "Simulator", READY,
      "Warehouse load training that plays like a game. Institutional licensing.", "https://trailer-load.com"),
@@ -118,9 +119,9 @@ CATALOGUE = [
     # Smithery the same day; the page is the product, so the row links out.
     ("coldhat", "coldHat", "tools", "Web tool", READY,
      "Your AI rules on any chat. Type one line into an AI assistant and it works your way.", "https://coldhat.f-keys.com"),
-    ("promptcheck", "Prompt Check", "check", "Service", SETUP,
+    ("promptcheck", "Prompt Check", "check", "Service", EARLY,
      "Send a system prompt and it is run against a live model: which rules hold, which break, and the rewrite that holds.", "/promptcheck/"),
-    ("securitycheck", "Security Check", "check", "Service", SETUP,
+    ("securitycheck", "Security Check", "check", "Service", EARLY,
      "Your site's security headers read against the OWASP standard: what's exposed, and the fix applied.", "/securitycheck/"),
     ("axsent", "axsent", "research", "Python package", PIP,
      "What a formal library assumes, measured from source: Rocq, Agda and Isabelle, with nothing built.", "/axsent/"),
@@ -172,8 +173,8 @@ CATALOGUE = [
      "The home of potica. History, method, and who still ships one.", "https://poticas.com"),
     ("tipstreams", "TipStreams", "sites", "Website", LIVE,
      "Branded tip pages and OBS overlays. The widget never touches money.", "https://tipstreams.com"),
-    ("fundoge", "FunDoge", "sites", "Website", LIVE,
-     "Free isometric mini-golf in the browser.", "https://dogefundme.com"),
+    ("fundoge", "FunDoge", "play", "Website", LIVE,
+     "Isometric mini-golf in the browser.", "https://dogefundme.com"),
     # 2026-09-04. Live, taking checkout, and listed nowhere on this site
     # until now - the same failure described for the other properties.
     ("epistemend", "Authorecon", "check", "Website", LIVE,
@@ -205,7 +206,7 @@ CATEGORIES = [
      "in development."),
     ("sites", "Websites",
      "Standalone sites: a sourcing map for American food, the history of "
-     "potica, tip pages for streamers, and browser mini-golf."),
+     "potica, and tip pages for streamers."),
 ]
 
 
@@ -3179,7 +3180,7 @@ price.</p>
 # that a reader and a parser get the identical facts.
 CONTACT_DOC = """
 <div class="doc"><h1>Contact</h1>
-<p class="sub">One reader. No queue, no ticket number.</p>
+<p class="sub">Orders, quotes and questions go to one inbox.</p>
 <table class="facts">
 <tr><th>Email</th><td><a href="mailto:hello@f-keys.com">hello@f-keys.com</a></td></tr>
 <tr><th>Entity</th><td>F-Keys Creative LLC, a Florida limited liability company</td></tr>
@@ -3190,7 +3191,6 @@ CONTACT_DOC = """
 Division of Corporations</a> under the document number above.</td></tr>
 <tr><th>ORCID</th><td><a href="https://orcid.org/0009-0005-3640-014X" rel="noopener">0009-0005-3640-014X</a></td></tr>
 <tr><th>Source code</th><td><a href="https://github.com/vince-gonzalez" rel="noopener">github.com/vince-gonzalez</a></td></tr>
-<tr><th>Reply time</th><td>Days, sometimes a week. No phone line.</td></tr>
 </table>
 
 <h2>Bug reports</h2>
@@ -3202,10 +3202,6 @@ each product page.</p>
 under the license named in that repository. Trailer Load is licensed to
 institutions for training use. For commercial use of anything not covered,
 ask.</p>
-
-<h2>Research</h2>
-<p>The tooling is public, so a measurement can be reproduced without asking.
-Questions about the axiom-provenance work get an answer.</p>
 
 <h2>Corrections</h2>
 <p>Errors on this site are logged with a date in the
@@ -3387,7 +3383,7 @@ link that sent you here was ours.</li>
 # search for.
 DEVELOPERS_DOC = """
 <div class="doc"><h1>F-Keys developer resources</h1>
-<p class="sub">Install or fetch. Nothing to sign up for.</p>
+<p class="sub">The public documents, their schemas and where the source lives.</p>
 
 <h2>Start here</h2>
 <table class="facts">
@@ -3403,17 +3399,11 @@ configuration and troubleshooting</td></tr>
 </table>
 
 <h2>Authentication</h2>
-<p><b>There is none, and none is required.</b> No API key, no token, no OAuth
-flow, no signup. Every request below works from a cold start with no
-credentials and no headers:</p>
+<p>The documents on this page are static files. Every request below works
+with no credentials and no headers:</p>
 <pre>curl https://f-keys.com/gonzalgo/kernel-index/kernel-index.json</pre>
-<p>This is not a free tier with a paid one behind it. Every F-Keys product runs
-in your browser or installs on your machine, so nothing calls a server of ours
-&mdash; this site is a folder of static files behind a CDN. There is nothing to
-authenticate against because there is nothing running.</p>
-<p>What that buys you: the packages work offline, they keep working if this site
-goes away, and nothing you compute is reported back here. What it costs you:
-there is no endpoint to POST to. If you need one, the source is public.</p>
+<p>The paid services (house checks, reference checks, publication records) are
+ordered from their own pages and are not part of this surface.</p>
 
 <h2>Rate limits</h2>
 <p><b>None.</b> No quota, no <code>429</code>, and deliberately no
@@ -3425,8 +3415,7 @@ use them and a repeat fetch costs you a <code>304</code> and no body:</p>
      https://f-keys.com/status/latest.json</pre>
 
 <h2>Versioning and deprecation</h2>
-<p><b>The URLs are permanent; the data carries the version.</b> There is no
-<code>/v1/</code> prefix because there is no server to route one.</p>
+<p><b>The URLs are permanent; the data carries the version.</b></p>
 <p>Every document is served twice, byte for byte: at its bare path, and
 under <code>/v1</code>. Integrate against whichever suits you.</p>
 <pre># the same bytes, and the second carries a version stamp
@@ -4479,6 +4468,8 @@ def file_pane(rows):
     # a link with a picture on it.
     out.append('<ul class="folders">')
     for cid, label, hint in CATEGORIES:
+        if cid in APART:
+            continue
         n = len([c for c in CATALOGUE if c[2] == cid])
         out.append(
             f'<li><a href="/{cid}.html">'
@@ -4609,7 +4600,7 @@ def main():
         "Work — F-Keys Creative",
         "F-Keys\\Work",
         counted(WORK_DOC) + file_pane([c for c in CATALOGUE if c[2] not in APART]),
-        f"{len(CATEGORIES)} object(s)", in_work=True,
+        f"{len([c for c in CATEGORIES if c[0] not in APART])} object(s)", in_work=True,
         description="Applications, packages, services and websites from "
                     "F-Keys Creative LLC.",
         canonical="https://f-keys.com/work.html")))
