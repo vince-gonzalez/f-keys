@@ -187,12 +187,20 @@ jobs:
     needs: identify
     if: needs.identify.outputs.product == 'keyjockey'
     runs-on: ubuntu-latest
+    # npm trusts this workflow directly (Trusted Publishing), so there is no
+    # npm key to store or let expire. id-token lets the job prove who it is.
+    permissions:
+      contents: read
+      id-token: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
           registry-url: 'https://registry.npmjs.org'
+
+      - name: npm new enough for Trusted Publishing
+        run: npm install -g npm@^11.5.1
 
       - name: Refuse to ship a version the manifest does not claim
         working-directory: keyj-js
@@ -235,15 +243,8 @@ jobs:
           "
 
       - name: Publish to npm
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
         working-directory: keyj-js
-        run: |
-          if [ -z "$NODE_AUTH_TOKEN" ]; then
-            echo "NPM_TOKEN not set - skipping the upload."
-            exit 0
-          fi
-          npm publish --access public
+        run: npm publish --access public
 
       - uses: actions/upload-artifact@v4
         with:
