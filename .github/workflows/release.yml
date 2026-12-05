@@ -253,7 +253,8 @@ jobs:
 
   publish:
     needs: [identify, desktop, python-package, npm-package]
-    if: always() && needs.identify.result == 'success'
+    # keyjockey lives on npm only; it has no files for a release page.
+    if: always() && needs.identify.result == 'success' && needs.identify.outputs.product != 'keyjockey'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
