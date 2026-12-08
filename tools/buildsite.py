@@ -105,6 +105,8 @@ CATALOGUE = [
      "One player is IT and everyone else runs. Ninety seconds to pass it on. Code 8134-9047-4850.", "/tag/"),
     ("tagpro", "TAG PRO", "play", "Fortnite island", FORTNITE,
      "The blink version: lunge, dash, counter-tag on an open arena. Code 5571-1708-8987.", "/tagpro/"),
+    ("football-friends", "FOOTBALL FRIENDS", "play", "Fortnite island", FORTNITE,
+     "Eleven-a-side stadium football. Bots fill every empty spot. Code 5032-7322-4960.", "/football-friends/"),
     ("fytecraft", "FyteCraft", "play", "Game", ALPHA,
      "An RTS built around combat rather than base-building. Early, and openly so.", "https://github.com/vince-gonzalez/fytecraft.com"),
 
@@ -2123,6 +2125,74 @@ The ladder remembers how you played rather than how long you were in the lobby.<
 <b>8134-9047-4850</b></pre>
 <div class="btnrow">
   <a class="btn default" href="https://www.fortnite.com/@d00b/8134-9047-4850">Play now</a>
+</div>"""),
+
+ "football-friends": dict(
+  title="FOOTBALL FRIENDS", tagline="Eleven a side. Bots in every empty spot.",
+  lede="Stadium football in Fortnite. Call the play in the huddle, hold FIRE to "
+       "throw, then juke, spin, hurdle and truck through the tackle. Bots take "
+       "every position nobody is playing, on both teams, so a full game runs "
+       "whether two people show up or a whole lobby.",
+  cta=[("Play it in Fortnite", "https://www.fortnite.com/@d00b/5032-7322-4960"),
+       ("Support", "/contact.html")],
+  herometa="<b>Island 5032-7322-4960</b> &middot; by d00b &middot; built in "
+           "UEFN &middot; open lobby &middot; free with Fortnite",
+  steps=[("Open Fortnite",
+          "Any platform Fortnite runs on."),
+         ("Enter the island code",
+          "<b>5032-7322-4960</b>, or use the link."),
+         ("Take the field",
+          "Call a play, snap it, and go.")],
+  features_title="What it is",
+  features=[("Eleven a side",
+             "A full stadium field, kickoff to the final whistle over four "
+             "quarters."),
+            ("Trick plays",
+             "Flea flicker, hook and lateral, halfback pass, reverse, and a "
+             "fake punt on 4th down."),
+            ("Change it at the line",
+             "Audible to a new play and set hot routes for your receivers."),
+            ("Defense calls too",
+             "Pick the coverage and send the blitz."),
+            ("Hold to throw",
+             "Hold FIRE and let go. With the ball, juke, spin, hurdle and "
+             "truck through tackles."),
+            ("The rulebook",
+             "Kickoffs, punts, field goals, extra points, first downs, and "
+             "flags for false starts, offside, holding and pass interference.")],
+  faq=[("Do I need to buy anything?",
+        "No, beyond Fortnite itself, which is free."),
+       ("Can I play it solo?",
+        "Yes. Bots fill every empty position on both teams, and step aside "
+        "when a person joins."),
+       ("Where do I report a problem?",
+        "<a href=\"/contact.html\">hello@f-keys.com</a>.")],
+  facts=[("Island code","5032-7322-4960"),("Creator","d00b"),
+         ("Platform","Fortnite, built in UEFN"),("Teams","11 a side"),
+         ("Game","Four quarters"),
+         ("Players","Open lobby; bots fill every empty spot"),
+         ("Support","hello@f-keys.com")],
+  body="""
+<h2>What it is</h2>
+<p>Eleven-a-side football in a full stadium. Each side calls its play in the huddle, both
+teams line up set, and the ball is live from the snap. Bots fill every position nobody is
+playing, on both teams, so the game runs at any head count.</p>
+
+<h2>Calling plays</h2>
+<p>The playbook has runs, passes and trick plays: flea flicker, hook and lateral, halfback
+pass, reverse, and a fake punt on 4th down. At the line you can audible to a new play or
+give a receiver a hot route. On defense you pick the coverage and decide whether to send
+the blitz.</p>
+
+<h2>Playing it</h2>
+<p>Hold FIRE to throw and let go. With the ball, juke, spin, hurdle, or truck through a
+tackle. Kickoffs, punts, field goals and extra points are all kicked, and flags fly for
+false starts, offside, holding and pass interference.</p>
+
+<pre>Fortnite &rarr; Search by island code
+<b>5032-7322-4960</b></pre>
+<div class="btnrow">
+  <a class="btn default" href="https://www.fortnite.com/@d00b/5032-7322-4960">Play now</a>
 </div>"""),
 
  "tagpro": dict(
