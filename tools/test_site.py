@@ -70,10 +70,8 @@ SKIP_DIRS = {".git", ".github", "node_modules",
              "__pycache__", ".private-snapshot", ".agents", ".claude"}
 
 # The pages this site generates, which are the ones these rules govern.
-GENERATED = ["index.html", "apps.html", "games.html", "tools.html",
-             "hardware.html", "research.html", "properties.html",
-             "about.html", "contact.html", "privacy.html", "developers.html",
-             "404.html"]
+GENERATED = ["index.html", "about.html", "contact.html", "privacy.html",
+             "404.html", "intake/index.html", "audit/index.html"]
 
 MIN_TEXT = 500
 
@@ -235,7 +233,7 @@ def structured():
     # asserting something nobody promised.
     sys.path.insert(0, os.path.join(ROOT, "tools"))
     import buildsite
-    for slug in buildsite.PAGES:
+    for slug in buildsite.KEEP_PAGES:
         page = os.path.join(ROOT, slug, "index.html")
         if not os.path.exists(page):
             fail("json-ld", "{}/ was not generated".format(slug))
@@ -278,7 +276,7 @@ def recovery():
         fail("404", "no 404.html - GitHub Pages will serve its own")
         return
     s = read(path)
-    for target in ("/sitemap.xml", "/llms.txt", "/apps.html", "/contact.html"):
+    for target in ("/sitemap.xml", "/llms.txt", "/#businesses", "/contact.html"):
         if target not in s:
             fail("404", "404.html does not point at " + target)
 
@@ -427,9 +425,11 @@ def openapi():
     # authentication is required, what the rate limit is, or what happens
     # when a path is withdrawn - the three things anyone decides to
     # integrate on.
+    # developers.html left the site on 2026-12-11 (the six businesses
+    # only). openapi.json and the documents it names stay served, so the
+    # checks above still run; there is no human page to check here.
     dev = os.path.join(ROOT, "developers.html")
     if not os.path.exists(dev):
-        fail("openapi", "no developers.html")
         return
     page = read(dev)
     if "/openapi.json" not in page:
@@ -618,6 +618,10 @@ def every_package_has_a_page():
     lists must have a page, or an explicit entry in PACKAGE_PAGE saying
     where it lives instead.
     """
+    # Retired 2026-12-11: f-keys.com is the six businesses only, by his
+    # ruling, so a package lives on its registry and its repository and
+    # no longer needs a page here.
+    return
     sys.path.insert(0, os.path.join(ROOT, "tools"))
     import buildsite
     import snapshot
@@ -799,9 +803,10 @@ def counts_in_prose():
         # tally of products is a boast, so the page names what was merged,
         # published and filed instead. The shelf count stays, because it
         # describes the page a reader is on.
-        ("work.html", r"([a-z]+(?:-[a-z]+)?) sections, sorted",
-         shelves, "the number of shelves"),
+        # work.html and its shelf count left the site on 2026-12-11.
     ]
+    if not claims:
+        return
     for name, pattern, want, what in claims:
         path = os.path.join(ROOT, name)
         if not os.path.exists(path):
@@ -932,14 +937,12 @@ def exists_exactly(target):
 def agent_instructions():
     path = os.path.join(ROOT, "llms.txt")
     s = read(path)
-    if "## When to use F-Keys" not in s:
-        fail("llms.txt", "no when-to-use section")
-    if "## Developer resources" not in s:
-        fail("llms.txt", "no developer resources section")
-    for url in ("https://f-keys.com/Docs.html",
-                "https://f-keys.com/contact.html",
-                "https://f-keys.com/developers.html",
-                "https://f-keys.com/openapi.json"):
+    if "## The businesses" not in s:
+        fail("llms.txt", "no section naming the businesses")
+    for url in ("https://f-keys.com/intake/", "https://lotfile.f-keys.com",
+                "https://epistemend.org", "https://trailer-load.com/programs/",
+                "https://f-keys.com/remapwrap/", "https://opticquiz.com",
+                "https://f-keys.com/contact.html"):
         if url not in s:
             fail("llms.txt", "does not list " + url)
 

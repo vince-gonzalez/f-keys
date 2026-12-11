@@ -2633,11 +2633,10 @@ averaging them in.</p>
         "No. It is a web page served by your own PC. That is the whole design "
         "&mdash; an app would be one more thing to update and one more thing "
         "to trust."),
-       ("How is this different from a Stream Deck?",
-        "A Stream Deck is a hundred and fifty dollars of hardware that lives "
-        "in a drawer. This is the glass already in your hand. The trade is "
-        "real: dedicated hardware has physical keys you can find without "
-        "looking, and this does not."),
+       ("How is this different from a hardware macro pad?",
+        "A macro pad is a separate box you buy. RemapWrap uses the phone "
+        "already in your hand. The trade is real: dedicated hardware has "
+        "physical keys you can find without looking, and this does not."),
        ("Does it work over the internet?",
         "No, and deliberately. Both devices must be on the same local network. "
         "Something that fires OS-level keystrokes on your machine is not "
@@ -2662,8 +2661,6 @@ averaging them in.</p>
 fires real OS-level keystrokes. The software you are driving never knows RemapWrap exists,
 which is the point: it works with everything, because it is indistinguishable from a
 keyboard.</p>
-<p>A Stream Deck is a hundred and fifty dollars and a drawer you have to find it in. This
-is the glass you are already holding.</p>
 
 <h2>Then sixty seconds to make it yours</h2>
 <p>The default layout is the fifteen-second answer. The real one is a mock screen you draw
@@ -2795,15 +2792,11 @@ other projects, each with a link that lets you check it.</p>
 <table class="facts">
 <tr><th>Name</th><td>Vincent Gonzalez, Operations President</td></tr>
 <tr><th>Education</th><td>B.A. in Philosophy (Pre-Law), minor in History, Ohio University</td></tr>
-<tr><th>Work history</th><td><a href="/cv/">CV</a></td></tr>
 <tr><th>Contact</th><td><!--email_off--><a href="mailto:hello@f-keys.com">hello@f-keys.com</a><!--/email_off--></td></tr>
 </table>
-<p class="sub">Academic research, including the papers and the Metamath proofs, is
-published separately on <a href="https://orcid.org/0009-0005-3640-014X" rel="noopener">ORCID</a>.</p>
 <div class="btnrow">
-  <a class="btn default" href="/directory/">Services</a>
+  <a class="btn default" href="/#businesses">The businesses</a>
   <a class="btn" href="/contact.html">Contact</a>
-  <a class="btn" href="/status/">Status</a>
 </div>
 </div>
 """
@@ -3120,7 +3113,7 @@ charge you.</td></tr>
 
 <div class="btnrow">
   <a class="btn default" href="/intake/form/">Start the form</a>
-  <a class="btn" href="mailto:vincegonzalez@me.com">Email me instead</a>
+  <a class="btn" href="mailto:hello@f-keys.com">Email me instead</a>
 </div>
 </div>
 """
@@ -3346,9 +3339,8 @@ more than that it carries its own privacy document, and the strongest claims are
 tested rather than asserted &mdash; <a href="/keyj/privacy/">Key-J</a> installs a
 system-wide keyboard hook, so its page describes exactly what that hook can see,
 and a test in the repository asserts that the function a keypress calls cannot
-retain a key. Products hosted elsewhere, and the separate
-<a href="/properties.html">properties</a>, are governed by their own policies
-rather than this one.</p>
+retain a key. Products hosted on their own sites are governed by what those
+sites publish, rather than by this page.</p>
 
 <h2 id="intake">The one form that does collect</h2>
 <p><a href="/intake/form/">f-keys.com/intake/form/</a> is a quote request for
@@ -3416,29 +3408,16 @@ NOT_FOUND_DOC = """
 at where it used to be.</p>
 <h2>Where to look next</h2>
 <ul>
-<li><b><a href="/">f-keys.com</a></b>. Every product in one table.</li>
-<li><b><a href="/sitemap.xml">/sitemap.xml</a></b>. Every URL on this
-site, for crawlers and agents.</li>
-<li><b><a href="/llms.txt">/llms.txt</a></b>. The whole catalog as plain
-text, including what each product is for and when to reach for it.</li>
-<li><b><a href="/Docs.html">/Docs.html</a></b>. Setup, configuration and
-troubleshooting.</li>
-<li><b><a href="/contact.html">/contact.html</a></b>. A person, if the
-link that sent you here was ours.</li>
-</ul>
-<h2>By shelf</h2>
-<ul>
-<li><a href="/apps.html">/apps.html</a>. Things you run</li>
-<li><a href="/games.html">/games.html</a>. Games and simulators</li>
-<li><a href="/tools.html">/tools.html</a>. Single-purpose programs</li>
-<li><a href="/hardware.html">/hardware.html</a>. Appliances</li>
-<li><a href="/research.html">/research.html</a>. Papers and proof tooling</li>
-<li><a href="/properties.html">/properties.html</a>. The standalone sites</li>
+<li><b><a href="/#businesses">The businesses</a></b>: what each one does, what it
+costs and where to start.</li>
+<li><b><a href="/contact.html">Contact</a></b>: a person, if the link that sent
+you here was mine.</li>
+<li><b><a href="/sitemap.xml">/sitemap.xml</a></b> and
+<b><a href="/llms.txt">/llms.txt</a></b>, for crawlers and agents.</li>
 </ul>
 <div class="btnrow">
-  <a class="btn default" href="/">Back to the catalog</a>
-  <a class="btn" href="/llms.txt">llms.txt</a>
-  <a class="btn" href="/sitemap.xml">sitemap.xml</a>
+  <a class="btn default" href="/">Home</a>
+  <a class="btn" href="/contact.html">Contact</a>
 </div>
 </div>
 """
@@ -3689,8 +3668,6 @@ FOLDER, DOCUMENT = "folder", "document"
 
 EXTRA_NODES = [("/intake/", "Start a website", FOLDER),
                ("/audit/", "Site audit", FOLDER),
-               ("/work.html", "Work", FOLDER),
-               ("/status/", "Status", FOLDER),
                ("/about.html", "Record", DOCUMENT),
                ("/contact.html", "Contact", DOCUMENT)]
 
@@ -4279,20 +4256,17 @@ APPS = {
 # rather than a split, because Favorites underlines its SECOND letter and
 # splitting on the first produced "Favorites" with the F underlined.
     "explorer": dict(
-        menus=[("File", 0, "/"), ("View", 0, "/status/"),
-               ("Go", 0, "/log/"), ("Favorites", 1, "/papers/"),
-               ("Help", 0, "/about.html")],
+        menus=[("File", 0, "/"), ("View", 0, "/#businesses"),
+               ("Go", 0, "/contact.html"), ("Help", 0, "/about.html")],
         address=True, tree=True, ruler=False, tabs=None),
     "wordpad": dict(
-        menus=[("File", 0, "/"), ("Edit", 0, "/log/"),
-               ("View", 0, "/status/"), ("Insert", 0, "/papers/"),
-               ("Format", 1, "/writing/"), ("Help", 0, "/about.html")],
+        menus=[("File", 0, "/"), ("View", 0, "/#businesses"),
+               ("Go", 0, "/contact.html"), ("Help", 0, "/about.html")],
         address=False, tree=False, ruler=True, tabs=None),
     "home": dict(menus=[], address=False, tree=False, ruler=False, tabs=None),
     "excel": dict(
-        menus=[("File", 0, "/"), ("Edit", 0, "/log/"),
-               ("View", 0, "/status/"), ("Insert", 0, "/papers/"),
-               ("Data", 0, "/gonzalgo/data/"), ("Help", 0, "/about.html")],
+        menus=[("File", 0, "/"), ("View", 0, "/#businesses"),
+               ("Go", 0, "/contact.html"), ("Help", 0, "/about.html")],
         address=False, tree=False, ruler=False,
         tabs=[("Measurements", True), ("Method", False), ("Sources", False)]),
 }
@@ -4320,7 +4294,6 @@ def trail(path_label):
     known = {"work": "/work.html", "shop": "/shop/", "websites": "/intake/",
              "papers": "/papers/", "cv": "/cv/", "gonzalgo": "/gonzalgo/",
              "writing": "/writing/", "status": "/status/"}
-    known.update({lab.lower(): f"/{cid}.html" for cid, lab, _ in CATEGORIES})
     out = ['<a href="/">F-Keys Creative</a>']
     for i, p in enumerate(parts[1:], 1):
         last = i == len(parts) - 1
@@ -4334,12 +4307,12 @@ def trail(path_label):
 
 # The masthead's destinations: the business only. Research and games are
 # separate bodies of work and appear only as a footnote (FOOTNOTE below).
-PRIMARY = [("/directory/", "Services"), ("/shop/", "Shop"),
-           ("/about.html", "Record"), ("/contact.html", "Contact")]
+PRIMARY = [("/#businesses", "Businesses"), ("/about.html", "Record"),
+           ("/contact.html", "Contact")]
 
-FOOTNOTE = ('<p class="apart">Academic research is published separately, on '
-            '<a href="https://orcid.org/0009-0005-3640-014X" rel="noopener">ORCID</a>. '
-            'Games are listed in the <a href="/play.html">arcade</a>.</p>')
+# The business only (his ruling 2026-12-11): research and games are not
+# footnoted here any more. Kept as a name so shell() needs no second edit.
+FOOTNOTE = ""
 
 # Cloudflare rewrites a plain mailto into a script-decoded placeholder, and
 # a reader without scripts sees "[email protected]" where the only contact
@@ -4359,7 +4332,10 @@ def full_name(title):
 def shell(title, path_label, body, count_label, active_cat=None,
           active_slug=None, description="", canonical="", ld=None,
           noindex=False, app="explorer", in_work=False):
-    cfg = APPS.get(app) or APPS["explorer"]
+    cfg = dict(APPS.get(app) or APPS["explorer"])
+    # Six businesses need no file-manager index beside every page
+    # (his ruling, 2026-12-11): every page is one plain document now.
+    cfg["tree"] = False
     title = full_name(title)
     ld_block = jsonld(ld) if ld else ""
     robots = "noindex, follow" if noindex else "index, follow"
@@ -4372,7 +4348,7 @@ def shell(title, path_label, body, count_label, active_cat=None,
     here = canonical.replace(SITE, "") if canonical else ""
     links = []
     for h, t in PRIMARY:
-        on = here == h or (h == "/directory/" and bool(in_work or active_cat))
+        on = here == h
         attrs = ' class="on" aria-current="page"' if on else ""
         if h.startswith("http"):
             attrs += ' rel="noopener"'
@@ -4409,7 +4385,7 @@ def shell(title, path_label, body, count_label, active_cat=None,
 <meta name="description" content="{esc(description)}">
 {f'<link rel="canonical" href="{esc(canonical)}">' if canonical else ''}
 <meta name="robots" content="{robots}">
-<meta name="theme-color" content="#e7e6e2">
+<meta name="theme-color" content="#24282d">
 <meta name="llms-txt" content="https://f-keys.com/llms.txt">
 <meta name="ai" content="allow">
 <link rel="icon" href="/favicon.ico" sizes="any">
@@ -4436,7 +4412,7 @@ def shell(title, path_label, body, count_label, active_cat=None,
 <div class="signal" aria-hidden="true"></div>
 <header class="masthead">
   <div class="bar">
-    <a class="brand" href="/" aria-label="F-Keys Creative, home"><span class="wm">F<i>-</i>Keys</span><span class="wm2">Creative</span></a>
+    <a class="brand" href="/" aria-label="F-Keys Creative, home"><img class="mark" src="/assets/fkeys-creative-mark-96.webp" width="48" height="48" alt=""><span class="wm">F<i>-</i>Keys</span><span class="wm2">Creative</span></a>
     <nav class="primary" aria-label="Main">{nav}<a class="cta" href="/intake/">Start a website</a></nav>
   </div>
 </header>
@@ -4445,16 +4421,8 @@ def shell(title, path_label, body, count_label, active_cat=None,
 <footer class="sitefoot">
   <div class="in">
     <nav aria-label="More of this site">
-      <a href="/directory/">Services</a>
+      <a href="/#businesses">Businesses</a>
       <a href="/about.html">Record</a>
-      <a href="/cv/">CV</a>
-      <a href="/shop/">Shop</a>
-      <a href="/developers.html">Developers</a>
-      <a href="/Docs.html">Docs</a>
-      <a href="/stack/">Stack</a>
-      <a href="/search/">Find</a>
-      <a href="/log/">Log</a>
-      <a href="/status/">Status</a>
       <a href="/contact.html">Contact</a>
       <a href="/privacy.html">Privacy</a>
     </nav>
@@ -4657,6 +4625,13 @@ def software(slug, page, row):
     return obj
 
 
+# The product pages still built. RemapWrap is one of the six businesses.
+# The rest are served and linked from nowhere on this site, because an
+# outside listing points at them: Key-J's winget manifest names /keyj/,
+# /keyj/manual/ and /keyj/privacy/, and the island listings name their pages.
+KEEP_PAGES = ("remapwrap", "keyj", "football-friends", "micdrop", "tag", "tagpro")
+
+
 def main():
     global CSS_V
     CSS_V = css_version()
@@ -4666,44 +4641,18 @@ def main():
     # The homepage is the business. The catalogue is one click away in
     # its own window, because forty-five rows under a price list is the
     # thing that made this read as somebody's project pile.
-    written.append(("work.html", shell(
-        "Work — F-Keys Creative",
-        "F-Keys\\Work",
-        counted(WORK_DOC) + file_pane([c for c in CATALOGUE if c[2] not in APART]),
-        f"{len([c for c in CATEGORIES if c[0] not in APART])} object(s)", in_work=True,
-        description="Applications, packages, services and websites from "
-                    "F-Keys Creative LLC.",
-        canonical="https://f-keys.com/work.html")))
-
-    # The front page is one idea shown working: every claim rests on
-    # something, and each check here shows what (tools/landing.py). The
-    # whole catalogue is one door in, at /directory/ (tools/directory.py).
-    import directory
+    # The front page is the six businesses (tools/landing.py). Work,
+    # Services, Shop, the category pages and Developers were cut on his
+    # ruling of 2026-12-11; the Worker sends their old addresses home.
     import landing
-    written.append((os.path.join("directory", "index.html"), shell(
-        "Services — F-Keys Creative",
-        "F-Keys\\Services", directory.home_body(), "",
-        description="What F-Keys Creative LLC sells and ships: services, "
-                    "software and hardware, each with its status.",
-        canonical="https://f-keys.com/directory/", app="home")))
     written.append(("index.html", shell(
-        "F-Keys Creative — what does it actually rest on?",
-        "F-Keys", landing.home_body(), "",
-        description="F-Keys Creative LLC, Punta Gorda, Florida: house checks "
-                    "against the public record, reference checks, websites and "
-                    "custom engineering, with prices.",
+        "F-Keys Creative — websites, record checks, training and color accessibility",
+        "F-Keys", landing.home_body(PAY_CHECK), "",
+        description="F-Keys Creative LLC, Punta Gorda, Florida: websites for "
+                    "local business, Lotfile house checks, Epistemend reference "
+                    "checks, LOCK IN warehouse training, RemapWrap and OpticQuiz, "
+                    "with prices.",
         canonical="https://f-keys.com", ld=organization(), app="home")))
-
-    # one page per category
-    for cid, label, hint in CATEGORIES:
-        rows = [c for c in CATALOGUE if c[2] == cid]
-        body = (f'<div class="doc" style="padding-bottom:6px"><h1>{esc(label)}</h1>'
-                f'<p class="sub">{esc(hint)}</p></div>' + details_table(rows))
-        written.append((f"{cid}.html", shell(
-            f"{label} — F-Keys", f"F-Keys\\{label}", body,
-            f"{len(rows)} object(s)", active_cat=cid,
-            description=hint, canonical=f"https://f-keys.com/{cid}.html")))
-
 
     written.append(("about.html", shell(
         "Record \u2014 F-Keys", "F-Keys\\Record", ABOUT_DOC, "",
@@ -4719,24 +4668,12 @@ def main():
         canonical="https://f-keys.com/contact.html", ld=organization(),
         app=NODE_APP[node_kind("/contact.html")])))
 
-    written.append(("developers.html", shell(
-        "F-Keys Developer Resources \u2014 API, CLI, and published data",
-        "F-Keys\\Developers",
-        counted(DEVELOPERS_DOC), "1 item",
-        description=counted(
-                    "F-Keys developer resources: the OpenAPI description of "
-                    "%%DOCS_N%% published documents, the PyPI and npm packages, "
-                    "the gonzalgo GitHub Action, llms.txt, and Markdown and JSON "
-                    "content negotiation. No API keys, because there is no "
-                    "hosted API."),
-        canonical="https://f-keys.com/developers.html", ld=organization())))
-
     audit_cta = (
-        '<a class="btn" href="mailto:vincegonzalez@me.com'
+        '<a class="btn" href="mailto:hello@f-keys.com'
         '?subject=Website%20audit">Ask a question</a>'
         '<a class="btn default" href="{}">Buy the audit &mdash; $50</a>'.format(PAY_AUDIT)
         if PAY_AUDIT else
-        '<a class="btn default" href="mailto:vincegonzalez@me.com'
+        '<a class="btn default" href="mailto:hello@f-keys.com'
         '?subject=Website%20audit%20%E2%80%94%20%2450'
         '&body=My%20website%20address%20is%3A%0A%0A">'
         'Email me the address &mdash; $50</a>')
@@ -4746,17 +4683,6 @@ def main():
         description="A written report on what your website is doing wrong, "
                     "what it costs you, and what fixing it costs. $50.",
         canonical="https://f-keys.com/audit/", ld=organization())))
-
-    written.append((os.path.join("shop", "index.html"), shell(
-        "Shop — F-Keys", "F-Keys\\Shop",
-        SHOP_DOC.replace("%%PAY_AUDIT%%", PAY_AUDIT)
-                .replace("%%PAY_CHECK%%", PAY_CHECK)
-                .replace("%%MAIL%%", CONSULT_MAIL), "1 item",
-        description="Everything F-Keys sells: a $50 website audit, websites "
-                    "at $100 + $75/month or one page at $40 + $20/month, a $25 "
-                    "color palette check, Epistemend reference checks from $5, "
-                    "LOCK IN licenses, and studio work by email.",
-        canonical="https://f-keys.com/shop/", ld=organization())))
 
     written.append((os.path.join("intake", "index.html"), shell(
         "Websites for local business \u2014 F-Keys", "F-Keys\\Websites",
@@ -4777,12 +4703,14 @@ def main():
     # result at all.
     written.append(("404.html", shell(
         "404 \u2014 F-Keys", "F-Keys\\Not found", NOT_FOUND_DOC, "0 objects",
-        description="That page is not here. The sitemap, llms.txt and every "
-                    "category page, so an agent can recover the path it wanted.",
+        description="That page is not here. The businesses, contact, the sitemap "
+                    "and llms.txt, so a reader or an agent can find the way back.",
         noindex=True)))
 
     # one document per product that has long-form detail
     for slug, page in PAGES.items():
+        if slug not in KEEP_PAGES:
+            continue
         row = next((c for c in CATALOGUE if c[0] == slug), None)
         cat = row[2] if row else None
         facts = "".join(
@@ -4853,7 +4781,7 @@ def main():
         catname = next((c[1] for c in CATEGORIES if c[0] == cat), "")
         written.append((os.path.join(slug, "index.html"), shell(
             page["title"] + " \u2014 F-Keys",
-            "F-Keys\\{}\\{}".format(catname, page["title"]),
+            "F-Keys\\{}".format(page["title"]),
             doc, "1 item", active_cat=cat, active_slug=slug,
             description=page["tagline"],
             canonical="https://f-keys.com/{}/".format(slug),
@@ -4912,8 +4840,8 @@ def main():
     # somebody remembers a second command. Nobody remembers a second
     # command; CI caught it the first time this happened. Deferred
     # import because buildpapers imports this module.
-    import buildpapers
-    buildpapers.main()
+    # buildpapers no longer runs: the papers left this site on his ruling
+    # of 2026-12-11 and live on ORCID and Zenodo.
 
     # Every generator with a --check freshness gate in CI runs here, in the one
     # build, so a changed page can never leave a stale artifact and a red gate

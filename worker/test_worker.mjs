@@ -37,8 +37,8 @@ var ORIGIN = {
   "/index.md": "# F-Keys\n",
   "/keyj/": "<html>keyj</html>",
   "/keyj/index.md": "# Key-J\n",
-  "/apps.html": "<html>apps</html>",
-  "/apps.md": "# Apps\n",
+  "/about.html": "<html>about</html>",
+  "/about.md": "# About\n",
   "/404.md": "# 404\n",
   "/win98.css": "body{}",
   "/llms.txt": "# F-Keys\n"
@@ -83,8 +83,8 @@ var cases = [
    { status: 200, type: MD, vary: VARY, body: "# F-Keys\n" }],
   ["/keyj/ with markdown", "/keyj/", "text/markdown",
    { status: 200, type: MD, vary: VARY, body: "# Key-J\n" }],
-  ["/apps.html with markdown", "/apps.html", "text/markdown",
-   { status: 200, type: MD, vary: VARY, body: "# Apps\n" }],
+  ["/about.html with markdown", "/about.html", "text/markdown",
+   { status: 200, type: MD, vary: VARY, body: "# About\n" }],
   ["/keyj without a slash", "/keyj", "text/markdown",
    { status: 200, type: MD, vary: VARY, body: "# Key-J\n" }],
 
@@ -270,10 +270,47 @@ check("the right password -> served",
       await gated("/status/detail/", "slop", WITH_SECRET),
       { status: 200, auth: null, body: "<html>detail</html>" });
 
-check("the public status page is never gated",
-      (await gated("/status/", null, NO_SECRET)).status, 200);
+check("the public status page is never gated, and left the site",
+      (await gated("/status/", null, NO_SECRET)).status, 301);
 
 var gateChecks = 7;
+
+/* The pages cut on 2026-12-11. Each must answer 301 to the right place,
+   and nothing that stayed, or any data file, may be moved. */
+async function where(path) {
+  var r = await worker.fetch(new Request("https://f-keys.com" + path), {});
+  return [r.status, r.headers.get("Location")];
+}
+var ORCID = "https://orcid.org/0009-0005-3640-014X";
+var movedCases = [
+  ["/work.html", [301, "https://f-keys.com/"]],
+  ["/work.md", [301, "https://f-keys.com/"]],
+  ["/shop/", [301, "https://f-keys.com/#businesses"]],
+  ["/shop", [301, "https://f-keys.com/#businesses"]],
+  ["/shop/index.html", [301, "https://f-keys.com/#businesses"]],
+  ["/securitycheck/", [301, "https://f-keys.com/audit/"]],
+  ["/opticquiz/", [301, "https://opticquiz.com"]],
+  ["/trailer-load/", [301, "https://trailer-load.com/programs/"]],
+  ["/papers/some-paper/", [301, ORCID]],
+  ["/gonzalgo/", [301, ORCID]],
+  ["/cv/operations/", [301, "https://f-keys.com/about.html"]],
+  ["/remapwrap/", "stays"],
+  ["/keyj/privacy/", "stays"],
+  ["/football-friends/", "stays"],
+  ["/", "stays"],
+  ["/about.html", "stays"],
+  ["/status/latest.json", "stays"],
+  ["/gonzalgo/kernel-index/kernel-index.json", "stays"]
+];
+for (var mc = 0; mc < movedCases.length; mc++) {
+  var got = await where(movedCases[mc][0]);
+  if (movedCases[mc][1] === "stays") {
+    check("stays: " + movedCases[mc][0], got[0] !== 301 && got[1] === null, true);
+  } else {
+    check("moved: " + movedCases[mc][0], got, movedCases[mc][1]);
+  }
+}
+gateChecks += movedCases.length;
 
 if (failures.length) {
   console.log("test_worker: " + failures.length + " FAILED\n");

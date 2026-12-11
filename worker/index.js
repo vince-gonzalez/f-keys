@@ -20,6 +20,7 @@ for markdown, or the markdown to the next browser.
 WORKFLOW STACK
   1. wantsMarkdown()  - parse Accept, including q-values
   2. markdownPath()   - the .md beside a given URL
+  0. movedTo()       - 301 for the pages cut on 2026-12-11
   3. fetch()          - try the variant, fall back to HTML
   4. withVary()       - Accept on every negotiated response
 
@@ -227,10 +228,103 @@ function authorised(request, env) {
   return diff === 0 ? null : "that password is wrong";
 }
 
+/* WHERE THE CUT PAGES WENT (his ruling, 2026-12-11)
+   f-keys.com carries the six businesses and nothing else. Every page that
+   left still has links pointing at it, so each one answers 301 with the
+   nearest real home: a product's own site or source, ORCID for the
+   research, the front page for the rest. GitHub Pages cannot send a 301,
+   which is why _redirects never worked there; this Worker can.
+   Only page addresses move. A path with a data extension (.json, .csv,
+   .png and the rest) is passed through untouched, so the published
+   documents and status/latest.json keep the URLs the developers page
+   promised them. The password-gated /status/detail/ stays where it is. */
+var MOVED = {
+  "/5best2buy/": "https://www.5best2buy.com",
+  "/apps.html": "/",
+  "/authorecon/": "https://authorecon.f-keys.com",
+  "/axsent/": "https://orcid.org/0009-0005-3640-014X",
+  "/certivl/": "https://github.com/vince-gonzalez/certivl",
+  "/changewatch/": "https://github.com/vince-gonzalez/changewatch",
+  "/check.html": "/",
+  "/d1bench/": "https://orcid.org/0009-0005-3640-014X",
+  "/daisupop/": "https://dp.f-keys.com",
+  "/developers.html": "/",
+  "/directory/": "/#businesses",
+  "/fundoge/": "https://dogefundme.com",
+  "/fytecraft/": "https://github.com/vince-gonzalez/fytecraft.com",
+  "/games.html": "/",
+  "/hardware.html": "/",
+  "/ishihara/": "https://github.com/vince-gonzalez/ishihara",
+  "/keyjockey/": "https://www.npmjs.com/package/keyjockey",
+  "/leadseer/": "https://github.com/vince-gonzalez/LeadSeer",
+  "/legible/": "https://github.com/vince-gonzalez/typefloor",
+  "/loadbearing/": "https://github.com/vince-gonzalez/loadbearing",
+  "/mmforge/": "https://github.com/vince-gonzalez/mmforge",
+  "/modulign/": "https://modulign.org",
+  "/moonbeam/": "https://github.com/vince-gonzalez/f-keys/tree/main/moonbeam",
+  "/openapi-drift/": "https://github.com/vince-gonzalez/openapi-drift",
+  "/opticquiz/": "https://opticquiz.com",
+  "/pixelstaff/": "/pixelstaff/app.html",
+  "/play.html": "/",
+  "/plumhud/": "https://github.com/vince-gonzalez/f-keys/tree/main/plumhud",
+  "/portfolio.html": "/",
+  "/poticas/": "https://poticas.com",
+  "/prompt-atoms/": "/",
+  "/prompt/": "https://prompt.f-keys.com",
+  "/promptcheck/": "/",
+  "/promptcheck/order/": "/",
+  "/properties.html": "/",
+  "/qv/": "https://github.com/vince-gonzalez/qv",
+  "/research.html": "/",
+  "/search/": "/",
+  "/securitycheck/": "/audit/",
+  "/shop/": "/#businesses",
+  "/sites.html": "/",
+  "/stack/": "/",
+  "/streamsniper/": "https://github.com/vince-gonzalez/f-keys/tree/main/streamsniper",
+  "/tipstreams/": "https://tipstreams.com",
+  "/tools.html": "/",
+  "/trailer-load/": "https://trailer-load.com/programs/",
+  "/training.html": "/",
+  "/wikipolish/": "https://github.com/vince-gonzalez/wikiscout",
+  "/work.html": "/"
+};
+
+var MOVED_UNDER = {
+  "/cv/": "/about.html",
+  "/gonzalgo/": "https://orcid.org/0009-0005-3640-014X",
+  "/log/": "/",
+  "/papers/": "https://orcid.org/0009-0005-3640-014X",
+  "/status/": "/",
+  "/writing/": "https://orcid.org/0009-0005-3640-014X"
+};
+
+/* /x, /x/, /x/index.html and /x.md all name the same page. */
+function movedTo(pathname) {
+  var p = pathname;
+  if (GATED.test(p)) { return null; }
+  if (/\.[a-z0-9]+$/i.test(p) && !/\.(html|md)$/i.test(p)) { return null; }
+  p = p.replace(/index\.(html|md)$/i, "").replace(/\.md$/i, ".html");
+  if (!/\.html$/i.test(p) && p.slice(-1) !== "/") { p += "/"; }
+  if (Object.prototype.hasOwnProperty.call(MOVED, p)) { return MOVED[p]; }
+  for (var prefix in MOVED_UNDER) {
+    if (p.indexOf(prefix) === 0) { return MOVED_UNDER[prefix]; }
+  }
+  return null;
+}
+
+function redirectTo(target, url) {
+  var location = /^https?:/.test(target) ? target : url.origin + target;
+  return new Response(null, { status: 301, headers: {
+    "Location": location, "Cache-Control": "public, max-age=3600" } });
+}
+
 /* The version prefix is peeled off here and nowhere else, so everything
    below only ever sees a real path. */
 async function handle(request, env) {
   var gate = new URL(request.url);
+  var moved = movedTo(gate.pathname);
+  if (moved) { return redirectTo(moved, gate); }
   if (GATED.test(gate.pathname)) {
     var refused = authorised(request, env);
     if (refused) { return unauthorised(refused); }

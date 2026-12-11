@@ -72,9 +72,13 @@ BASE = "https://f-keys.com/"
 # The 404 is deliberately absent: it is noindex, and a sitemap is a
 # request to index. Listing it asks a crawler to do the one thing the
 # page's own meta tag tells it not to.
-SECTIONS = ["apps.html", "games.html", "tools.html", "hardware.html",
-            "research.html", "properties.html"]
-STANDING = ["about.html", "contact.html", "privacy.html", "developers.html"]
+# Since his ruling of 2026-12-11 the site is the business only, so the
+# sitemap lists the business only: no section pages, and of the product
+# pages just RemapWrap, one of the six. The island and Key-J pages stay
+# served for their outside listings and are not asked to be indexed here.
+SECTIONS = []
+STANDING = ["about.html", "contact.html", "privacy.html", "Docs.html"]
+LISTED_PAGES = ["remapwrap"]
 
 # Pages written by a generator other than buildsite, which is why the
 # sitemap could not see them. Four CVs were live with no inbound link and
@@ -82,8 +86,7 @@ STANDING = ["about.html", "contact.html", "privacy.html", "developers.html"]
 # products - had never been submitted to any crawler. A second generator
 # whose output nothing downstream knows about is the recurring shape here;
 # the markdown mirrors went stale the same way.
-OTHER = ["search/", "cv/", "cv/founder/", "cv/operations/", "cv/research/",
-         "cv/writing/", "writing/", "stack/", "log/", "status/", "intake/", "audit/", "directory/"]
+OTHER = ["intake/", "audit/"]
 
 
 DATES = os.path.join(ROOT, "sitemap-dates.json")
@@ -159,7 +162,7 @@ def owned():
     out = [("", "index.html", "1.0")]
     for name in SECTIONS:
         out.append((name, name, "0.8"))
-    for slug in buildsite.PAGES:
+    for slug in LISTED_PAGES:
         out.append((slug + "/", os.path.join(slug, "index.html"), "0.8"))
     for name in STANDING:
         out.append((name, name, "0.7"))
@@ -199,9 +202,8 @@ def build():
     # Everything this tool does not own is carried through exactly as
     # it was. These are the deposited papers and the gonzalgo index,
     # whose dates mean something and are not this tool's to revise.
-    for url, lastmod, priority in existing():
-        if url not in mine_urls:
-            lines.append(row.format(BASE, url, lastmod, priority))
+    # Nothing is carried through any more. The papers and gonzalgo pages
+    # it used to carry left the site on 2026-12-11.
 
     lines.append("</urlset>")
     return "\n".join(lines) + "\n", skipped, changed
