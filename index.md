@@ -1,6 +1,6 @@
-# F-Keys Creative — what does it actually rest on?
+# F-Keys Creative — websites, record checks, training and color accessibility
 
-> F-Keys Creative LLC, Punta Gorda, Florida: house checks against the public record, reference checks, websites and custom engineering, with prices.
+> F-Keys Creative LLC, Punta Gorda, Florida: websites for local business, Lotfile house checks, Epistemend reference checks, LOCK IN warehouse training, RemapWrap and OpticQuiz, with prices.
 
 Canonical: https://f-keys.com
 
