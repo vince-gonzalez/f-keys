@@ -299,9 +299,14 @@ var MOVED_UNDER = {
   "/writing/": "https://orcid.org/0009-0005-3640-014X"
 };
 
+/* Personal files I took down. Any file under these goes to About, whatever
+   its extension, so no cached or guessed copy is ever served from here. */
+var WITHDRAWN = /^\/(cv(\/|$)|buildcv\.py$)/i;
+
 /* /x, /x/, /x/index.html and /x.md all name the same page. */
 function movedTo(pathname) {
   var p = pathname;
+  if (WITHDRAWN.test(p)) { return "/about.html"; }
   if (GATED.test(p)) { return null; }
   if (/\.[a-z0-9]+$/i.test(p) && !/\.(html|md)$/i.test(p)) { return null; }
   p = p.replace(/index\.(html|md)$/i, "").replace(/\.md$/i, ".html");
