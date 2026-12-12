@@ -1,16 +1,15 @@
 {
   "cloudflare": {
     "bots_24h": {
-      "AI Assistant": 24,
-      "AI Crawler": 2349,
-      "AI Search": 134,
-      "Advertising & Marketing": 8,
-      "Monitoring & Analytics": 8,
-      "Page Preview": 3391,
-      "Search Engine Crawler": 2405,
-      "Search Engine Optimization": 983,
-      "Security": 1,
-      "Unverified": 35362
+      "AI Assistant": 39,
+      "AI Crawler": 2026,
+      "AI Search": 107,
+      "Monitoring & Analytics": 6,
+      "Page Preview": 6697,
+      "Search Engine Crawler": 2692,
+      "Search Engine Optimization": 538,
+      "Unverified": 22504,
+      "Webhooks": 3
     },
     "bots_error": null,
     "days": 7,
@@ -18,333 +17,333 @@
     "sites": [
       {
         "days_returned": 7,
-        "page_views": 45044,
-        "requests": 73238,
+        "page_views": 49128,
+        "requests": 83970,
         "site": "5best2buy.com",
-        "threats": 62,
+        "threats": 125,
         "top_countries": [
           {
             "country": "US",
-            "pct": 67.3,
-            "requests": 49281
-          },
-          {
-            "country": "RU",
-            "pct": 5.7,
-            "requests": 4153
-          },
-          {
-            "country": "BE",
-            "pct": 3.6,
-            "requests": 2641
-          },
-          {
-            "country": "GB",
-            "pct": 2.6,
-            "requests": 1929
-          },
-          {
-            "country": "NL",
-            "pct": 2.0,
-            "requests": 1481
-          }
-        ],
-        "uniques": 19094
-      },
-      {
-        "days_returned": 7,
-        "page_views": 10143,
-        "requests": 74438,
-        "site": "f-keys.com",
-        "threats": 946,
-        "top_countries": [
-          {
-            "country": "US",
-            "pct": 30.5,
-            "requests": 22681
-          },
-          {
-            "country": "BE",
-            "pct": 16.7,
-            "requests": 12424
-          },
-          {
-            "country": "NL",
-            "pct": 15.4,
-            "requests": 11459
-          },
-          {
-            "country": "BR",
-            "pct": 4.7,
-            "requests": 3532
+            "pct": 63.8,
+            "requests": 53573
           },
           {
             "country": "FR",
-            "pct": 4.6,
-            "requests": 3403
-          }
-        ],
-        "uniques": 7040
-      },
-      {
-        "days_returned": 7,
-        "page_views": 6272,
-        "requests": 38005,
-        "site": "opticquiz.com",
-        "threats": 142,
-        "top_countries": [
+            "pct": 7.6,
+            "requests": 6412
+          },
           {
-            "country": "US",
-            "pct": 33.0,
-            "requests": 12547
+            "country": "RU",
+            "pct": 5.0,
+            "requests": 4218
           },
           {
             "country": "BE",
-            "pct": 16.6,
-            "requests": 6326
+            "pct": 3.1,
+            "requests": 2599
           },
           {
-            "country": "CN",
-            "pct": 13.9,
-            "requests": 5271
-          },
-          {
-            "country": "SG",
-            "pct": 5.8,
-            "requests": 2206
-          },
-          {
-            "country": "NL",
+            "country": "GB",
             "pct": 2.7,
-            "requests": 1033
+            "requests": 2261
           }
         ],
-        "uniques": 5034
+        "uniques": 19220
       },
       {
         "days_returned": 7,
-        "page_views": 4047,
-        "requests": 22090,
-        "site": "poticas.com",
-        "threats": 119,
+        "page_views": 10244,
+        "requests": 66358,
+        "site": "f-keys.com",
+        "threats": 873,
         "top_countries": [
           {
             "country": "US",
-            "pct": 39.5,
-            "requests": 8715
+            "pct": 32.5,
+            "requests": 21538
           },
           {
             "country": "BE",
-            "pct": 33.6,
-            "requests": 7430
+            "pct": 17.0,
+            "requests": 11271
           },
           {
             "country": "NL",
-            "pct": 10.4,
-            "requests": 2304
-          },
-          {
-            "country": "KR",
-            "pct": 2.6,
-            "requests": 566
-          },
-          {
-            "country": "IL",
-            "pct": 2.4,
-            "requests": 541
-          }
-        ],
-        "uniques": 3722
-      },
-      {
-        "days_returned": 7,
-        "page_views": 932,
-        "requests": 16207,
-        "site": "trailer-load.com",
-        "threats": 136,
-        "top_countries": [
-          {
-            "country": "BE",
-            "pct": 52.5,
-            "requests": 8502
-          },
-          {
-            "country": "US",
-            "pct": 27.9,
-            "requests": 4524
+            "pct": 16.1,
+            "requests": 10711
           },
           {
             "country": "BR",
-            "pct": 2.7,
-            "requests": 440
+            "pct": 5.2,
+            "requests": 3426
+          },
+          {
+            "country": "SG",
+            "pct": 4.0,
+            "requests": 2635
+          }
+        ],
+        "uniques": 6974
+      },
+      {
+        "days_returned": 7,
+        "page_views": 6170,
+        "requests": 36494,
+        "site": "opticquiz.com",
+        "threats": 132,
+        "top_countries": [
+          {
+            "country": "US",
+            "pct": 32.4,
+            "requests": 11836
+          },
+          {
+            "country": "BE",
+            "pct": 15.7,
+            "requests": 5746
+          },
+          {
+            "country": "CN",
+            "pct": 14.6,
+            "requests": 5318
+          },
+          {
+            "country": "SG",
+            "pct": 6.0,
+            "requests": 2198
+          },
+          {
+            "country": "PL",
+            "pct": 2.2,
+            "requests": 799
+          }
+        ],
+        "uniques": 5012
+      },
+      {
+        "days_returned": 7,
+        "page_views": 4341,
+        "requests": 18760,
+        "site": "poticas.com",
+        "threats": 80,
+        "top_countries": [
+          {
+            "country": "US",
+            "pct": 41.9,
+            "requests": 7854
+          },
+          {
+            "country": "BE",
+            "pct": 24.4,
+            "requests": 4574
+          },
+          {
+            "country": "NL",
+            "pct": 11.9,
+            "requests": 2234
+          },
+          {
+            "country": "KR",
+            "pct": 3.0,
+            "requests": 568
+          },
+          {
+            "country": "IL",
+            "pct": 2.9,
+            "requests": 541
+          }
+        ],
+        "uniques": 3884
+      },
+      {
+        "days_returned": 7,
+        "page_views": 1004,
+        "requests": 13303,
+        "site": "trailer-load.com",
+        "threats": 110,
+        "top_countries": [
+          {
+            "country": "BE",
+            "pct": 51.1,
+            "requests": 6803
+          },
+          {
+            "country": "US",
+            "pct": 20.0,
+            "requests": 2659
+          },
+          {
+            "country": "BR",
+            "pct": 3.3,
+            "requests": 435
           },
           {
             "country": "RO",
-            "pct": 2.7,
+            "pct": 3.3,
             "requests": 435
           },
           {
             "country": "AU",
-            "pct": 2.4,
-            "requests": 391
+            "pct": 3.0,
+            "requests": 394
           }
         ],
-        "uniques": 1220
+        "uniques": 1258
       },
       {
         "days_returned": 7,
-        "page_views": 592,
-        "requests": 16717,
+        "page_views": 588,
+        "requests": 11364,
         "site": "epistemend.org",
-        "threats": 140,
+        "threats": 100,
         "top_countries": [
           {
             "country": "BE",
-            "pct": 50.6,
-            "requests": 8465
+            "pct": 49.6,
+            "requests": 5633
           },
           {
             "country": "US",
-            "pct": 25.2,
-            "requests": 4215
-          },
-          {
-            "country": "PL",
-            "pct": 4.3,
-            "requests": 719
-          },
-          {
-            "country": "NL",
-            "pct": 4.1,
-            "requests": 688
+            "pct": 22.6,
+            "requests": 2570
           },
           {
             "country": "AU",
-            "pct": 4.0,
+            "pct": 5.9,
             "requests": 671
+          },
+          {
+            "country": "PL",
+            "pct": 4.9,
+            "requests": 556
+          },
+          {
+            "country": "CN",
+            "pct": 4.0,
+            "requests": 457
           }
         ],
-        "uniques": 1158
+        "uniques": 1150
       },
       {
         "days_returned": 7,
-        "page_views": 619,
-        "requests": 11423,
+        "page_views": 617,
+        "requests": 10667,
         "site": "tipstreams.com",
-        "threats": 119,
+        "threats": 81,
         "top_countries": [
           {
             "country": "BE",
-            "pct": 54.7,
-            "requests": 6244
+            "pct": 42.6,
+            "requests": 4547
           },
           {
             "country": "US",
-            "pct": 15.9,
-            "requests": 1821
+            "pct": 18.3,
+            "requests": 1950
           },
           {
-            "country": "FR",
-            "pct": 7.7,
-            "requests": 881
+            "country": "SG",
+            "pct": 12.7,
+            "requests": 1352
           },
           {
             "country": "NL",
-            "pct": 3.8,
-            "requests": 429
+            "pct": 4.3,
+            "requests": 458
           },
           {
-            "country": "HK",
-            "pct": 2.5,
-            "requests": 290
+            "country": "CN",
+            "pct": 3.5,
+            "requests": 375
           }
         ],
-        "uniques": 861
+        "uniques": 871
       },
       {
         "days_returned": 7,
-        "page_views": 415,
-        "requests": 13165,
-        "site": "modulign.org",
-        "threats": 112,
-        "top_countries": [
-          {
-            "country": "BE",
-            "pct": 56.0,
-            "requests": 7366
-          },
-          {
-            "country": "US",
-            "pct": 22.3,
-            "requests": 2939
-          },
-          {
-            "country": "HK",
-            "pct": 8.6,
-            "requests": 1137
-          },
-          {
-            "country": "FR",
-            "pct": 3.1,
-            "requests": 412
-          },
-          {
-            "country": "GB",
-            "pct": 2.0,
-            "requests": 264
-          }
-        ],
-        "uniques": 698
-      },
-      {
-        "days_returned": 7,
-        "page_views": 491,
-        "requests": 4579,
+        "page_views": 765,
+        "requests": 5532,
         "site": "dogefundme.com",
-        "threats": 44,
+        "threats": 51,
         "top_countries": [
           {
             "country": "BE",
-            "pct": 24.9,
+            "pct": 20.6,
             "requests": 1142
           },
           {
             "country": "US",
-            "pct": 22.2,
-            "requests": 1018
+            "pct": 20.3,
+            "requests": 1121
           },
           {
             "country": "ES",
-            "pct": 12.1,
+            "pct": 10.0,
             "requests": 554
           },
           {
-            "country": "NL",
-            "pct": 5.9,
-            "requests": 270
+            "country": "DE",
+            "pct": 7.2,
+            "requests": 400
           },
           {
-            "country": "DE",
-            "pct": 4.7,
-            "requests": 213
+            "country": "GB",
+            "pct": 6.0,
+            "requests": 331
           }
         ],
-        "uniques": 684
+        "uniques": 696
+      },
+      {
+        "days_returned": 7,
+        "page_views": 423,
+        "requests": 10708,
+        "site": "modulign.org",
+        "threats": 97,
+        "top_countries": [
+          {
+            "country": "BE",
+            "pct": 63.5,
+            "requests": 6798
+          },
+          {
+            "country": "HK",
+            "pct": 10.6,
+            "requests": 1133
+          },
+          {
+            "country": "US",
+            "pct": 9.3,
+            "requests": 994
+          },
+          {
+            "country": "FR",
+            "pct": 4.0,
+            "requests": 428
+          },
+          {
+            "country": "GB",
+            "pct": 2.9,
+            "requests": 309
+          }
+        ],
+        "uniques": 689
       }
     ],
     "sites_omitted": 4,
     "totals": {
-      "page_views": 68871,
-      "threats": 1962,
-      "uniques": 40755
+      "page_views": 73597,
+      "threats": 1792,
+      "uniques": 40946
     },
     "window": {
-      "since": "2026-12-04",
-      "until": "2026-12-10"
+      "since": "2026-12-05",
+      "until": "2026-12-11"
     }
   },
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11 14:31 UTC",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12 14:21 UTC",
   "github": [
     {
       "archived": false,
@@ -353,13 +352,13 @@
       "forks": 0,
       "full_name": "vince-gonzalez/f-keys",
       "homepage": "http://f-keys.com/",
-      "language": "HTML",
+      "language": "Python",
       "license": null,
       "open_issues": 0,
       "owner": "vince-gonzalez",
-      "pushed_at": "2026-12-10T13:58:54Z",
+      "pushed_at": "2026-12-12T06:29:20Z",
       "repo": "f-keys",
-      "size_kb": 79295,
+      "size_kb": 79982,
       "stars": 3,
       "topics": [
         "formal-verification",
@@ -382,9 +381,9 @@
       "license": "MIT",
       "open_issues": 0,
       "owner": "vince-gonzalez",
-      "pushed_at": "2026-10-29T19:06:05Z",
+      "pushed_at": "2026-12-12T07:47:06Z",
       "repo": "opticquiz.com",
-      "size_kb": 9527,
+      "size_kb": 9523,
       "stars": 2,
       "topics": [
         "a11y",
@@ -418,7 +417,7 @@
       "license": null,
       "open_issues": 0,
       "owner": "vince-gonzalez",
-      "pushed_at": "2026-08-20T16:22:52Z",
+      "pushed_at": "2026-12-12T07:19:16Z",
       "repo": "tip-widget",
       "size_kb": 62,
       "stars": 2,
@@ -444,9 +443,9 @@
       "license": "MIT",
       "open_issues": 0,
       "owner": "vince-gonzalez",
-      "pushed_at": "2026-10-26T19:18:47Z",
+      "pushed_at": "2026-12-12T07:18:59Z",
       "repo": "poticas",
-      "size_kb": 4005,
+      "size_kb": 3970,
       "stars": 2,
       "topics": [
         "food-history",
@@ -469,9 +468,9 @@
       "license": "MIT",
       "open_issues": 0,
       "owner": "vince-gonzalez",
-      "pushed_at": "2026-12-09T02:57:14Z",
+      "pushed_at": "2026-12-12T07:48:23Z",
       "repo": "5best2buy.com",
-      "size_kb": 270150,
+      "size_kb": 268018,
       "stars": 2,
       "topics": [
         "cooking-equipment",
@@ -494,9 +493,9 @@
       "license": null,
       "open_issues": 1,
       "owner": "vince-gonzalez",
-      "pushed_at": "2026-12-07T17:43:19Z",
+      "pushed_at": "2026-12-12T07:22:08Z",
       "repo": "trailer-load.com",
-      "size_kb": 173362,
+      "size_kb": 173272,
       "stars": 2,
       "topics": [
         "browser-game",
@@ -522,9 +521,9 @@
       "license": "MIT",
       "open_issues": 0,
       "owner": "vince-gonzalez",
-      "pushed_at": "2026-08-26T05:12:10Z",
+      "pushed_at": "2026-12-12T07:19:22Z",
       "repo": "tipstreams.com",
-      "size_kb": 2028,
+      "size_kb": 1500,
       "stars": 2,
       "topics": [
         "creator-tools",
@@ -546,9 +545,9 @@
       "license": "MIT",
       "open_issues": 0,
       "owner": "vince-gonzalez",
-      "pushed_at": "2026-10-16T04:47:41Z",
+      "pushed_at": "2026-12-12T07:19:05Z",
       "repo": "prompt-game",
-      "size_kb": 3821,
+      "size_kb": 3850,
       "stars": 2,
       "topics": [
         "discord",
@@ -571,9 +570,9 @@
       "license": "MIT",
       "open_issues": 0,
       "owner": "vince-gonzalez",
-      "pushed_at": "2026-08-20T16:22:50Z",
+      "pushed_at": "2026-12-12T07:17:57Z",
       "repo": "daisupop",
-      "size_kb": 98,
+      "size_kb": 83,
       "stars": 2,
       "topics": [
         "dice-game",
@@ -597,9 +596,9 @@
       "license": "MIT",
       "open_issues": 0,
       "owner": "vince-gonzalez",
-      "pushed_at": "2026-08-20T16:24:17Z",
+      "pushed_at": "2026-12-12T07:19:10Z",
       "repo": "qv",
-      "size_kb": 100,
+      "size_kb": 73,
       "stars": 2,
       "topics": [
         "github-pages",
@@ -623,9 +622,9 @@
       "license": "MIT",
       "open_issues": 0,
       "owner": "vince-gonzalez",
-      "pushed_at": "2026-09-11T19:23:36Z",
+      "pushed_at": "2026-12-12T07:18:37Z",
       "repo": "fytecraft.com",
-      "size_kb": 47791,
+      "size_kb": 47821,
       "stars": 1,
       "topics": [
         "game",
@@ -647,9 +646,9 @@
       "license": "MIT",
       "open_issues": 0,
       "owner": "vince-gonzalez",
-      "pushed_at": "2026-08-20T16:22:56Z",
+      "pushed_at": "2026-12-12T07:18:43Z",
       "repo": "modulign.org",
-      "size_kb": 5445,
+      "size_kb": 5364,
       "stars": 2,
       "topics": [
         "classification",
@@ -672,9 +671,9 @@
       "license": null,
       "open_issues": 0,
       "owner": "vince-gonzalez",
-      "pushed_at": "2026-08-20T16:22:47Z",
+      "pushed_at": "2026-12-12T07:17:45Z",
       "repo": "Moonbeam-NerdMiner",
-      "size_kb": 3,
+      "size_kb": 1,
       "stars": 3,
       "topics": [
         "arduino",
@@ -805,9 +804,9 @@
       "license": "MIT",
       "open_issues": 0,
       "owner": "vince-gonzalez",
-      "pushed_at": "2026-09-29T17:45:19Z",
+      "pushed_at": "2026-12-12T07:17:51Z",
       "repo": "apriori",
-      "size_kb": 510,
+      "size_kb": 407,
       "stars": 2,
       "topics": [
         "bibliography",
@@ -878,9 +877,9 @@
       "license": "MIT",
       "open_issues": 0,
       "owner": "vince-gonzalez",
-      "pushed_at": "2026-10-30T04:45:46Z",
+      "pushed_at": "2026-12-12T07:18:21Z",
       "repo": "epistemend.org",
-      "size_kb": 533,
+      "size_kb": 575,
       "stars": 2,
       "topics": [
         "epistemology",
@@ -1080,9 +1079,9 @@
       "license": null,
       "open_issues": 0,
       "owner": "vince-gonzalez",
-      "pushed_at": "2026-08-20T23:34:58Z",
+      "pushed_at": "2026-12-12T07:17:39Z",
       "repo": "LeadSeer",
-      "size_kb": 203,
+      "size_kb": 185,
       "stars": 1,
       "topics": [
         "lead-generation",
@@ -1103,9 +1102,9 @@
       "license": null,
       "open_issues": 0,
       "owner": "vince-gonzalez",
-      "pushed_at": "2026-08-26T08:55:34Z",
+      "pushed_at": "2026-12-12T07:18:15Z",
       "repo": "dogefundme.com",
-      "size_kb": 59630,
+      "size_kb": 59612,
       "stars": 1,
       "topics": [
         "bip21",
@@ -1135,9 +1134,9 @@
       "license": null,
       "open_issues": 0,
       "owner": "vince-gonzalez",
-      "pushed_at": "2026-08-21T00:44:26Z",
+      "pushed_at": "2026-12-12T07:20:10Z",
       "repo": "wikiscout",
-      "size_kb": 56,
+      "size_kb": 47,
       "stars": 1,
       "topics": [
         "editing",
@@ -1212,20 +1211,6 @@
     }
   ],
   "history": [
-    {
-      "backfilled": false,
-      "date": "2026-10-12",
-      "github_stars": 18,
-      "package_daily": null,
-      "package_weekly": 480,
-      "page_views_7d": 48742,
-      "properties_total": 12,
-      "properties_up": 12,
-      "releases_published": null,
-      "visitors_7d": 27060,
-      "zenodo_downloads": 972,
-      "zenodo_views": 1962
-    },
     {
       "backfilled": false,
       "date": "2026-10-13",
@@ -2051,12 +2036,26 @@
       "visitors_7d": 40755,
       "zenodo_downloads": 2118,
       "zenodo_views": 3715
+    },
+    {
+      "backfilled": false,
+      "date": "2026-12-12",
+      "github_stars": 52,
+      "package_daily": null,
+      "package_weekly": 822,
+      "page_views_7d": 73597,
+      "properties_total": 12,
+      "properties_up": 12,
+      "releases_published": null,
+      "visitors_7d": 40946,
+      "zenodo_downloads": 2168,
+      "zenodo_views": 3745
     }
   ],
   "mode": "daily",
   "npm": [
     {
-      "all_time": 703,
+      "all_time": 708,
       "error": null,
       "license": "MIT",
       "package": "@f-keys/tip-widget",
@@ -2065,10 +2064,10 @@
       "summary": "Embeddable multi-method tip QR web component for streamers and creators. One <script> tag, zero dependencies, nothing leaves the browser. Deep-links to crypto (BIP-21) + PayPal, Cash App, Venmo, Ko-fi. No account, no custody, no fees.",
       "url": "https://www.npmjs.com/package/@f-keys/tip-widget",
       "version": "0.1.3",
-      "weekly": 23
+      "weekly": 25
     },
     {
-      "all_time": 232,
+      "all_time": 233,
       "error": null,
       "license": "MIT",
       "package": "achromatopsia",
@@ -2077,10 +2076,10 @@
       "summary": "Simulate total color blindness (achromatopsia / complete monochromacy) \u2014 collapse a color or an image to its WCAG luminance. Built on the OpticQuiz engine.",
       "url": "https://www.npmjs.com/package/achromatopsia",
       "version": "0.1.0",
-      "weekly": 9
+      "weekly": 8
     },
     {
-      "all_time": 911,
+      "all_time": 916,
       "error": null,
       "license": "MIT",
       "package": "colorblind-mcp",
@@ -2089,10 +2088,10 @@
       "summary": "MCP server that lets an LLM (Claude, Cursor, etc.) see a color or an image the way a colorblind person does \u2014 recolors PNG/JPEG for protan/deutan/tritan. Built on the published OpticQuiz engine (Machado 2009).",
       "url": "https://www.npmjs.com/package/colorblind-mcp",
       "version": "0.2.0",
-      "weekly": 57
+      "weekly": 59
     },
     {
-      "all_time": 740,
+      "all_time": 743,
       "error": null,
       "license": "MIT",
       "package": "cvdplate",
@@ -2101,7 +2100,7 @@
       "summary": "Generate Ishihara-style pseudoisochromatic color-vision test plates \u2014 a digit hidden in a dot field that collapses under protanopia, deuteranopia, or tritanopia. Reproducible from a seed. Built on the OpticQuiz engine (Machado 2009 + CIEDE2000).",
       "url": "https://www.npmjs.com/package/cvdplate",
       "version": "0.2.0",
-      "weekly": 31
+      "weekly": 32
     },
     {
       "all_time": 458,
@@ -2113,10 +2112,10 @@
       "summary": "Is your palette colorblind-safe? Check and fix color palettes for color-vision deficiency (protan, deutan, tritan) with the published OpticQuiz engine \u2014 Machado 2009 + CIEDE2000.",
       "url": "https://www.npmjs.com/package/cvdsafe",
       "version": "0.2.0",
-      "weekly": 12
+      "weekly": 10
     },
     {
-      "all_time": 941,
+      "all_time": 949,
       "error": null,
       "license": "MIT",
       "package": "cvdsafe-mcp",
@@ -2137,10 +2136,10 @@
       "summary": "See a color, a palette, or a whole image as a colorblind person does. Recolors PNG/JPEG for protanopia, deuteranopia, and tritanopia \u2014 built on the published OpticQuiz engine (Machado, Oliveira & Fernandes 2009).",
       "url": "https://www.npmjs.com/package/cvdsim",
       "version": "0.2.0",
-      "weekly": 17
+      "weekly": 12
     },
     {
-      "all_time": 232,
+      "all_time": 233,
       "error": null,
       "license": "MIT",
       "package": "deutan",
@@ -2149,10 +2148,10 @@
       "summary": "Simulate deuteranopia (green-blind) color vision \u2014 a typed shortcut over cvdsim / the OpticQuiz engine (Machado, Oliveira & Fernandes 2009).",
       "url": "https://www.npmjs.com/package/deutan",
       "version": "0.1.0",
-      "weekly": 11
+      "weekly": 9
     },
     {
-      "all_time": 205,
+      "all_time": 209,
       "error": null,
       "license": "MIT",
       "package": "dichromacy",
@@ -2161,10 +2160,10 @@
       "summary": "Simulate the three dichromacies \u2014 protanopia, deuteranopia, tritanopia \u2014 for a color or a whole image. Umbrella over cvdsim / the OpticQuiz engine (Machado 2009).",
       "url": "https://www.npmjs.com/package/dichromacy",
       "version": "0.1.0",
-      "weekly": 10
+      "weekly": 11
     },
     {
-      "all_time": 1184,
+      "all_time": 1197,
       "error": null,
       "license": "MIT",
       "package": "dogefundme",
@@ -2173,10 +2172,10 @@
       "summary": "Send, request and check Dogecoin from your terminal. Resolves @handles through public DNS, renders a scannable QR, and watches the chain. Holds no keys and never moves money \u2014 your own wallet signs.",
       "url": "https://www.npmjs.com/package/dogefundme",
       "version": "0.1.5",
-      "weekly": 12
+      "weekly": 25
     },
     {
-      "all_time": 437,
+      "all_time": 446,
       "error": null,
       "license": "MIT",
       "package": "keyjockey",
@@ -2185,7 +2184,7 @@
       "summary": "Read guitar tablature and convert notes: eight tunings, capo offsets, MIDI and frequency. The same reader the Key-J browser app runs, lifted from it so the two cannot disagree.",
       "url": "https://www.npmjs.com/package/keyjockey",
       "version": "0.1.1",
-      "weekly": 217
+      "weekly": 226
     },
     {
       "all_time": 216,
@@ -2200,7 +2199,7 @@
       "weekly": 5
     },
     {
-      "all_time": 1217,
+      "all_time": 1221,
       "error": null,
       "license": "MIT",
       "package": "opticquiz-cvd",
@@ -2209,7 +2208,7 @@
       "summary": "Color accessibility engine. Checks palettes for colorblind-safety (protan/deutan/tritan, Machado 2009, scored with CIEDE2000), fixes failing palettes, and checks WCAG contrast. Zero dependencies.",
       "url": "https://www.npmjs.com/package/opticquiz-cvd",
       "version": "1.1.0",
-      "weekly": 61
+      "weekly": 60
     },
     {
       "all_time": 493,
@@ -2221,10 +2220,10 @@
       "summary": "MCP server exposing the OpticQuiz color-accessibility engine as callable tools for LLMs (Claude, Cursor, etc.): colorblind-safe palette checks, color simulation, and WCAG contrast.",
       "url": "https://www.npmjs.com/package/opticquiz-cvd-mcp",
       "version": "1.1.0",
-      "weekly": 19
+      "weekly": 18
     },
     {
-      "all_time": 1095,
+      "all_time": 1097,
       "error": null,
       "license": "MIT",
       "package": "opticquiz-eye",
@@ -2233,10 +2232,10 @@
       "summary": "One-line colorblind accessibility widget: a floating eye that lets visitors re-color your page (daltonization) for their type of color-vision deficiency. Zero dependencies, zero tracking, SSR-safe.",
       "url": "https://www.npmjs.com/package/opticquiz-eye",
       "version": "2.0.0",
-      "weekly": 18
+      "weekly": 17
     },
     {
-      "all_time": 226,
+      "all_time": 227,
       "error": null,
       "license": "MIT",
       "package": "protanopia",
@@ -2245,10 +2244,10 @@
       "summary": "Simulate protanopia (red-blind) color vision \u2014 a typed shortcut over cvdsim / the OpticQuiz engine (Machado, Oliveira & Fernandes 2009).",
       "url": "https://www.npmjs.com/package/protanopia",
       "version": "0.1.0",
-      "weekly": 11
+      "weekly": 9
     },
     {
-      "all_time": 737,
+      "all_time": 742,
       "error": null,
       "license": "MIT",
       "package": "safepalette",
@@ -2257,10 +2256,10 @@
       "summary": "Generate, check, and fix colorblind-safe color palettes \u2014 protanopia, deuteranopia, tritanopia. Built on the published OpticQuiz engine (Machado 2009 + CIEDE2000) with the Okabe-Ito safe palette.",
       "url": "https://www.npmjs.com/package/safepalette",
       "version": "0.2.0",
-      "weekly": 34
+      "weekly": 36
     },
     {
-      "all_time": 201,
+      "all_time": 202,
       "error": null,
       "license": "MIT",
       "package": "trichromacy",
@@ -2269,7 +2268,7 @@
       "summary": "Normal (three-cone) color vision and anomalous trichromacy (protanomaly/deuteranomaly/tritanomaly) \u2014 the mild, partial deficiency. Built on cvdsim / the OpticQuiz engine.",
       "url": "https://www.npmjs.com/package/trichromacy",
       "version": "0.1.0",
-      "weekly": 8
+      "weekly": 9
     },
     {
       "all_time": 212,
@@ -2281,16 +2280,16 @@
       "summary": "Simulate tritanopia (blue-yellow) color vision \u2014 a typed shortcut over cvdsim / the OpticQuiz engine (Machado, Oliveira & Fernandes 2009).",
       "url": "https://www.npmjs.com/package/tritanopia",
       "version": "0.1.0",
-      "weekly": 10
+      "weekly": 7
     }
   ],
   "pypi": [
     {
-      "all_time": 2439,
-      "daily": 11,
+      "all_time": 2448,
+      "daily": 9,
       "error": null,
       "license": null,
-      "monthly": 149,
+      "monthly": 153,
       "package": "gonzalgo",
       "registry": "PyPI",
       "released": "2026-09-11T05:45:45.483989Z",
@@ -2298,14 +2297,14 @@
       "summary": "Measure where a formal library spends its axioms: Lean 4 and Metamath.",
       "url": "https://pypi.org/project/gonzalgo/",
       "version": "0.5.6",
-      "weekly": 55
+      "weekly": 61
     },
     {
-      "all_time": 1022,
-      "daily": 3,
+      "all_time": 1023,
+      "daily": 1,
       "error": null,
       "license": null,
-      "monthly": 54,
+      "monthly": 55,
       "package": "opticquiz-cvd",
       "registry": "PyPI",
       "released": "2026-08-22T00:35:23.834985Z",
@@ -2317,7 +2316,7 @@
     },
     {
       "all_time": 548,
-      "daily": 1,
+      "daily": 0,
       "error": null,
       "license": "MIT",
       "monthly": 20,
@@ -2328,14 +2327,14 @@
       "summary": "Find the NerdMiners on your network and read their vitals, from the terminal.",
       "url": "https://pypi.org/project/moonbeam-miner/",
       "version": "1.0.2",
-      "weekly": 4
+      "weekly": 2
     },
     {
-      "all_time": 607,
+      "all_time": 608,
       "daily": 1,
       "error": null,
       "license": "MIT",
-      "monthly": 31,
+      "monthly": 32,
       "package": "plumhud",
       "registry": "PyPI",
       "released": "2026-08-22T00:35:30.713017Z",
@@ -2346,8 +2345,8 @@
       "weekly": 5
     },
     {
-      "all_time": 514,
-      "daily": 3,
+      "all_time": 515,
+      "daily": 1,
       "error": null,
       "license": "MIT",
       "monthly": 47,
@@ -2361,11 +2360,11 @@
       "weekly": 8
     },
     {
-      "all_time": 755,
-      "daily": 0,
+      "all_time": 756,
+      "daily": 1,
       "error": null,
       "license": "MIT",
-      "monthly": 84,
+      "monthly": 85,
       "package": "mmforge",
       "registry": "PyPI",
       "released": "2026-08-26T17:10:29.162922Z",
@@ -2373,11 +2372,11 @@
       "summary": "Find avoidable axiom dependencies in Metamath databases, and build the proofs that remove them.",
       "url": "https://pypi.org/project/mmforge/",
       "version": "0.2.0",
-      "weekly": 15
+      "weekly": 13
     },
     {
       "all_time": 647,
-      "daily": 2,
+      "daily": 0,
       "error": null,
       "license": "MIT",
       "monthly": 43,
@@ -2388,14 +2387,14 @@
       "summary": "Exact rational and certified interval arithmetic: enclosures that turn a computed inequality into a proof.",
       "url": "https://pypi.org/project/certivl/",
       "version": "0.2.0",
-      "weekly": 14
+      "weekly": 11
     },
     {
-      "all_time": 484,
-      "daily": 1,
+      "all_time": 486,
+      "daily": 2,
       "error": null,
       "license": "MIT",
-      "monthly": 42,
+      "monthly": 44,
       "package": "ishihara",
       "registry": "PyPI",
       "released": "2026-08-22T00:35:20.752265Z",
@@ -2403,14 +2402,14 @@
       "summary": "Generate pseudoisochromatic (Ishihara-style) colour vision plates. Reproducible from a seed, no dependencies.",
       "url": "https://pypi.org/project/ishihara/",
       "version": "0.1.2",
-      "weekly": 13
+      "weekly": 11
     },
     {
       "all_time": 1297,
       "daily": 0,
       "error": null,
       "license": "MIT",
-      "monthly": 47,
+      "monthly": 46,
       "package": "remapwrap",
       "registry": "PyPI",
       "released": "2026-08-26T17:24:55.199171Z",
@@ -2422,7 +2421,7 @@
     },
     {
       "all_time": 188,
-      "daily": 1,
+      "daily": 0,
       "error": null,
       "license": "MIT",
       "monthly": 20,
@@ -2436,8 +2435,8 @@
       "weekly": 4
     },
     {
-      "all_time": 349,
-      "daily": 2,
+      "all_time": 350,
+      "daily": 1,
       "error": null,
       "license": "MIT",
       "monthly": 79,
@@ -2463,14 +2462,14 @@
       "summary": "A doorbell for your published work. Tells you when somebody else cites, stars, files or mentions it - and stays silent the rest of the time.",
       "url": "https://pypi.org/project/changewatch/",
       "version": "0.1.0",
-      "weekly": 6
+      "weekly": 4
     },
     {
-      "all_time": 712,
+      "all_time": 713,
       "daily": 1,
       "error": null,
       "license": "MIT",
-      "monthly": 82,
+      "monthly": 83,
       "package": "authorecon",
       "registry": "PyPI",
       "released": "2026-08-26T16:00:02.735099Z",
@@ -2478,11 +2477,11 @@
       "summary": "Reconcile a body of published work against every place it lives - for any ORCID, from public sources - plus the gates that run before research output leaves your hands.",
       "url": "https://pypi.org/project/authorecon/",
       "version": "1.1.0",
-      "weekly": 10
+      "weekly": 9
     },
     {
       "all_time": 236,
-      "daily": 1,
+      "daily": 0,
       "error": null,
       "license": null,
       "monthly": 47,
@@ -2493,11 +2492,11 @@
       "summary": "Measure what a formal library assumes: Rocq, Agda and Isabelle, from source, with nothing built",
       "url": "https://pypi.org/project/axsent/",
       "version": "0.1.0",
-      "weekly": 7
+      "weekly": 5
     },
     {
-      "all_time": 489,
-      "daily": 0,
+      "all_time": 490,
+      "daily": 1,
       "error": null,
       "license": null,
       "monthly": 31,
@@ -2508,41 +2507,41 @@
       "summary": "Separate what a claim asserts from what its derivation consumed.",
       "url": "https://pypi.org/project/loadbearing/",
       "version": "0.2.0",
-      "weekly": 8
+      "weekly": 7
     }
   ],
   "redacted": "GitHub repo traffic is owner-only and lives in the private KPI repo, not here. Cloudflare zones that are not published F-Keys properties are omitted from this file entirely.",
   "summary": {
-    "bot_requests_24h": 44665,
+    "bot_requests_24h": 34612,
     "github_forks": 0,
     "github_repos": 34,
     "github_stars": 52,
-    "median_response_ms": 280,
-    "npm_all_time": 10978,
-    "npm_weekly": 634,
+    "median_response_ms": 216,
+    "npm_all_time": 11040,
+    "npm_weekly": 647,
     "open_issues": 1,
-    "package_all_time": 21472,
-    "package_weekly": 818,
+    "package_all_time": 21552,
+    "package_weekly": 822,
     "packages_total": 34,
-    "page_views_7d": 68871,
+    "page_views_7d": 73597,
     "properties_total": 12,
     "properties_up": 12,
-    "pypi_all_time": 10494,
-    "pypi_monthly": 805,
-    "pypi_weekly": 184,
+    "pypi_all_time": 10512,
+    "pypi_monthly": 814,
+    "pypi_weekly": 175,
     "repos_archived": 2,
     "repos_unlicensed": 12,
-    "threats_7d": 1962,
-    "visitors_7d": 40755,
-    "zenodo_downloads": 2118,
+    "threats_7d": 1792,
+    "visitors_7d": 40946,
+    "zenodo_downloads": 2168,
     "zenodo_records": 64,
-    "zenodo_views": 3715
+    "zenodo_views": 3745
   },
   "uptime": [
     {
       "code": 200,
       "error": null,
-      "ms": 228,
+      "ms": 243,
       "name": "f-keys.com",
       "up": true,
       "url": "https://f-keys.com"
@@ -2550,7 +2549,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 206,
+      "ms": 150,
       "name": "opticquiz.com",
       "up": true,
       "url": "https://opticquiz.com"
@@ -2558,7 +2557,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 345,
+      "ms": 249,
       "name": "poticas.com",
       "up": true,
       "url": "https://poticas.com"
@@ -2566,7 +2565,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 92,
+      "ms": 170,
       "name": "5best2buy.com",
       "up": true,
       "url": "https://www.5best2buy.com"
@@ -2574,7 +2573,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 546,
+      "ms": 353,
       "name": "trailer-load.com",
       "up": true,
       "url": "https://trailer-load.com"
@@ -2582,7 +2581,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 289,
+      "ms": 233,
       "name": "tipstreams.com",
       "up": true,
       "url": "https://tipstreams.com"
@@ -2590,7 +2589,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 218,
+      "ms": 150,
       "name": "dogefundme.com",
       "up": true,
       "url": "https://dogefundme.com"
@@ -2598,7 +2597,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 631,
+      "ms": 353,
       "name": "modulign.org",
       "up": true,
       "url": "https://modulign.org"
@@ -2606,7 +2605,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 325,
+      "ms": 318,
       "name": "epistemend.org",
       "up": true,
       "url": "https://epistemend.org"
@@ -2614,7 +2613,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 410,
+      "ms": 199,
       "name": "prompt.f-keys.com",
       "up": true,
       "url": "https://prompt.f-keys.com"
@@ -2622,7 +2621,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 228,
+      "ms": 138,
       "name": "dp.f-keys.com",
       "up": true,
       "url": "https://dp.f-keys.com"
@@ -2630,7 +2629,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 271,
+      "ms": 177,
       "name": "qv.f-keys.com",
       "up": true,
       "url": "https://qv.f-keys.com"
@@ -2640,22 +2639,6 @@
     "error": null,
     "records": [
       {
-        "downloads": 21,
-        "id": "21729549",
-        "title": "Certified upper bounds for Fejes T\u00f3th's point-goalie problem at n = 4 and 5",
-        "unique_downloads": 20,
-        "unique_views": 29,
-        "views": 30
-      },
-      {
-        "downloads": 43,
-        "id": "21937807",
-        "title": "How Voynichometry Kills Its Own Mirages: Nulls, Positive Controls, and the Limits of Structural Inference",
-        "unique_downloads": 42,
-        "unique_views": 17,
-        "views": 17
-      },
-      {
         "downloads": 41,
         "id": "19351250",
         "title": "Modulign As Evidence",
@@ -2664,36 +2647,12 @@
         "views": 116
       },
       {
-        "downloads": 10,
-        "id": "21716006",
-        "title": "Exact calculator for Norton's abundancy bound a(j) on odd perfect numbers",
-        "unique_downloads": 9,
-        "unique_views": 50,
-        "views": 51
-      },
-      {
-        "downloads": 28,
-        "id": "22162430",
-        "title": "Verified Software Assumes What Its Arithmetic Requires: An Axiom Census of Four Rocq Developments",
+        "downloads": 32,
+        "id": "19559689",
+        "title": "Public Commitment Document",
         "unique_downloads": 28,
         "unique_views": 53,
-        "views": 54
-      },
-      {
-        "downloads": 30,
-        "id": "21937801",
-        "title": "One Grammar, a Continuous Register Dial: Section, Locus, and Onset Variation in Voynichese",
-        "unique_downloads": 27,
-        "unique_views": 25,
-        "views": 26
-      },
-      {
-        "downloads": 63,
-        "id": "21866855",
-        "title": "Where Formal Libraries Spend Their Axioms: A Cross-Foundation Measurement, and an Avoidable Classical Dependency in Lean's omega",
-        "unique_downloads": 60,
-        "unique_views": 194,
-        "views": 211
+        "views": 53
       },
       {
         "downloads": 27,
@@ -2704,44 +2663,44 @@
         "views": 107
       },
       {
-        "downloads": 58,
-        "id": "19432926",
-        "title": "Structural Dissolution of the Gettier Problem through Address-Theoretic Epistemology",
-        "unique_downloads": 54,
-        "unique_views": 91,
-        "views": 92
+        "downloads": 10,
+        "id": "21716006",
+        "title": "Exact calculator for Norton's abundancy bound a(j) on odd perfect numbers",
+        "unique_downloads": 9,
+        "unique_views": 50,
+        "views": 51
+      },
+      {
+        "downloads": 47,
+        "id": "21937807",
+        "title": "How Voynichometry Kills Its Own Mirages: Nulls, Positive Controls, and the Limits of Structural Inference",
+        "unique_downloads": 46,
+        "unique_views": 17,
+        "views": 17
+      },
+      {
+        "downloads": 34,
+        "id": "21937801",
+        "title": "One Grammar, a Continuous Register Dial: Section, Locus, and Onset Variation in Voynichese",
+        "unique_downloads": 31,
+        "unique_views": 25,
+        "views": 26
       },
       {
         "downloads": 69,
         "id": "21866882",
         "title": "Why Tactic-Level Rates Cannot Attribute Classical Dependencies in Lean",
         "unique_downloads": 67,
-        "unique_views": 83,
-        "views": 85
+        "unique_views": 84,
+        "views": 86
       },
       {
-        "downloads": 32,
-        "id": "19559689",
-        "title": "Public Commitment Document",
-        "unique_downloads": 28,
-        "unique_views": 48,
-        "views": 48
-      },
-      {
-        "downloads": 25,
-        "id": "20013337",
-        "title": "Competitive Context as a Jailbreak Accelerant: Inter-Model Rivalry as a Novel Adversarial Vector in Large Language Model Safety",
-        "unique_downloads": 24,
-        "unique_views": 66,
-        "views": 75
-      },
-      {
-        "downloads": 5,
-        "id": "22037150",
-        "title": "Independent US Food Makers: direct-to-consumer producers, with named halal and kosher certifying authorities",
-        "unique_downloads": 5,
-        "unique_views": 51,
-        "views": 54
+        "downloads": 63,
+        "id": "21866855",
+        "title": "Where Formal Libraries Spend Their Axioms: A Cross-Foundation Measurement, and an Avoidable Classical Dependency in Lean's omega",
+        "unique_downloads": 60,
+        "unique_views": 196,
+        "views": 213
       },
       {
         "downloads": 40,
@@ -2752,132 +2711,84 @@
         "views": 57
       },
       {
-        "downloads": 4,
-        "id": "21311369",
-        "title": "OpticQuiz PPPG \u2014 Procedural Pseudoisochromatic Plate Generator (source code)",
-        "unique_downloads": 4,
-        "unique_views": 50,
-        "views": 53
-      },
-      {
-        "downloads": 34,
-        "id": "21937805",
-        "title": "Currier A and B as Degrees of One System: A Gradient Model of Voynichese Variation",
-        "unique_downloads": 31,
-        "unique_views": 21,
-        "views": 21
-      },
-      {
-        "downloads": 47,
+        "downloads": 51,
         "id": "21937797",
         "title": "Voynichese as a Structured, Positionally Constrained System: A Null-Tested Characterization Across Transcription Traditions",
-        "unique_downloads": 44,
+        "unique_downloads": 48,
         "unique_views": 32,
         "views": 34
+      },
+      {
+        "downloads": 26,
+        "id": "20013337",
+        "title": "Competitive Context as a Jailbreak Accelerant: Inter-Model Rivalry as a Novel Adversarial Vector in Large Language Model Safety",
+        "unique_downloads": 25,
+        "unique_views": 66,
+        "views": 75
+      },
+      {
+        "downloads": 58,
+        "id": "19432926",
+        "title": "Structural Dissolution of the Gettier Problem through Address-Theoretic Epistemology",
+        "unique_downloads": 54,
+        "unique_views": 91,
+        "views": 92
+      },
+      {
+        "downloads": 28,
+        "id": "22162430",
+        "title": "Verified Software Assumes What Its Arithmetic Requires: An Axiom Census of Four Rocq Developments",
+        "unique_downloads": 28,
+        "unique_views": 53,
+        "views": 54
+      },
+      {
+        "downloads": 5,
+        "id": "22037150",
+        "title": "Independent US Food Makers: direct-to-consumer producers, with named halal and kosher certifying authorities",
+        "unique_downloads": 5,
+        "unique_views": 51,
+        "views": 54
       },
       {
         "downloads": 13,
         "id": "21922825",
         "title": "The gonzalgo Indexes: standing measurements of what formal mathematical libraries rest on",
         "unique_downloads": 13,
-        "unique_views": 121,
-        "views": 136
+        "unique_views": 127,
+        "views": 142
       },
       {
-        "downloads": 40,
+        "downloads": 22,
+        "id": "21729549",
+        "title": "Certified upper bounds for Fejes T\u00f3th's point-goalie problem at n = 4 and 5",
+        "unique_downloads": 21,
+        "unique_views": 30,
+        "views": 31
+      },
+      {
+        "downloads": 4,
+        "id": "21311369",
+        "title": "OpticQuiz PPPG \u2014 Procedural Pseudoisochromatic Plate Generator (source code)",
+        "unique_downloads": 4,
+        "unique_views": 51,
+        "views": 54
+      },
+      {
+        "downloads": 41,
         "id": "21701081",
         "title": "A certified opaque barrier for the unit disc of length 4.79984937\u2026",
-        "unique_downloads": 38,
+        "unique_downloads": 39,
         "unique_views": 74,
         "views": 76
       },
       {
-        "downloads": 22,
-        "id": "23428931",
-        "title": "Prompt Atoms and Conflicts: An Instruction Vocabulary and Conflict Graph from Public Prompt Libraries",
-        "unique_downloads": 22,
-        "unique_views": 16,
-        "views": 16
-      },
-      {
-        "downloads": 31,
-        "id": "21729805",
-        "title": "Maximality of the added-vector codes in the Cohn-Li kissing constructions",
-        "unique_downloads": 29,
-        "unique_views": 97,
-        "views": 108
-      },
-      {
-        "downloads": 31,
-        "id": "21883964",
-        "title": "Which Constant Is Responsible? Dominator Analysis of Classical Dependence in Mathlib",
-        "unique_downloads": 25,
-        "unique_views": 52,
-        "views": 62
-      },
-      {
-        "downloads": 20,
-        "id": "22541788",
-        "title": "Discretionary-Axiom Reach Is Not Comparable Across Proof Systems: A Cross-Foundation Kernel Census",
-        "unique_downloads": 19,
-        "unique_views": 33,
-        "views": 33
-      },
-      {
-        "downloads": 26,
-        "id": "22083875",
-        "title": "Filtering and Generating: Two Roles for Method-Specification in Epistemic-Possibility Anti-Luck Conditions",
-        "unique_downloads": 26,
-        "unique_views": 54,
-        "views": 55
-      },
-      {
-        "downloads": 5,
-        "id": "23736792",
-        "title": "D1-Replica-Bench: measured read-replica lag and traffic-provisioning for Cloudflare D1",
-        "unique_downloads": 5,
-        "unique_views": 10,
-        "views": 10
-      },
-      {
-        "downloads": 9,
-        "id": "22131388",
-        "title": "THE RECORD: a hash-chained Modulign address ledger of 1,000,000 legal documents",
-        "unique_downloads": 9,
-        "unique_views": 44,
-        "views": 44
-      },
-      {
-        "downloads": 21,
-        "id": "19726994",
-        "title": "Modulign: Architecture, Implementation, and Applications of a Dimensional Address Grammar for Observable Reality",
-        "unique_downloads": 17,
-        "unique_views": 34,
-        "views": 37
-      },
-      {
-        "downloads": 22,
-        "id": "21777108",
-        "title": "A congruence obstruction on the Euler prime of an odd perfect number",
-        "unique_downloads": 20,
-        "unique_views": 62,
-        "views": 66
-      },
-      {
-        "downloads": 4,
-        "id": "21913737",
-        "title": "Kernel Trust Profile 0.1: a machine-readable declaration of what a body of machine-checked mathematics rests on",
-        "unique_downloads": 4,
-        "unique_views": 54,
-        "views": 56
-      },
-      {
-        "downloads": 32,
-        "id": "21937803",
-        "title": "Compositional Reuse and Grade Operators in Voynichese",
-        "unique_downloads": 31,
-        "unique_views": 24,
-        "views": 24
+        "downloads": 38,
+        "id": "21937805",
+        "title": "Currier A and B as Degrees of One System: A Gradient Model of Voynichese Variation",
+        "unique_downloads": 35,
+        "unique_views": 22,
+        "views": 22
       },
       {
         "downloads": 49,
@@ -2896,52 +2807,20 @@
         "views": 60
       },
       {
-        "downloads": 27,
-        "id": "19726393",
-        "title": "Federated Classification Infrastructure: Registry Governance, Node Architecture, and Decentralized Stewardship for DAG-OR",
-        "unique_downloads": 24,
-        "unique_views": 41,
-        "views": 43
+        "downloads": 31,
+        "id": "21883964",
+        "title": "Which Constant Is Responsible? Dominator Analysis of Classical Dependence in Mathlib",
+        "unique_downloads": 25,
+        "unique_views": 52,
+        "views": 62
       },
       {
-        "downloads": 35,
-        "id": "22149628",
-        "title": "Interface Assumptions Are Not Mathematical Assumptions: An Axiom Census of Five Libraries Across Four Proof Systems",
-        "unique_downloads": 35,
-        "unique_views": 81,
-        "views": 82
-      },
-      {
-        "downloads": 44,
-        "id": "19557382",
-        "title": "Dimensional Address as Rigid Designation: How DAG-OR Grounds Reference Without Metaphysical Posit",
-        "unique_downloads": 42,
-        "unique_views": 66,
-        "views": 66
-      },
-      {
-        "downloads": 27,
-        "id": "21715685",
-        "title": "Rigorous areas for the classical Lebesgue universal covering ladder",
+        "downloads": 26,
+        "id": "22083875",
+        "title": "Filtering and Generating: Two Roles for Method-Specification in Epistemic-Possibility Anti-Luck Conditions",
         "unique_downloads": 26,
-        "unique_views": 42,
-        "views": 42
-      },
-      {
-        "downloads": 32,
-        "id": "21937811",
-        "title": "A Transcription-Independent Structural Validation Strategy for D'Imperio Voynich Witnesses: Protocol and Execution Report",
-        "unique_downloads": 28,
-        "unique_views": 25,
-        "views": 25
-      },
-      {
-        "downloads": 41,
-        "id": "21951050",
-        "title": "Eligibility Discriminates Among Theorems and Not Among the Constants They Rest On",
-        "unique_downloads": 38,
-        "unique_views": 65,
-        "views": 72
+        "unique_views": 54,
+        "views": 55
       },
       {
         "downloads": 38,
@@ -2952,22 +2831,6 @@
         "views": 88
       },
       {
-        "downloads": 96,
-        "id": "23418394",
-        "title": "Pseudoisochromatic plate design type is recoverable from delivered colour and dot geometry alone",
-        "unique_downloads": 93,
-        "unique_views": 41,
-        "views": 42
-      },
-      {
-        "downloads": 15,
-        "id": "19644043",
-        "title": "Version 3.1 Amendment Document",
-        "unique_downloads": 15,
-        "unique_views": 30,
-        "views": 31
-      },
-      {
         "downloads": 2,
         "id": "23700393",
         "title": "KV-Bench: measured read-after-write and cross-region staleness for Cloudflare Workers KV",
@@ -2976,28 +2839,140 @@
         "views": 38
       },
       {
-        "downloads": 27,
-        "id": "21629399",
-        "title": "First-Return Walks on Vertex-Transitive Graphs",
-        "unique_downloads": 26,
-        "unique_views": 27,
-        "views": 28
+        "downloads": 29,
+        "id": "21715685",
+        "title": "Rigorous areas for the classical Lebesgue universal covering ladder",
+        "unique_downloads": 28,
+        "unique_views": 42,
+        "views": 42
+      },
+      {
+        "downloads": 41,
+        "id": "21951050",
+        "title": "Eligibility Discriminates Among Theorems and Not Among the Constants They Rest On",
+        "unique_downloads": 38,
+        "unique_views": 65,
+        "views": 72
+      },
+      {
+        "downloads": 9,
+        "id": "22131388",
+        "title": "THE RECORD: a hash-chained Modulign address ledger of 1,000,000 legal documents",
+        "unique_downloads": 9,
+        "unique_views": 44,
+        "views": 44
+      },
+      {
+        "downloads": 36,
+        "id": "22149628",
+        "title": "Interface Assumptions Are Not Mathematical Assumptions: An Axiom Census of Five Libraries Across Four Proof Systems",
+        "unique_downloads": 36,
+        "unique_views": 82,
+        "views": 83
+      },
+      {
+        "downloads": 44,
+        "id": "19557382",
+        "title": "Dimensional Address as Rigid Designation: How DAG-OR Grounds Reference Without Metaphysical Posit",
+        "unique_downloads": 42,
+        "unique_views": 66,
+        "views": 66
+      },
+      {
+        "downloads": 4,
+        "id": "21913737",
+        "title": "Kernel Trust Profile 0.1: a machine-readable declaration of what a body of machine-checked mathematics rests on",
+        "unique_downloads": 4,
+        "unique_views": 55,
+        "views": 57
+      },
+      {
+        "downloads": 22,
+        "id": "21777108",
+        "title": "A congruence obstruction on the Euler prime of an odd perfect number",
+        "unique_downloads": 20,
+        "unique_views": 66,
+        "views": 70
+      },
+      {
+        "downloads": 16,
+        "id": "19644043",
+        "title": "Version 3.1 Amendment Document",
+        "unique_downloads": 16,
+        "unique_views": 30,
+        "views": 31
+      },
+      {
+        "downloads": 22,
+        "id": "23428931",
+        "title": "Prompt Atoms and Conflicts: An Instruction Vocabulary and Conflict Graph from Public Prompt Libraries",
+        "unique_downloads": 22,
+        "unique_views": 16,
+        "views": 16
+      },
+      {
+        "downloads": 20,
+        "id": "22541788",
+        "title": "Discretionary-Axiom Reach Is Not Comparable Across Proof Systems: A Cross-Foundation Kernel Census",
+        "unique_downloads": 19,
+        "unique_views": 33,
+        "views": 33
+      },
+      {
+        "downloads": 5,
+        "id": "23736792",
+        "title": "D1-Replica-Bench: measured read-replica lag and traffic-provisioning for Cloudflare D1",
+        "unique_downloads": 5,
+        "unique_views": 10,
+        "views": 10
+      },
+      {
+        "downloads": 21,
+        "id": "19726994",
+        "title": "Modulign: Architecture, Implementation, and Applications of a Dimensional Address Grammar for Observable Reality",
+        "unique_downloads": 17,
+        "unique_views": 36,
+        "views": 39
+      },
+      {
+        "downloads": 102,
+        "id": "23418394",
+        "title": "Pseudoisochromatic plate design type is recoverable from delivered colour and dot geometry alone",
+        "unique_downloads": 99,
+        "unique_views": 41,
+        "views": 42
+      },
+      {
+        "downloads": 31,
+        "id": "21729805",
+        "title": "Maximality of the added-vector codes in the Cohn-Li kissing constructions",
+        "unique_downloads": 29,
+        "unique_views": 98,
+        "views": 109
       },
       {
         "downloads": 27,
-        "id": "19644070",
-        "title": "On The Record: Toward a Formal Epistemology of Journalistic Attestation",
-        "unique_downloads": 25,
-        "unique_views": 60,
-        "views": 61
+        "id": "19726393",
+        "title": "Federated Classification Infrastructure: Registry Governance, Node Architecture, and Decentralized Stewardship for DAG-OR",
+        "unique_downloads": 24,
+        "unique_views": 42,
+        "views": 44
       },
       {
-        "downloads": 52,
-        "id": "19351056",
-        "title": "Synthetic Content As Epistemic Category",
-        "unique_downloads": 47,
-        "unique_views": 124,
-        "views": 125
+        "downloads": 36,
+        "id": "21937811",
+        "title": "A Transcription-Independent Structural Validation Strategy for D'Imperio Voynich Witnesses: Protocol and Execution Report",
+        "unique_downloads": 32,
+        "unique_views": 25,
+        "views": 25
+      },
+      {
+        "downloads": 36,
+        "id": "21937803",
+        "title": "Compositional Reuse and Grade Operators in Voynichese",
+        "unique_downloads": 35,
+        "unique_views": 24,
+        "views": 24
       },
       {
         "downloads": 26,
@@ -3008,26 +2983,66 @@
         "views": 23
       },
       {
-        "downloads": 21,
-        "id": "19726407",
-        "title": "The Human Attestation Protocol: Confrontation Clause Compliance for Automated Classifications in DAG-OR",
-        "unique_downloads": 19,
-        "unique_views": 26,
+        "downloads": 34,
+        "id": "21310578",
+        "title": "A Procedural Method for Generating Pseudoisochromatic Plates in the Browser, and the Calibration Limits of Screen-Based Colour-Vision Screening",
+        "unique_downloads": 31,
+        "unique_views": 191,
+        "views": 210
+      },
+      {
+        "downloads": 27,
+        "id": "21629399",
+        "title": "First-Return Walks on Vertex-Transitive Graphs",
+        "unique_downloads": 26,
+        "unique_views": 27,
         "views": 28
       },
       {
-        "downloads": 101,
-        "id": "21937799",
-        "title": "Positional Rigidity in the Voynich Manuscript: Cross-Tradition Replication Without Glyph Mapping",
-        "unique_downloads": 94,
-        "unique_views": 29,
-        "views": 30
+        "downloads": 16,
+        "id": "22030569",
+        "title": "Specialisation Loss: Avoidable Classical Dependence from Correctly-Stated Lemmas",
+        "unique_downloads": 15,
+        "unique_views": 32,
+        "views": 32
       },
       {
-        "downloads": 63,
+        "downloads": 26,
+        "id": "21701339",
+        "title": "A machine-checked proof of opacity for a Faber\u2013Mycielski barrier",
+        "unique_downloads": 25,
+        "unique_views": 35,
+        "views": 36
+      },
+      {
+        "downloads": 35,
+        "id": "21618222",
+        "title": "An independent exact verification of an 11948-point kissing configuration in 19 dimensions",
+        "unique_downloads": 34,
+        "unique_views": 35,
+        "views": 35
+      },
+      {
+        "downloads": 28,
+        "id": "19644070",
+        "title": "On The Record: Toward a Formal Epistemology of Journalistic Attestation",
+        "unique_downloads": 26,
+        "unique_views": 60,
+        "views": 61
+      },
+      {
+        "downloads": 20,
+        "id": "22030575",
+        "title": "Which Axiom Seams Yield",
+        "unique_downloads": 19,
+        "unique_views": 33,
+        "views": 33
+      },
+      {
+        "downloads": 64,
         "id": "19578571",
         "title": "THE CLASSIFICATION DEFICIT Article 50 of the EU AI Act, the Epistemic Gap It Cannot Close, and the Formal Standard That Does",
-        "unique_downloads": 54,
+        "unique_downloads": 55,
         "unique_views": 79,
         "views": 82
       },
@@ -3040,60 +3055,12 @@
         "views": 36
       },
       {
-        "downloads": 20,
-        "id": "22030575",
-        "title": "Which Axiom Seams Yield",
-        "unique_downloads": 19,
-        "unique_views": 32,
-        "views": 32
-      },
-      {
-        "downloads": 34,
-        "id": "21310578",
-        "title": "A Procedural Method for Generating Pseudoisochromatic Plates in the Browser, and the Calibration Limits of Screen-Based Colour-Vision Screening",
-        "unique_downloads": 31,
-        "unique_views": 191,
-        "views": 210
-      },
-      {
-        "downloads": 4,
-        "id": "23422998",
-        "title": "plateaudit: measuring pseudoisochromatic colour-vision plates from the stimulus a browser actually delivers",
-        "unique_downloads": 4,
-        "unique_views": 10,
-        "views": 10
-      },
-      {
-        "downloads": 13,
-        "id": "21302924",
-        "title": "Potica in America: Naming, Transmission, and the Printed Record of a Diaspora Pastry",
-        "unique_downloads": 13,
-        "unique_views": 24,
-        "views": 25
-      },
-      {
         "downloads": 33,
         "id": "19642385",
         "title": "Chain of Custody Formalisation in Digital Forensics: The Modulign ^EVID Architecture as a Registry-Based Evidentiary Framework",
         "unique_downloads": 30,
         "unique_views": 73,
         "views": 75
-      },
-      {
-        "downloads": 25,
-        "id": "21701339",
-        "title": "A machine-checked proof of opacity for a Faber\u2013Mycielski barrier",
-        "unique_downloads": 24,
-        "unique_views": 35,
-        "views": 36
-      },
-      {
-        "downloads": 176,
-        "id": "21946925",
-        "title": "Voynichometry: analysis code and replication package",
-        "unique_downloads": 174,
-        "unique_views": 31,
-        "views": 32
       },
       {
         "downloads": 3,
@@ -3112,6 +3079,14 @@
         "views": 117
       },
       {
+        "downloads": 21,
+        "id": "19726407",
+        "title": "The Human Attestation Protocol: Confrontation Clause Compliance for Automated Classifications in DAG-OR",
+        "unique_downloads": 19,
+        "unique_views": 26,
+        "views": 28
+      },
+      {
         "downloads": 38,
         "id": "19559602",
         "title": "Modulign Standard:  Automated Classifier Certification Framework",
@@ -3120,12 +3095,12 @@
         "views": 64
       },
       {
-        "downloads": 17,
-        "id": "22647226",
-        "title": "Half of Mathlib's Choice Is Classical Logic: Unbundling the Axiom-of-Choice Reach of a Formal Library",
-        "unique_downloads": 16,
-        "unique_views": 43,
-        "views": 44
+        "downloads": 4,
+        "id": "23422998",
+        "title": "plateaudit: measuring pseudoisochromatic colour-vision plates from the stimulus a browser actually delivers",
+        "unique_downloads": 4,
+        "unique_views": 10,
+        "views": 10
       },
       {
         "downloads": 28,
@@ -3136,20 +3111,44 @@
         "views": 38
       },
       {
-        "downloads": 35,
-        "id": "21618222",
-        "title": "An independent exact verification of an 11948-point kissing configuration in 19 dimensions",
-        "unique_downloads": 34,
-        "unique_views": 35,
-        "views": 35
+        "downloads": 17,
+        "id": "22647226",
+        "title": "Half of Mathlib's Choice Is Classical Logic: Unbundling the Axiom-of-Choice Reach of a Formal Library",
+        "unique_downloads": 16,
+        "unique_views": 43,
+        "views": 44
       },
       {
-        "downloads": 16,
-        "id": "22030569",
-        "title": "Specialisation Loss: Avoidable Classical Dependence from Correctly-Stated Lemmas",
-        "unique_downloads": 15,
-        "unique_views": 31,
-        "views": 31
+        "downloads": 105,
+        "id": "21937799",
+        "title": "Positional Rigidity in the Voynich Manuscript: Cross-Tradition Replication Without Glyph Mapping",
+        "unique_downloads": 98,
+        "unique_views": 29,
+        "views": 30
+      },
+      {
+        "downloads": 14,
+        "id": "21302924",
+        "title": "Potica in America: Naming, Transmission, and the Printed Record of a Diaspora Pastry",
+        "unique_downloads": 14,
+        "unique_views": 24,
+        "views": 25
+      },
+      {
+        "downloads": 53,
+        "id": "19351056",
+        "title": "Synthetic Content As Epistemic Category",
+        "unique_downloads": 48,
+        "unique_views": 124,
+        "views": 125
+      },
+      {
+        "downloads": 180,
+        "id": "21946925",
+        "title": "Voynichometry: analysis code and replication package",
+        "unique_downloads": 178,
+        "unique_views": 32,
+        "views": 33
       }
     ]
   }
