@@ -282,6 +282,7 @@ async function where(path) {
   return [r.status, r.headers.get("Location")];
 }
 var ORCID = "https://orcid.org/0009-0005-3640-014X";
+var EPISTEMEND = "https://www.epistemend.org/papers/";
 var movedCases = [
   ["/work.html", [301, "https://f-keys.com/"]],
   ["/work.md", [301, "https://f-keys.com/"]],
@@ -291,7 +292,17 @@ var movedCases = [
   ["/securitycheck/", [301, "https://f-keys.com/audit/"]],
   ["/opticquiz/", [301, "https://opticquiz.com"]],
   ["/trailer-load/", [301, "https://trailer-load.com/programs/"]],
-  ["/papers/some-paper/", [301, ORCID]],
+  ["/papers/", [301, EPISTEMEND]],
+  ["/papers/formal-logic-modulign/", [301, EPISTEMEND + "formal-logic-modulign/"]],
+  ["/papers/formal-logic-modulign", [301, EPISTEMEND + "formal-logic-modulign/"]],
+  ["/papers/formal-logic-modulign/index.html",
+   [301, EPISTEMEND + "formal-logic-modulign/"]],
+  ["/papers/axiom-spend/",
+   [301, EPISTEMEND + "where-formal-libraries-spend-their-axioms/"]],
+  ["/papers/tactic-attribution/",
+   [301, EPISTEMEND + "why-tactic-level-rates-cannot-attribute/"]],
+  ["/papers/some-paper/", [301, EPISTEMEND]],
+  ["/papers/pdf/formal-logic-modulign.pdf", "stays"],
   ["/gonzalgo/", [301, ORCID]],
   ["/cv/operations/", [301, "https://f-keys.com/about.html"]],
   ["/cv/VG-Resume-Master.pdf", [301, "https://f-keys.com/about.html"]],
