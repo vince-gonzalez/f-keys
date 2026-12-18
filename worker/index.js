@@ -290,11 +290,61 @@ var MOVED = {
   "/work.html": "/"
 };
 
+/* The papers live on epistemend.org under the addresses they had here, so
+   each old link goes to its own paper. Anything else under /papers/ goes to
+   the list. The PDFs are still served from this site and do not move. */
+var EPISTEMEND = "https://www.epistemend.org/papers/";
+var PAPERS = [
+  "added-vector-code-odd-sign-construction",
+  "ai-generated-evidence-admissibility-formal-classification",
+  "architecture-epistemic-enforcement-empirical-implementation-universal",
+  "certified-opaque-barrier-unit-disc-length",
+  "certified-upper-bounds-fejes-t-th",
+  "chain-custody-formalisation-digital-forensics-modulign",
+  "classification-deficit-article-50-eu-ai",
+  "competitive-context-jailbreak-accelerant-inter-model",
+  "dimensional-address-rigid-designation-dag-or",
+  "eligibility-discriminates-among-theorems-not-among",
+  "epistemology-observation-formal-certification-framework-human",
+  "federated-classification-infrastructure-registry-governance-node",
+  "first-return-walks-vertex-transitive-graphs",
+  "formal-logic-modulign",
+  "human-attestation-protocol-confrontation-clause-compliance",
+  "inter-rater-reliability-automated-modulign-standard",
+  "machine-checked-proof-opacity-faber-mycielski",
+  "maximality-added-vector-codes-cohn-li",
+  "modulign-architecture-implementation-applications-dimensional-address",
+  "modulign-correction-protocol-formal-specification-append",
+  "modulign-evidence",
+  "modulign-standard-automated-classifier-certification-framework",
+  "modulign-standard-dimensional-address-grammar-observable",
+  "potica-america-naming-transmission-printed-record",
+  "procedural-method-generating-pseudoisochromatic-plates-browser",
+  "pseudoisochromatic-plate-design-type-recoverable-from",
+  "public-commitment-document",
+  "record-formal-epistemology-journalistic-attestation",
+  "rigorous-areas-classical-lebesgue-universal-covering",
+  "structural-dissolution-gettier-problem-address-theoretic",
+  "synthetic-content-epistemic-category",
+  "version-3-1-amendment-document",
+  "where-formal-libraries-spend-their-axioms",
+  "which-constant-responsible-dominator-analysis-classical",
+  "why-tactic-level-rates-cannot-attribute"
+];
+for (var n = 0; n < PAPERS.length; n++) {
+  MOVED["/papers/" + PAPERS[n] + "/"] = EPISTEMEND + PAPERS[n] + "/";
+}
+/* Two papers had a shorter address before 2026-08-09. */
+MOVED["/papers/axiom-spend/"] =
+  EPISTEMEND + "where-formal-libraries-spend-their-axioms/";
+MOVED["/papers/tactic-attribution/"] =
+  EPISTEMEND + "why-tactic-level-rates-cannot-attribute/";
+
 var MOVED_UNDER = {
   "/cv/": "/about.html",
   "/gonzalgo/": "https://orcid.org/0009-0005-3640-014X",
   "/log/": "/",
-  "/papers/": "https://orcid.org/0009-0005-3640-014X",
+  "/papers/": EPISTEMEND,
   "/status/": "/",
   "/writing/": "https://orcid.org/0009-0005-3640-014X"
 };
