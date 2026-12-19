@@ -49,7 +49,7 @@ BUSINESSES = [
      "camera. An API and npm and PyPI packages carry the same engine. A palette check read "
      "by a person, with a written report, is $25.",
      "Tests free · palette check $25",
-     [("https://opticquiz.com", "Open OpticQuiz"), ("%%PAY_CHECK%%", "Buy a palette check")]),
+     [("https://opticquiz.com", "Open OpticQuiz"), ("/palette-check/", "Order a palette check, $25")]),
 ]
 
 MERGED = [
@@ -58,12 +58,11 @@ MERGED = [
 ]
 
 
-def cards(pay_check):
+def cards():
     out = []
     for kind, name, who, what, price, links in BUSINESSES:
         anchors = []
         for href, text in links:
-            href = href.replace("%%PAY_CHECK%%", pay_check)
             rel = ' rel="noopener"' if href.startswith("http") else ""
             anchors.append('<a class="ck-a" href="%s"%s>%s</a>' % (e(href), rel, e(text)))
         out.append(
@@ -77,7 +76,7 @@ def merged():
     return "".join('<li><b>%s</b> %s</li>' % (e(n), e(t)) for n, t in MERGED)
 
 
-def home_body(pay_check):
+def home_body():
     return """<div class="land">
 <section class="hero">
   <div class="hero-copy">
@@ -117,4 +116,4 @@ def home_body(pay_check):
   <p class="more"><a href="/about.html">The record, with every link</a></p>
 </section>
 
-</div>""" % (cards(pay_check), merged())
+</div>""" % (cards(), merged())
