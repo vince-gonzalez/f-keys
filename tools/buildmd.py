@@ -180,7 +180,8 @@ def targets():
     import buildsite
     names = ["index.html", "about.html", "contact.html", "privacy.html",
              "404.html", os.path.join("intake", "index.html"),
-             os.path.join("audit", "index.html")]
+             os.path.join("audit", "index.html"),
+             os.path.join("palette-check", "index.html")]
     names += [os.path.join(s, "index.html") for s in buildsite.KEEP_PAGES]
     names += [os.path.join("keyj", "privacy", "index.html"),
               os.path.join("keyj", "manual", "index.html")]

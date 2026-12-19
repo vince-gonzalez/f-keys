@@ -2899,6 +2899,58 @@ report and the $50 you paid for the audit comes off it.</td></tr>
 PAY_CHECK = "https://buy.stripe.com/00w6oH2lQ3cr9zN4xh4Ni0b"
 CONSULT_MAIL = "hello@f-keys.com"
 
+# The palette check has its own page, the way the website audit does.
+CHECK_DOC = """
+<div class="setup">
+  <div class="setup-banner">
+    <div class="mark">Color<span>.</span>chk</div>
+    <div class="tag">Palette check<br>for one palette</div>
+    <div class="foot">$25 &middot; three business days</div>
+  </div>
+  <div class="setup-body">
+    <h1>How your colors look to a colorblind reader</h1>
+    <p>Send me your colors and I send back a written report: how each one
+    looks to people with color blindness, which pairs become hard to tell
+    apart, and whether your text is readable. Twenty-five dollars, by
+    email, inside three business days.</p>
+    <p>The <a href="https://opticquiz.com/checker/">palette checker on
+    OpticQuiz</a> is free and stays free. This is the written version, read
+    by a person.</p>
+  </div>
+  <div class="setup-foot">
+    <span class="grow">One palette, up to eight colors.</span>
+    <a class="btn" href="mailto:hello@f-keys.com?subject=Palette%20check">Ask a question</a><a class="btn default" href="%%PAY_CHECK%%">Buy the palette check &mdash; $25</a>
+  </div>
+</div>
+
+<div class="doc">
+<h2>What gets checked</h2>
+<table class="facts">
+<tr><th>Each color</th><td>Up to eight, each one shown as people with
+protanopia, deuteranopia and tritanopia see it.</td></tr>
+<tr><th>Each pair</th><td>The pairs that become hard to tell apart.</td></tr>
+<tr><th>Text</th><td>WCAG contrast for up to four text and background
+pairs.</td></tr>
+</table>
+
+<h2>What you get</h2>
+<p>One PDF, by email, within three business days.</p>
+
+<h2>Straight answers</h2>
+<table class="facts">
+<tr><th>How do I send my colors?</th><td>Checkout has a box for them. Paste the
+hex codes or a web address, or write "will email" and send them to
+hello@f-keys.com.</td></tr>
+<tr><th>Does it test my eyes?</th><td>No. It checks the colors in your product.
+The free <a href="https://opticquiz.com/">vision tests</a> are on
+OpticQuiz.</td></tr>
+<tr><th>Is it a legal certificate?</th><td>No. It covers color, and legal
+accessibility rules cover far more than that.</td></tr>
+<tr><th>Refunds?</th><td>A full refund if the report is not delivered.</td></tr>
+</table>
+</div>
+"""
+
 SHOP_DOC = """
 <div class="setup">
   <div class="setup-banner">
@@ -3668,6 +3720,7 @@ FOLDER, DOCUMENT = "folder", "document"
 
 EXTRA_NODES = [("/intake/", "Start a website", FOLDER),
                ("/audit/", "Site audit", FOLDER),
+               ("/palette-check/", "Palette check", FOLDER),
                ("/about.html", "Record", DOCUMENT),
                ("/contact.html", "Contact", DOCUMENT)]
 
@@ -3685,7 +3738,7 @@ NODE_ICON = {FOLDER: "&#128193;", DOCUMENT: "&#128220;"}
 # different questions, so they are different tables now.
 PAGE_KIND = {
     "/work.html": FOLDER, "/shop/": FOLDER, "/intake/": FOLDER,
-    "/audit/": FOLDER, "/search/": FOLDER, "/cv/": FOLDER,
+    "/audit/": FOLDER, "/palette-check/": FOLDER, "/search/": FOLDER, "/cv/": FOLDER,
     "/writing/": FOLDER, "/Docs.html": FOLDER, "/developers.html": FOLDER,
     "/status/": FOLDER, "/papers/": FOLDER,
     "/about.html": DOCUMENT, "/stack/": DOCUMENT, "/log/": DOCUMENT,
@@ -4647,7 +4700,7 @@ def main():
     import landing
     written.append(("index.html", shell(
         "F-Keys Creative — websites, record checks, training and color accessibility",
-        "F-Keys", landing.home_body(PAY_CHECK), "",
+        "F-Keys", landing.home_body(), "",
         description="F-Keys Creative LLC, Punta Gorda, Florida: websites for "
                     "local business, Lotfile house checks, Epistemend reference "
                     "checks, LOCK IN warehouse training, RemapWrap and OpticQuiz, "
@@ -4683,6 +4736,13 @@ def main():
         description="A written report on what your website is doing wrong, "
                     "what it costs you, and what fixing it costs. $50.",
         canonical="https://f-keys.com/audit/", ld=organization())))
+
+    written.append((os.path.join("palette-check", "index.html"), shell(
+        "Palette check \u2014 F-Keys", "F-Keys\\Palette check",
+        CHECK_DOC.replace("%%PAY_CHECK%%", PAY_CHECK), "1 item",
+        description="A color palette read by a person, with a written report on "
+                    "how it looks to colorblind readers. $25, three business days.",
+        canonical="https://f-keys.com/palette-check/", ld=organization())))
 
     written.append((os.path.join("intake", "index.html"), shell(
         "Websites for local business \u2014 F-Keys", "F-Keys\\Websites",

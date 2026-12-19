@@ -71,7 +71,8 @@ SKIP_DIRS = {".git", ".github", "node_modules",
 
 # The pages this site generates, which are the ones these rules govern.
 GENERATED = ["index.html", "about.html", "contact.html", "privacy.html",
-             "404.html", "intake/index.html", "audit/index.html"]
+             "404.html", "intake/index.html", "audit/index.html",
+             "palette-check/index.html"]
 
 MIN_TEXT = 500
 
