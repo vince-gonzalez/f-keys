@@ -86,7 +86,7 @@ LISTED_PAGES = ["remapwrap"]
 # products - had never been submitted to any crawler. A second generator
 # whose output nothing downstream knows about is the recurring shape here;
 # the markdown mirrors went stale the same way.
-OTHER = ["intake/", "audit/", "palette-check/"]
+OTHER = ["intake/", "audit/", "palette-check/", "arcade/"]
 
 
 DATES = os.path.join(ROOT, "sitemap-dates.json")

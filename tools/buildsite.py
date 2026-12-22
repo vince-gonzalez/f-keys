@@ -4704,6 +4704,10 @@ def main():
               encoding="utf-8") as home_src:
         written.append(("index.html", home_src.read()))
 
+    with open(os.path.join(ROOT, "tools", "arcade.html"),
+              encoding="utf-8") as arcade_src:
+        written.append((os.path.join("arcade", "index.html"), arcade_src.read()))
+
     written.append(("about.html", shell(
         "Record \u2014 F-Keys", "F-Keys\\Record", ABOUT_DOC, "",
         description="The record of F-Keys Creative LLC: the Florida and "

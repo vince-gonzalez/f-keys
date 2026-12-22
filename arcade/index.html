@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arcade — F-Keys Creative</title>
+<meta name="description" content="Games from F-Keys Creative: a freight-loading simulator, browser games and eight Fortnite islands, with their codes.">
+<link rel="canonical" href="https://f-keys.com/arcade/">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:site_name" content="F-Keys Creative">
+<meta property="og:title" content="Arcade — F-Keys Creative">
+<meta property="og:description" content="A freight-loading simulator, browser games and eight Fortnite islands.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://f-keys.com/arcade/">
+<meta property="og:image" content="https://f-keys.com/assets/og.png">
+<link rel="stylesheet" href="/assets/fonts.css">
+<style>
+
+:root{
+  --cream:#000000; --cream2:#101010; --line:#2a2b2e;
+  --cap:#34363b; --cap-lo:#25262a; --cap-edge:#0a0a0b;
+  --ink:#f1eee6; --ink2:#e6e2d8; --dim:#bdbab0;
+  --brass:#e0b152; --brass-l:#b8893a;
+  --screen:#0f1012; --screen2:#17181b; --screen-ink:#ece9e1; --screen-dim:#c2bfb6;
+  --led:#ffb21e; --ok:#7ee08a;
+  --disp:'Bebas Neue','Arial Narrow',Impact,sans-serif;
+  --sans:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --mono:'Space Mono',ui-monospace,Consolas,monospace;
+  --wide:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--cream);scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--cream);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;}
+a{color:inherit}
+.wrap{max-width:var(--wide);margin:0 auto;padding:0 28px}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;background:#f1eee6;color:#000;padding:8px 14px;border-radius:6px;z-index:9}
+.skip:focus{left:8px}
+
+/* masthead */
+.top{border-bottom:1px solid var(--line);background:rgba(0,0,0,.88);backdrop-filter:blur(6px);position:sticky;top:0;z-index:5}
+.top .wrap{display:flex;align-items:center;gap:16px;height:68px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.brand img{width:52px;height:52px;display:block}
+.brand b{font-family:var(--disp);font-weight:400;font-size:30px;letter-spacing:.06em;line-height:1;color:var(--ink2)}
+.brand small{font-family:var(--mono);font-size:13px;letter-spacing:.14em;color:var(--dim);display:block;margin-top:3px}
+.top .where{font-family:var(--mono);font-size:13px;color:var(--dim);letter-spacing:.06em}
+
+/* hero */
+.hero{padding:56px 0 30px}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
+.eyebrow{font-family:var(--mono);font-size:13px;letter-spacing:.16em;color:var(--brass);text-transform:uppercase;font-weight:700}
+.headline{font-family:var(--disp);font-weight:400;font-size:clamp(58px,9.4vw,128px);line-height:.9;letter-spacing:.015em;margin:14px 0 22px;color:var(--ink2)}
+.headline span{display:flex;align-items:flex-start;gap:14px}
+.headline .bridge{color:var(--brass)}
+.lede{font-size:19px;max-width:46ch;color:var(--ink2)}
+.lede b{font-weight:700}
+.hero-logo{justify-self:center;width:min(100%,400px)}
+.hero-logo img{width:100%;height:auto;display:block}
+
+/* the row */
+.rowsec{padding:30px 0 56px}
+.rowhead{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 24px;margin-bottom:18px}
+.rowhead h2{font-family:var(--disp);font-weight:400;font-size:40px;letter-spacing:.04em;color:var(--ink2);line-height:1}
+.rowhead p{font-family:var(--mono);font-size:13px;color:var(--dim);letter-spacing:.04em}
+.board{background:linear-gradient(#17181b,#0c0c0e);border:1px solid #2c2d31;border-radius:22px;padding:22px;box-shadow:inset 0 1px 0 #34353a,0 24px 50px rgba(0,0,0,.7)}
+.keys{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.key{appearance:none;font:inherit;cursor:pointer;position:relative;aspect-ratio:1/1;border-radius:16px;border:1px solid #303136;
+  background:radial-gradient(120% 120% at 50% 20%,#232428 0%,#0d0d0f 70%);color:#cfcdc6;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.07),inset 0 -12px 20px rgba(0,0,0,.55),0 3px 0 #000;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:10px 6px 12px;transition:transform .08s,box-shadow .08s,border-color .15s,color .15s}
+.key{min-width:0}
+.key svg{width:44%;height:auto;fill:none;stroke:currentColor;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round}
+.key .l{font-family:var(--mono);font-size:13px;letter-spacing:.12em;line-height:1;color:var(--screen-ink);text-transform:uppercase}
+.key .n{position:absolute;left:11px;top:9px;font-family:var(--mono);font-size:13px;letter-spacing:.04em;color:var(--dim)}
+.key.f{color:var(--brass)}
+.key:hover{border-color:#5a5c63;transform:translateY(1px)}
+.key[aria-selected=true]{border-color:var(--brass);color:#ffd58a;transform:translateY(2px);
+  background:radial-gradient(120% 120% at 50% 20%,#3a2c10 0%,#120d04 72%);
+  box-shadow:inset 0 0 0 1px rgba(224,177,82,.35),inset 0 -12px 20px rgba(0,0,0,.5),0 0 22px rgba(224,177,82,.28),0 1px 0 #000}
+.key[aria-selected=true] .n{color:#ffd58a}
+.key.flash{border-color:#fff6dc;color:#fff6dc;background:radial-gradient(120% 120% at 50% 20%,#5b4a22 0%,#1a1306 72%);transform:translateY(2px)}
+.tile{display:inline-flex;align-items:center;justify-content:center;width:62px;height:62px;border-radius:14px;border:1px solid #303136;
+  background:radial-gradient(120% 120% at 50% 20%,#232428 0%,#0d0d0f 70%);color:var(--ink2);margin-top:.2em;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 3px 0 #000}
+.tile svg{width:60%;height:auto;fill:none;stroke:currentColor;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round}
+.bridge .tile{color:var(--brass);border-color:var(--brass)}
+
+/* footer + counter */
+.foot{background:#000;color:var(--screen-ink);margin-top:0;border-top:1px solid #2a2b2e}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:16px 36px;align-items:center;justify-content:space-between;padding-top:22px;padding-bottom:24px}
+.legal{font-size:14px;color:var(--screen-dim);max-width:60ch;line-height:1.5}
+.legal b{color:var(--screen-ink)}
+.legal a{color:var(--screen-ink)}
+.legal nav{margin-top:6px;display:flex;gap:16px;flex-wrap:wrap}
+
+
+.crumb{font-family:var(--mono);font-size:13px;letter-spacing:.08em;color:var(--dim);text-decoration:none;display:inline-block;margin-bottom:6px}
+.crumb:hover{color:var(--brass)}
+.hero.small{padding:40px 0 10px}
+.hero.small .wrap{display:block}
+.hero.small .headline{font-size:clamp(64px,10vw,120px);margin:8px 0 16px}
+.sec{padding:26px 0 8px}
+.sec h2{font-family:var(--disp);font-weight:400;font-size:40px;letter-spacing:.04em;color:var(--ink2);line-height:1}
+.sec .note{font-family:var(--mono);font-size:13px;color:var(--dim);letter-spacing:.04em;margin:6px 0 18px;max-width:70ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.card{position:relative;display:flex;flex-direction:column;gap:8px;padding:18px 18px 18px;border-radius:16px;border:1px solid #303136;
+  background:radial-gradient(120% 120% at 50% 0%,#202125 0%,#0d0d0f 72%);box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 3px 0 #000}
+.card .ic{width:60px;height:60px;border-radius:14px;border:1px solid #303136;background:#0b0b0d;color:var(--brass);display:flex;align-items:center;justify-content:center;box-shadow:inset 0 -8px 14px rgba(0,0,0,.5)}
+.card .ic svg{width:60%;height:auto;fill:none;stroke:currentColor;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-family:var(--disp);font-weight:400;font-size:34px;letter-spacing:.04em;line-height:1;color:#fff;margin-top:6px}
+.card .kind{font-family:var(--mono);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#ffd58a}
+.card p{color:var(--ink2);font-size:16px;flex:1}
+.card .act{margin-top:6px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.card .code{font-family:var(--mono);font-size:15px;letter-spacing:.08em;color:var(--ink);background:#000;border:1px solid #3a3b40;border-radius:8px;padding:8px 12px}
+.copy{appearance:none;font:inherit;font-weight:700;cursor:pointer;background:#ece9e1;color:#111214;padding:9px 16px;border-radius:9px;border:0;border-bottom:4px solid #8f8c82}
+.copy:active{transform:translateY(2px);border-bottom-width:2px}
+.go{display:inline-block;background:#ece9e1;color:#111214;text-decoration:none;font-weight:700;padding:11px 20px;border-radius:9px;border-bottom:4px solid #8f8c82}
+.go:hover{transform:translateY(1px)}
+.foot{margin-top:56px}
+@media (max-width:860px){.top .where{display:none}.tile{width:48px;height:48px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="i-sim" viewBox="0 0 48 48"><rect x="6" y="28" width="12" height="10"/><rect x="18" y="28" width="14" height="10"/><rect x="32" y="28" width="10" height="10"/><rect x="10" y="18" width="14" height="10"/><rect x="24" y="18" width="12" height="10"/><rect x="16" y="8" width="12" height="10"/><path d="M4 41H44"/></symbol><symbol id="i-access" viewBox="0 0 48 48"><rect x="14" y="5" width="20" height="38" rx="4"/><rect x="18" y="12" width="5" height="5" rx="1"/><rect x="25" y="12" width="5" height="5" rx="1"/><rect x="18" y="20" width="5" height="5" rx="1"/><rect x="25" y="20" width="5" height="5" rx="1"/><path d="M21 37H27"/></symbol><symbol id="i-play" viewBox="0 0 48 48"><path d="M10 17h28a6 6 0 0 1 6 6v6a5 5 0 0 1-9 3l-3-4H16l-3 4a5 5 0 0 1-9-3v-6a6 6 0 0 1 6-6z"/><path d="M15 21v6M12 24h6"/><circle cx="32" cy="22" r="1.5"/><circle cx="36" cy="26" r="1.5"/></symbol><symbol id="i-sites" viewBox="0 0 48 48"><rect x="5" y="9" width="38" height="30" rx="3"/><path d="M5 17H43"/><circle cx="10" cy="13" r=".9"/><circle cx="14" cy="13" r=".9"/><path d="M11 24H29M11 30H23"/></symbol><symbol id="i-audit" viewBox="0 0 48 48"><rect x="9" y="6" width="30" height="36" rx="3"/><path d="M15 16l3 3 5-6M27 17H33M15 27l3 3 5-6M27 28H33M15 37H25"/></symbol><symbol id="i-lot" viewBox="0 0 48 48"><path d="M5 22L24 7l19 15"/><path d="M10 20v20h28V20"/><path d="M18 30l4 4 8-9"/></symbol><symbol id="i-refs" viewBox="0 0 48 48"><path d="M8 11H40M8 19H40M8 27H24"/><circle cx="35" cy="34" r="7"/><path d="M31.5 34l2.5 2.5 4.5-5"/></symbol><symbol id="i-color" viewBox="0 0 48 48"><circle cx="18" cy="19" r="10"/><circle cx="30" cy="19" r="10"/><circle cx="24" cy="29" r="10"/></symbol><symbol id="i-build" viewBox="0 0 48 48"><path d="M16 14L6 24l10 10M32 14l10 10-10 10M27 9L21 39"/></symbol><symbol id="i-reg" viewBox="0 0 48 48"><path d="M24 5l15 5v12c0 10-7 17-15 21-8-4-15-11-15-21V10z"/><path d="M17 24l5 5 9-10"/></symbol><symbol id="i-record" viewBox="0 0 48 48"><path d="M10 6h20l8 8v28H10z"/><path d="M30 6v8h8"/><path d="M16 22H32M16 29H32M16 36H25"/></symbol><symbol id="i-talk" viewBox="0 0 48 48"><path d="M8 9h32a2 2 0 0 1 2 2v20a2 2 0 0 1-2 2H22l-9 8v-8H8a2 2 0 0 1-2-2V11a2 2 0 0 1 2-2z"/><circle cx="16" cy="21" r="1.4"/><circle cx="24" cy="21" r="1.4"/><circle cx="32" cy="21" r="1.4"/></symbol><symbol id="i-football" viewBox="0 0 48 48"><ellipse cx="24" cy="24" rx="19" ry="11" transform="rotate(-35 24 24)"/><path d="M17 31l14-14M21 21l2 2M24 18l2 2M18 24l2 2"/></symbol><symbol id="i-disc" viewBox="0 0 48 48"><ellipse cx="24" cy="29" rx="18" ry="7"/><path d="M8 29c0-9 7-15 16-15s16 6 16 15"/></symbol><symbol id="i-flag" viewBox="0 0 48 48"><path d="M14 6v36"/><path d="M14 8l20 7-20 8"/><ellipse cx="14" cy="42" rx="9" ry="2.5"/></symbol><symbol id="i-stick" viewBox="0 0 48 48"><path d="M12 6l12 30c1 3 6 5 12 3"/><circle cx="39" cy="30" r="3"/></symbol><symbol id="i-runner" viewBox="0 0 48 48"><circle cx="24" cy="13" r="6"/><path d="M12 42V31a12 12 0 0 1 24 0v11"/></symbol><symbol id="i-mic" viewBox="0 0 48 48"><rect x="18" y="5" width="12" height="22" rx="6"/><path d="M11 22a13 13 0 0 0 26 0M24 35v8M17 43h14"/></symbol><symbol id="i-snow" viewBox="0 0 48 48"><path d="M24 5v38M7 14l34 20M41 14L7 34"/><path d="M19 8l5 4 5-4M19 40l5-4 5 4"/></symbol><symbol id="i-quiz" viewBox="0 0 48 48"><circle cx="24" cy="24" r="18"/><path d="M18 19a6 6 0 1 1 9 5c-2 1-3 2-3 4M24 34v1"/></symbol><symbol id="i-letters" viewBox="0 0 48 48"><rect x="6" y="6" width="16" height="16" rx="3"/><rect x="26" y="6" width="16" height="16" rx="3"/><rect x="6" y="26" width="16" height="16" rx="3"/><rect x="26" y="26" width="16" height="16" rx="3"/></symbol></defs></svg>
+<a class="skip" href="#main">Skip to the games</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="F-Keys Creative, home"><img src="/assets/fkeys-creative-mark-256.png" width="52" height="52" alt=""><span><b>F-KEYS CREATIVE</b><small>TECHNOLOGY STUDIO</small></span></a>
+    <span class="where">PUNTA GORDA, FLORIDA</span>
+  </div>
+</header>
+
+<section class="hero small">
+  <div class="wrap">
+    <a class="crumb" href="/#f3">&larr; Back to the keys</a>
+    <h1 class="headline bridge">Arcade <i class="tile" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#i-play"/></svg></i></h1>
+    <p class="lede">Browser games open on the spot. Fortnite islands take a code.</p>
+  </div>
+</section>
+
+<main id="main">
+  <div class="wrap">
+    <section class="sec" aria-labelledby="h-web">
+      <h2 id="h-web">In the browser</h2>
+      <p class="note">Each one opens on its own page.</p>
+      <div class="grid">
+<article class="card"><div class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#i-sim"/></svg></div><span class="kind">Simulator</span><h3>LOCK IN</h3><p>Load a freight trailer without breaking the wall. Free to play, no account.</p><div class="act"><a class="go" href="https://trailer-load.com/" rel="noopener">Play it</a></div></article>
+        <article class="card"><div class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#i-flag"/></svg></div><span class="kind">Browser game</span><h3>FunDoge</h3><p>Isometric mini-golf. Drag to shoot. Build your own holes and share them with a code.</p><div class="act"><a class="go" href="https://dogefundme.com/game.html" rel="noopener">Play it</a></div></article>
+        <article class="card"><div class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#i-quiz"/></svg></div><span class="kind">Browser quiz</span><h3>Million Brands</h3><p>Name who owns the grocery brand. See how long a streak you can keep.</p><div class="act"><a class="go" href="https://www.5best2buy.com/game/" rel="noopener">Play it</a></div></article>
+        <article class="card"><div class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#i-letters"/></svg></div><span class="kind">Browser game</span><h3>WordForge</h3><p>A daily 5 by 5 word game. Drag across the letters and find the day’s 12 targets.</p><div class="act"><a class="go" href="https://vince-gonzalez.github.io/word-forge/" rel="noopener">Play it</a></div></article>
+      </div>
+    </section>
+    <section class="sec" aria-labelledby="h-isl">
+      <h2 id="h-isl">In Fortnite</h2>
+      <p class="note">Search the island code in Fortnite. Copy it here first.</p>
+      <div class="grid">
+<article class="card"><div class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#i-football"/></svg></div><span class="kind">Fortnite island</span><h3>Football Friends</h3><p>Eleven-a-side stadium football for up to 100 players. Bots fill every empty position.</p><div class="act"><span class="code">5032-7322-4960</span><button class="copy" type="button" data-code="5032-7322-4960">Copy code</button></div></article>
+        <article class="card"><div class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#i-disc"/></svg></div><span class="kind">Fortnite island</span><h3>Disc Golf</h3><p>Six courses and 119 holes. Five discs, three throws, and the wind.</p><div class="act"><span class="code">6566-1462-5836</span><button class="copy" type="button" data-code="6566-1462-5836">Copy code</button></div></article>
+        <article class="card"><div class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#i-flag"/></svg></div><span class="kind">Fortnite island</span><h3>Golf Kicks</h3><p>Soccer golf for up to 100 players.</p><div class="act"><span class="code">9512-8043-8849</span><button class="copy" type="button" data-code="9512-8043-8849">Copy code</button></div></article>
+        <article class="card"><div class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#i-stick"/></svg></div><span class="kind">Fortnite island</span><h3>Field Hockey</h3><p>Field hockey for up to 100 players.</p><div class="act"><span class="code">9300-4039-8153</span><button class="copy" type="button" data-code="9300-4039-8153">Copy code</button></div></article>
+        <article class="card"><div class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#i-football"/></svg></div><span class="kind">Fortnite island</span><h3>Footy</h3><p>Australian rules football for up to 100 players.</p><div class="act"><span class="code">8490-2165-0658</span><button class="copy" type="button" data-code="8490-2165-0658">Copy code</button></div></article>
+        <article class="card"><div class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#i-runner"/></svg></div><span class="kind">Fortnite island</span><h3>TAG</h3><p>One player is IT and everyone else runs. Up to 8 players.</p><div class="act"><span class="code">8134-9047-4850</span><button class="copy" type="button" data-code="8134-9047-4850">Copy code</button></div></article>
+        <article class="card"><div class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#i-snow"/></svg></div><span class="kind">Fortnite island</span><h3>Christmas Freeze Tag</h3><p>Freeze tag, holiday edition. Up to 16 players.</p><div class="act"><span class="code">1877-4167-1614</span><button class="copy" type="button" data-code="1877-4167-1614">Copy code</button></div></article>
+        <article class="card"><div class="ic" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#i-mic"/></svg></div><span class="kind">Fortnite island</span><h3>MicDrop</h3><p>A live open-mic arena. 120 seconds to win the crowd. Rated Teen.</p><div class="act"><span class="code">1534-0440-5810</span><button class="copy" type="button" data-code="1534-0440-5810">Copy code</button></div></article>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="legal">
+      <b>F-Keys Creative LLC</b>, a Florida limited liability company, document L26000436157. Punta Gorda, Florida.
+      <nav aria-label="More of this site"><a href="/">Home</a><a href="/about.html">Record</a><a href="/contact.html">Contact</a><a href="/privacy.html">Privacy</a></nav>
+    </div>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('.copy').forEach(function(b){
+  b.addEventListener('click',function(){
+    var c=b.getAttribute('data-code'),done=function(){var o=b.textContent;b.textContent='Copied';setTimeout(function(){b.textContent=o},1600)};
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(c).then(done,function(){})}
+  });
+});
+</script>
+</body>
+</html>
