@@ -37,3 +37,15 @@ routes = [
 
 # Nothing here is per-environment: there is one site.
 workers_dev = false
+
+# The all-time visit counter (visits.js): one Durable Object with
+# SQLite storage, counted here at the server so bots count too.
+# Keep these tables below every plain key above: a key written after
+# a table header belongs to that table.
+[[durable_objects.bindings]]
+name = "VISITS"
+class_name = "VisitCounter"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["VisitCounter"]

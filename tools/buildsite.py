@@ -4697,15 +4697,12 @@ def main():
     # The front page is the six businesses (tools/landing.py). Work,
     # Services, Shop, the category pages and Developers were cut on his
     # ruling of 2026-12-11; the Worker sends their old addresses home.
-    import landing
-    written.append(("index.html", shell(
-        "F-Keys Creative — websites, record checks, training and color accessibility",
-        "F-Keys", landing.home_body(), "",
-        description="F-Keys Creative LLC, Punta Gorda, Florida: websites for "
-                    "local business, Lotfile house checks, Epistemend reference "
-                    "checks, LOCK IN warehouse training, RemapWrap and OpticQuiz, "
-                    "with prices.",
-        canonical="https://f-keys.com", ld=organization(), app="home")))
+    # Hand-built front page (his ruling, 2026-12-22): tools/home_studio.html is
+    # the whole document, a function-key row for navigation and the visit
+    # counter in the footer bar. Written as is, not wrapped by shell().
+    with open(os.path.join(ROOT, "tools", "home_studio.html"),
+              encoding="utf-8") as home_src:
+        written.append(("index.html", home_src.read()))
 
     written.append(("about.html", shell(
         "Record \u2014 F-Keys", "F-Keys\\Record", ABOUT_DOC, "",

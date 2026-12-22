@@ -3,145 +3,471 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>F-Keys Creative — websites, record checks, training and color accessibility</title>
-<meta name="description" content="F-Keys Creative LLC, Punta Gorda, Florida: websites for local business, Lotfile house checks, Epistemend reference checks, LOCK IN warehouse training, RemapWrap and OpticQuiz, with prices.">
+<title>F-Keys Creative — simulation, accessibility and games</title>
+<meta name="description" content="F-Keys Creative LLC, Punta Gorda, Florida. Training simulators, accessible input tools and games.">
 <link rel="canonical" href="https://f-keys.com">
 <meta name="robots" content="index, follow">
-<meta name="theme-color" content="#24282d">
-<meta name="llms-txt" content="https://f-keys.com/llms.txt">
-<meta name="ai" content="allow">
+<meta name="theme-color" content="#000000">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <meta property="og:site_name" content="F-Keys Creative">
-<meta property="og:title" content="F-Keys Creative — websites, record checks, training and color accessibility">
-<meta property="og:description" content="F-Keys Creative LLC, Punta Gorda, Florida: websites for local business, Lotfile house checks, Epistemend reference checks, LOCK IN warehouse training, RemapWrap and OpticQuiz, with prices.">
+<meta property="og:title" content="F-Keys Creative — simulation, accessibility and games">
+<meta property="og:description" content="Training simulators, accessible input tools and games.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://f-keys.com">
 <meta property="og:image" content="https://f-keys.com/assets/og.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="F-Keys Creative: software, hardware, and everything in between.">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="F-Keys Creative — websites, record checks, training and color accessibility">
-<meta name="twitter:description" content="F-Keys Creative LLC, Punta Gorda, Florida: websites for local business, Lotfile house checks, Epistemend reference checks, LOCK IN warehouse training, RemapWrap and OpticQuiz, with prices.">
-<meta name="twitter:image" content="https://f-keys.com/assets/og.png">
 <link rel="stylesheet" href="/assets/fonts.css">
-<link rel="stylesheet" href="/site.css?v=cdeef6bb">
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "@id": "https://f-keys.com/#organization",
-  "name": "F-Keys Creative",
-  "legalName": "F-Keys Creative LLC",
-  "alternateName": "F-Keys Creative LLC",
-  "url": "https://f-keys.com",
-  "logo": "https://f-keys.com/assets/fkeys-logo.png",
-  "image": "https://f-keys.com/assets/og.png",
-  "description": "Software, hardware, and everything in between, built and kept running by Vincent Gonzalez in Punta Gorda, Florida.",
-  "email": "hello@f-keys.com",
-  "founder": {
-    "@type": "Person",
-    "name": "Vincent Gonzalez",
-    "identifier": "https://orcid.org/0009-0005-3640-014X",
-    "sameAs": [
-      "https://orcid.org/0009-0005-3640-014X",
-      "https://github.com/vince-gonzalez"
-    ]
-  },
-  "foundingDate": "2026-08-18",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Punta Gorda",
-    "addressRegion": "FL",
-    "postalCode": "33955",
-    "addressCountry": "US"
-  },
-  "contactPoint": [
-    {
-      "@type": "ContactPoint",
-      "contactType": "customer support",
-      "email": "hello@f-keys.com",
-      "areaServed": "Worldwide",
-      "availableLanguage": [
-        "English"
-      ]
-    }
-  ],
-  "sameAs": [
-    "https://github.com/vince-gonzalez",
-    "https://orcid.org/0009-0005-3640-014X"
-  ]
-}
+{"@context":"https://schema.org","@type":"Organization","@id":"https://f-keys.com/#organization","name":"F-Keys Creative","legalName":"F-Keys Creative LLC","url":"https://f-keys.com","logo":"https://f-keys.com/assets/fkeys-creative-mark-512.png","description":"Training simulators, accessible input tools and games. Punta Gorda, Florida.","email":"hello@f-keys.com","contactPoint":[{"@type":"ContactPoint","contactType":"customer support","email":"hello@f-keys.com","areaServed":"Worldwide","availableLanguage":["English"]}],"address":{"@type":"PostalAddress","addressLocality":"Punta Gorda","addressRegion":"FL","postalCode":"33955","addressCountry":"US"},"sameAs":["https://github.com/vince-gonzalez"]}
 </script>
+<style>
+:root{
+  --cream:#000000; --cream2:#101010; --line:#2a2b2e;
+  --cap:#34363b; --cap-lo:#25262a; --cap-edge:#0a0a0b;
+  --ink:#f1eee6; --ink2:#e6e2d8; --dim:#bdbab0;
+  --brass:#e0b152; --brass-l:#b8893a;
+  --screen:#0f1012; --screen2:#17181b; --screen-ink:#ece9e1; --screen-dim:#c2bfb6;
+  --led:#ffb21e; --ok:#7ee08a;
+  --disp:'Bebas Neue','Arial Narrow',Impact,sans-serif;
+  --sans:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --mono:'Space Mono',ui-monospace,Consolas,monospace;
+  --wide:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--cream);scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--cream);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;}
+a{color:inherit}
+.wrap{max-width:var(--wide);margin:0 auto;padding:0 28px}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;background:#f1eee6;color:#000;padding:8px 14px;border-radius:6px;z-index:9}
+.skip:focus{left:8px}
+
+/* masthead */
+.top{border-bottom:1px solid var(--line);background:rgba(0,0,0,.88);backdrop-filter:blur(6px);position:sticky;top:0;z-index:5}
+.top .wrap{display:flex;align-items:center;gap:16px;height:68px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.brand img{width:52px;height:52px;display:block}
+.brand b{font-family:var(--disp);font-weight:400;font-size:30px;letter-spacing:.06em;line-height:1;color:var(--ink2)}
+.brand small{font-family:var(--mono);font-size:13px;letter-spacing:.14em;color:var(--dim);display:block;margin-top:3px}
+.top .where{font-family:var(--mono);font-size:13px;color:var(--dim);letter-spacing:.06em}
+
+/* hero */
+.hero{padding:56px 0 30px}
+.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
+.eyebrow{font-family:var(--mono);font-size:13px;letter-spacing:.16em;color:var(--brass);text-transform:uppercase;font-weight:700}
+.headline{font-family:var(--disp);font-weight:400;font-size:clamp(58px,9.4vw,128px);line-height:.9;letter-spacing:.015em;margin:14px 0 22px;color:var(--ink2)}
+.headline span{display:flex;align-items:flex-start;gap:14px}
+.headline em{font-style:normal;font-family:var(--mono);font-size:13px;letter-spacing:.08em;color:var(--ink);background:var(--cap);border:1px solid #5a5c63;border-bottom-width:4px;border-radius:7px;padding:5px 9px 3px;line-height:1.2;margin-top:.22em}
+.headline .bridge{color:var(--brass)}
+.lede{font-size:19px;max-width:46ch;color:var(--ink2)}
+.lede b{font-weight:700}
+.hero-logo{justify-self:center;width:min(100%,400px)}
+.hero-logo img{width:100%;height:auto;display:block}
+
+/* the row */
+.rowsec{padding:30px 0 56px}
+.rowhead{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 24px;margin-bottom:18px}
+.rowhead h2{font-family:var(--disp);font-weight:400;font-size:40px;letter-spacing:.04em;color:var(--ink2);line-height:1}
+.rowhead p{font-family:var(--mono);font-size:13px;color:var(--dim);letter-spacing:.04em}
+.board{background:linear-gradient(#1c1d20,#131416);border:1px solid #2c2d31;border-radius:16px 16px 6px 6px;padding:16px 16px 20px;box-shadow:inset 0 1px 0 #2f3034}
+.keys{display:flex;flex-wrap:wrap;gap:6px 30px;justify-content:center}
+.grp{display:flex;flex-direction:column;gap:7px}
+.grp>i{font-family:var(--mono);font-style:normal;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink2);padding-left:2px}
+.grp>div{display:flex;gap:7px;flex-wrap:wrap}
+.key{appearance:none;font:inherit;cursor:pointer;width:80px;height:76px;border-radius:10px;border:1px solid #060607;
+  background:linear-gradient(var(--cap),var(--cap-lo));color:var(--ink);
+  box-shadow:0 1px 0 rgba(255,255,255,.16) inset,0 5px 0 #050506,0 8px 12px rgba(0,0,0,.6);
+  display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;padding:8px 9px 8px;text-align:left;position:relative;transition:transform .08s,box-shadow .08s;margin-bottom:5px}
+.key .n{font-family:var(--mono);font-size:13px;color:var(--dim);letter-spacing:.04em}
+.key .l{font-family:var(--disp);font-size:20px;letter-spacing:.06em;line-height:1;color:var(--ink2)}
+.key:hover{transform:translateY(1px);box-shadow:0 1px 0 rgba(255,255,255,.16) inset,0 4px 0 #050506,0 7px 10px rgba(0,0,0,.6)}
+.key[aria-selected=true]{background:linear-gradient(#f0c565,#d9a94a);border-color:#6d4d12;transform:translateY(4px);
+  box-shadow:0 1px 0 #fff0c4 inset,0 1px 0 #050506,0 3px 6px rgba(0,0,0,.6)}
+.key[aria-selected=true] .n{color:#2a1d04}
+.key[aria-selected=true] .l{color:#111214}
+.key[aria-selected=true]::after{content:"";position:absolute;right:9px;top:9px;width:7px;height:7px;border-radius:50%;background:#111214}
+.key.flash{background:linear-gradient(#fff6dc,#f1e2b8);transform:translateY(4px);box-shadow:0 1px 0 #fff inset,0 1px 0 #050506}
+.key.flash .n,.key.flash .l{color:#111214}
+
+/* the screen */
+.screen{margin-top:22px;background:var(--screen);color:var(--screen-ink);border-radius:12px;border:1px solid #2c2d31;overflow:hidden}
+.bar{display:flex;align-items:center;gap:12px;padding:11px 18px;background:var(--screen2);border-bottom:1px solid #2c2d31;font-family:var(--mono);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--screen-dim)}
+.bar .dot{width:9px;height:9px;border-radius:50%;background:var(--led);box-shadow:0 0 9px var(--led)}
+.bar .path{margin-right:auto}
+.pill{font-family:var(--mono);font-size:13px;letter-spacing:.1em;text-transform:uppercase;padding:4px 10px 3px;border-radius:999px;border:1px solid #6b6a64;color:var(--screen-ink);white-space:nowrap}
+.pill.live{border-color:#4f9a5a;color:#a7efb0}
+.pill.alpha{border-color:#b8893a;color:#ffd58a}
+.pane{padding:26px 26px 30px}
+.pane+.pane{border-top:1px solid #2b2c30}
+.js .pane{display:none}.js .pane.on{display:block}
+.pane .cols{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center}
+.pane .cols.one{grid-template-columns:1fr;max-width:62ch}
+.pane h3{font-family:var(--disp);font-weight:400;font-size:46px;letter-spacing:.04em;line-height:1;margin-bottom:6px;color:#fff}
+.pane .k{font-family:var(--mono);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#ffd58a;margin-bottom:10px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.pane p{color:var(--screen-ink);font-size:17px;max-width:54ch;margin-bottom:12px}
+.pane .price{font-family:var(--disp);font-size:38px;letter-spacing:.04em;color:#fff;margin:6px 0 10px;line-height:1}
+.go{display:inline-block;background:#ece9e1;color:#111214;text-decoration:none;font-weight:700;padding:11px 20px;border-radius:9px;border-bottom:4px solid #8f8c82;margin-top:6px;margin-right:8px}
+.go:hover{transform:translateY(1px)}
+.go2{display:inline-block;color:var(--screen-ink);font-weight:700;margin-top:6px;margin-right:14px}
+.vis{background:#0d0e10;border:1px solid #2b2c30;border-radius:10px;padding:12px;position:relative}
+.vis canvas{display:block;width:100%;height:auto;border-radius:6px;background:#121316}
+.cap{font-family:var(--mono);font-size:13px;color:var(--screen-dim);margin-top:8px;letter-spacing:.03em}
+dl.reg{display:grid;grid-template-columns:max-content 1fr;gap:6px 22px;margin:8px 0 14px;font-size:16px}
+dl.reg dt{font-family:var(--mono);font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--screen-dim);padding-top:3px}
+.up{font-size:15.5px;color:var(--screen-ink)}
+.up b{font-family:var(--mono);font-weight:700;letter-spacing:.04em}
+
+/* phone demo */
+.phone{width:210px;margin:0 auto;background:#0b0b0d;border:2px solid #3a3b40;border-radius:26px;padding:16px 14px 18px}
+.phone .notch{width:56px;height:5px;border-radius:3px;background:#2d2e33;margin:0 auto 14px}
+.phone .pads{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pad{appearance:none;font:inherit;cursor:pointer;border:1px solid #55565c;border-bottom-width:4px;border-radius:12px;background:#26272b;color:var(--screen-ink);height:62px;font-family:var(--disp);font-size:22px;letter-spacing:.06em}
+.pad:active,.pad.hit{background:#e3b24d;color:#111214;transform:translateY(2px);border-bottom-width:2px}
+.phone .out{font-family:var(--mono);font-size:13px;color:#a7efb0;margin-top:12px;min-height:1.3em;text-align:center}
+
+/* timing demo */
+.track{position:relative;height:54px;background:#121316;border:1px solid #2b2c30;border-radius:8px;overflow:hidden}
+.zone{position:absolute;top:0;bottom:0;background:rgba(126,224,138,.22);border-left:2px solid #7ee08a;border-right:2px solid #7ee08a}
+.mark{position:absolute;top:6px;bottom:6px;width:6px;border-radius:3px;background:var(--led);box-shadow:0 0 10px var(--led)}
+.score{display:flex;gap:18px;align-items:center;margin-top:12px;font-family:var(--mono);font-size:13px;color:var(--screen-ink)}
+.score b{font-family:var(--disp);font-size:28px;font-weight:400;letter-spacing:.05em;color:#fff;margin-left:4px}
+.stopbtn{appearance:none;font:inherit;cursor:pointer;background:#ece9e1;color:#111214;font-weight:700;padding:10px 22px;border-radius:9px;border:0;border-bottom:4px solid #8f8c82;margin-left:auto}
+.stopbtn:active{transform:translateY(2px);border-bottom-width:2px}
+
+/* footer + counter */
+.foot{background:#000;color:var(--screen-ink);margin-top:0;border-top:1px solid #2a2b2e}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:16px 36px;align-items:center;justify-content:space-between;padding-top:22px;padding-bottom:24px}
+.legal{font-size:14px;color:var(--screen-dim);max-width:60ch;line-height:1.5}
+.legal b{color:var(--screen-ink)}
+.legal a{color:var(--screen-ink)}
+.legal nav{margin-top:6px;display:flex;gap:16px;flex-wrap:wrap}
+.counter{display:flex;align-items:center;gap:14px}
+.counter .lab{font-family:var(--mono);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--screen-dim);text-align:right;line-height:1.35}
+.digits{display:flex;gap:3px;background:#000;border:1px solid #34353a;border-radius:7px;padding:6px 8px}
+.digits i{font-style:normal;font-family:'VT323','Share Tech Mono',ui-monospace,monospace;font-size:34px;line-height:1;color:var(--led);text-shadow:0 0 8px rgba(255,178,30,.55);background:#111;border-radius:3px;padding:2px 5px 0;min-width:22px;text-align:center}
+
+/* no-js: show everything */
+@media (max-width:860px){
+  .hero .wrap{grid-template-columns:1fr}
+  .hero-logo{width:240px;order:-1;justify-self:start}
+  .pane .cols{grid-template-columns:1fr}
+  .key{width:calc(25vw - 20px);min-width:68px;max-width:84px}
+  .keys{gap:14px 18px}
+  .grp{width:100%}
+  .counter{flex-wrap:wrap}.counter .lab{text-align:left}
+  .top .where{display:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.key{transition:none}}
+</style>
 </head>
 <body>
-<a class="skip" href="#content">Skip to content</a>
-<div class="signal" aria-hidden="true"></div>
-<header class="masthead">
-  <div class="bar">
-    <a class="brand" href="/" aria-label="F-Keys Creative, home"><img class="mark" src="/assets/fkeys-creative-mark-96.webp" width="48" height="48" alt=""><span class="wm">F<i>-</i>Keys</span><span class="wm2">Creative</span></a>
-    <nav class="primary" aria-label="Main"><a href="/#businesses">Businesses</a><a href="/about.html">Record</a><a href="/contact.html">Contact</a><a class="cta" href="/intake/">Start a website</a></nav>
+<a class="skip" href="#row">Skip to the function row</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="F-Keys Creative, home"><img src="/assets/fkeys-creative-mark-256.png" width="52" height="52" alt=""><span><b>F-KEYS CREATIVE</b><small>TECHNOLOGY STUDIO</small></span></a>
+    <span class="where">PUNTA GORDA, FLORIDA</span>
   </div>
 </header>
 
-<div class="frame solo">
-  <main id="content" class="content app-home home">
-<div class="land">
 <section class="hero">
-  <div class="hero-copy">
-    <h1 class="eyebrow">F-Keys Creative LLC · Punta Gorda, Florida</h1>
-    <p class="big">Websites, record checks, training and color&nbsp;accessibility.</p>
-    <p class="lede">Each business below says what it does, who it is for, what it costs and where to start.</p>
-    <p class="ctas"><a class="go" href="/intake/">Start a website</a><a class="go2" href="#businesses">The businesses</a></p>
+  <div class="wrap">
+    <div>
+      <h1 class="eyebrow">F-Keys Creative LLC · Punta Gorda, Florida</h1>
+      <p class="headline"><span>Simulation. <em>F1</em></span><span>Accessibility. <em>F2</em></span><span class="bridge">Games. <em>F3</em></span></p>
+      <p class="lede">Training simulators and accessible input tools, built the way games are built.</p>
+    </div>
+    <div class="hero-logo"><img src="/assets/fkeys-creative-mark-512.png" width="400" height="400" alt="F-Keys Creative logo: the name in stone letters inside a ring, with a script F running through it."></div>
   </div>
-  <img class="seal" src="/assets/fkeys-creative-mark-512.webp" width="512" height="512" alt="F-Keys Creative" fetchpriority="high">
 </section>
 
-<section class="three" aria-labelledby="businesses">
-  <h2 id="businesses">The businesses</h2>
-  <div class="cks"><article class="ck"><p class="ck-k">Websites for local business</p><h3>Websites</h3><p class="ck-w">For a business that needs a site, or a better one.</p><p>A site built, hosted and kept running, with three small edits and a call of up to twenty-five minutes each month. One page is $40 + $20 a month. Already have a site: a $50 written audit, taken off the build if you order one within 30 days.</p><p class="ck-p">$100 + $75 a month</p><p class="ck-l"><a class="ck-a" href="/intake/">Start a website</a><a class="ck-a" href="/audit/">Order an audit, $50</a></p></article><article class="ck"><p class="ck-k">House check</p><h3>Lotfile</h3><p class="ck-w">Before you make an offer.</p><p>A Florida listing, line by line, against the public record: permits, flood zone, sales, what is owed. Every fact names its source and the date it was read.</p><p class="ck-p">$29.99 a report</p><p class="ck-l"><a class="ck-a" href="https://lotfile.f-keys.com" rel="noopener">Check a house</a></p></article><article class="ck"><p class="ck-k">Reference check</p><h3>Epistemend</h3><p class="ck-w">Before you submit.</p><p>Paste a bibliography. Find out which references are real, which cannot be found, and which were retracted, with a corrected list back.</p><p class="ck-p">$5 / $25</p><p class="ck-l"><a class="ck-a" href="https://epistemend.org" rel="noopener">Check references</a></p></article><article class="ck"><p class="ck-k">Warehouse loading training</p><h3>LOCK IN</h3><p class="ck-w">For CTE programs, trade schools and warehouse teams.</p><p>A freight loading simulator where weight distribution, axle limits and stack integrity are the lesson. Free to play, with no account. Instructors follow a crew on the dashboard; a program license adds every student and the CSV export.</p><p class="ck-p">Free to play · site license $1,950 a year</p><p class="ck-l"><a class="ck-a" href="https://trailer-load.com/programs/" rel="noopener">Pricing and pilots</a><a class="ck-a" href="https://trailer-load.com/" rel="noopener">Play it</a></p></article><article class="ck"><p class="ck-k">Phone as a control surface</p><h3>RemapWrap</h3><p class="ck-w">For your own desk, a school or an office.</p><p>Turn the phone in your hand into a drag-and-drop control surface that fires real keystrokes on your computer. No app to install and no hardware to buy. Free for your own computers; use inside a business, a school or another organization is licensed.</p><p class="ck-p">Free · alpha 0.1.0</p><p class="ck-l"><a class="ck-a" href="/remapwrap/">See RemapWrap</a><a class="ck-a" href="/Docs.html">Setup guide</a></p></article><article class="ck"><p class="ck-k">Color accessibility</p><h3>OpticQuiz</h3><p class="ck-w">For designers, developers and colorblind readers.</p><p>Free online vision tests, and a color platform built on one published method: check a palette, fix it, and correct color live in the browser, on Windows or through a phone camera. An API and npm and PyPI packages carry the same engine. A palette check read by a person, with a written report, is $25.</p><p class="ck-p">Tests free · palette check $25</p><p class="ck-l"><a class="ck-a" href="https://opticquiz.com" rel="noopener">Open OpticQuiz</a><a class="ck-a" href="/palette-check/">Order a palette check, $25</a></p></article></div>
-</section>
+<main id="row" class="rowsec">
+  <div class="wrap">
+    <div class="rowhead">
+      <h2>One row of keys</h2>
+      <p>Press one.</p>
+    </div>
 
-<section class="reg" aria-labelledby="h-reg">
-  <h2 id="h-reg">Registered to do the work</h2>
-  <dl>
-    <div><dt>Company</dt><dd>F-Keys Creative LLC, Florida</dd></div>
-    <div><dt>Federal registration</dt><dd>SAM.gov active, all awards</dd></div>
-    <div><dt>UEI</dt><dd>VX5TBUJSHAS5</dd></div>
-    <div><dt>CAGE</dt><dd>25Y16</dd></div>
-    <div><dt>Primary NAICS</dt><dd>541511, custom computer programming</dd></div>
-    <div><dt>Size</dt><dd>Small business</dd></div>
-    <div><dt>Custom work</dt><dd>Software and data work, quoted per job</dd></div>
-  </dl>
-  <p class="more"><a href="/contact.html">Ask for a quote or the capability statement</a></p>
-</section>
+    <div class="board">
+      <div class="keys" role="tablist" aria-label="Studio function row">
+        <div class="grp"><i>Focus</i><div>
+          <button class="key" role="tab" id="t-f1" aria-controls="p-f1" aria-selected="true"><span class="n">F1</span><span class="l">SIM</span></button>
+          <button class="key" role="tab" id="t-f2" aria-controls="p-f2" aria-selected="false" tabindex="-1"><span class="n">F2</span><span class="l">ACCESS</span></button>
+          <button class="key" role="tab" id="t-f3" aria-controls="p-f3" aria-selected="false" tabindex="-1"><span class="n">F3</span><span class="l">PLAY</span></button>
+        </div></div>
+        <div class="grp" id="businesses"><i>Other services</i><div>
+          <button class="key" role="tab" id="t-f4" aria-controls="p-f4" aria-selected="false" tabindex="-1"><span class="n">F4</span><span class="l">SITES</span></button>
+          <button class="key" role="tab" id="t-f5" aria-controls="p-f5" aria-selected="false" tabindex="-1"><span class="n">F5</span><span class="l">AUDIT</span></button>
+          <button class="key" role="tab" id="t-f6" aria-controls="p-f6" aria-selected="false" tabindex="-1"><span class="n">F6</span><span class="l">LOTFILE</span></button>
+          <button class="key" role="tab" id="t-f7" aria-controls="p-f7" aria-selected="false" tabindex="-1"><span class="n">F7</span><span class="l">REFS</span></button>
+          <button class="key" role="tab" id="t-f8" aria-controls="p-f8" aria-selected="false" tabindex="-1"><span class="n">F8</span><span class="l">COLOR</span></button>
+          <button class="key" role="tab" id="t-f9" aria-controls="p-f9" aria-selected="false" tabindex="-1"><span class="n">F9</span><span class="l">BUILD</span></button>
+        </div></div>
+        <div class="grp"><i>Company</i><div>
+          <button class="key" role="tab" id="t-f10" aria-controls="p-f10" aria-selected="false" tabindex="-1"><span class="n">F10</span><span class="l">REG</span></button>
+          <button class="key" role="tab" id="t-f11" aria-controls="p-f11" aria-selected="false" tabindex="-1"><span class="n">F11</span><span class="l">RECORD</span></button>
+          <button class="key" role="tab" id="t-f12" aria-controls="p-f12" aria-selected="false" tabindex="-1"><span class="n">F12</span><span class="l">TALK</span></button>
+        </div></div>
+      </div>
+    </div>
 
-<section class="kept" aria-labelledby="h-kept">
-  <div>
-    <h2 id="h-kept">Accepted upstream</h2>
-    <p>Accessibility fixes, reviewed and merged by the projects' maintainers.</p>
+    <div class="screen" aria-live="polite">
+      <div class="bar"><span class="dot" aria-hidden="true"></span><span class="path" id="path">F1 · SIMULATION</span></div>
+
+      <section class="pane on" id="p-f1" role="tabpanel" aria-labelledby="t-f1" data-path="F1 · SIMULATION">
+        <div class="cols">
+          <div>
+            <p class="k">Simulation <span class="pill live">Live</span></p>
+            <h3>LOCK IN</h3>
+            <p>A freight loading simulator. Weight distribution, axle limits and stack integrity are the lesson. Instructors follow a crew on the dashboard.</p>
+            <p>Free to play, no account. Site license $1,950 a year.</p>
+            <a class="go" href="https://trailer-load.com/" rel="noopener">Play it</a><a class="go2" href="https://trailer-load.com/programs/" rel="noopener">Pricing and pilots</a>
+          </div>
+          <div class="vis"><canvas id="cv-sim" width="440" height="270" aria-label="Illustration: boxes stacking into a trailer wall" role="img"></canvas><p class="cap">Illustration.</p></div>
+        </div>
+      </section>
+
+      <section class="pane" id="p-f2" role="tabpanel" aria-labelledby="t-f2" data-path="F2 · ACCESSIBILITY">
+        <div class="cols">
+          <div>
+            <p class="k">Accessibility <span class="pill alpha">Alpha 0.1.0</span></p>
+            <h3>RemapWrap</h3>
+            <p>Your phone as the extra row of keys. Controls a PC; nothing to install on the phone. The Bridge, hardware for computers where nothing can be installed, is in design.</p>
+            <p>Free for your own computers. Use inside a business, school or other organization is licensed.</p>
+            <a class="go" href="/remapwrap/">See RemapWrap</a><a class="go2" href="/Docs.html">Setup guide</a>
+          </div>
+          <div class="vis">
+            <div class="phone"><div class="notch"></div>
+              <div class="pads"><button class="pad" data-k="f1" type="button">SIM</button><button class="pad" data-k="f2" type="button">ACCESS</button><button class="pad" data-k="f3" type="button">PLAY</button><button class="pad" data-k="f12" type="button">TALK</button></div>
+              <p class="out" id="phone-out" aria-live="polite">Tap a key.</p>
+            </div>
+            <p class="cap">Tap the phone.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="pane" id="p-f3" role="tabpanel" aria-labelledby="t-f3" data-path="F3 · GAMES">
+        <div class="cols">
+          <div>
+            <p class="k">Games <span class="pill live">Live</span> <span class="pill">In development</span></p>
+            <h3>The arcade</h3>
+            <p>Island games, browser games and Discord activities. A strategy game in development.</p>
+          </div>
+          <div class="vis">
+            <div class="track" id="track"><div class="zone" id="zone"></div><div class="mark" id="mark"></div></div>
+            <div class="score"><span>Streak<b id="streak">0</b></span><span>Best<b id="best">0</b></span><button class="stopbtn" id="stop" type="button">STOP</button></div>
+            <p class="cap">Stop it in the green. Space works.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="pane" id="p-f4" role="tabpanel" aria-labelledby="t-f4" data-path="F4 · WEBSITES">
+        <div class="cols one"><div>
+          <p class="k">Other services</p><h3>Websites</h3>
+          <p>Built, hosted and kept running, with three small edits and a call of up to twenty-five minutes each month. One page is $40 + $20 a month.</p>
+          <p class="price">$100 + $75 a month</p>
+          <a class="go" href="/intake/">Start a website</a>
+        </div></div>
+      </section>
+
+      <section class="pane" id="p-f5" role="tabpanel" aria-labelledby="t-f5" data-path="F5 · WEBSITE AUDIT">
+        <div class="cols one"><div>
+          <p class="k">Other services</p><h3>Website audit</h3>
+          <p>A written report: what is broken, what it costs you, what to fix. Three business days. Taken off the build if you order a site within 30 days.</p>
+          <p class="price">$50</p>
+          <a class="go" href="/audit/">Order an audit</a>
+        </div></div>
+      </section>
+
+      <section class="pane" id="p-f6" role="tabpanel" aria-labelledby="t-f6" data-path="F6 · LOTFILE">
+        <div class="cols one"><div>
+          <p class="k">Other services</p><h3>Lotfile</h3>
+          <p>A Florida listing against the public record: permits, flood zone, sales, what is owed. Every fact names its source and date.</p>
+          <p class="price">$29.99 a report</p>
+          <a class="go" href="https://lotfile.f-keys.com" rel="noopener">Check a house</a>
+        </div></div>
+      </section>
+
+      <section class="pane" id="p-f7" role="tabpanel" aria-labelledby="t-f7" data-path="F7 · EPISTEMEND">
+        <div class="cols one"><div>
+          <p class="k">Other services</p><h3>Epistemend</h3>
+          <p>Which references are real, missing or retracted. Corrected list back.</p>
+          <p class="price">$5 / $25</p>
+          <a class="go" href="https://epistemend.org" rel="noopener">Check references</a>
+        </div></div>
+      </section>
+
+      <section class="pane" id="p-f8" role="tabpanel" aria-labelledby="t-f8" data-path="F8 · OPTICQUIZ">
+        <div class="cols one"><div>
+          <p class="k">Other services</p><h3>OpticQuiz</h3>
+          <p>Free online vision tests, and a color platform on one published method: check a palette, fix it, correct color live. API, npm and PyPI packages. A palette check read by a person, with a written report, is $25.</p>
+          <a class="go" href="/palette-check/">Order a palette check, $25</a>
+          <a class="go2" href="https://opticquiz.com" rel="noopener">Open OpticQuiz</a>
+        </div></div>
+      </section>
+
+      <section class="pane" id="p-f9" role="tabpanel" aria-labelledby="t-f9" data-path="F9 · ENGINEERING">
+        <div class="cols one"><div>
+          <p class="k">Other services</p><h3>Engineering</h3>
+          <p>Software and data work, quoted per job.</p>
+          <p class="price">Quoted per job</p>
+          <a class="go" href="/contact.html">Ask for a quote</a>
+        </div></div>
+      </section>
+
+      <section class="pane" id="p-f10" role="tabpanel" aria-labelledby="t-f10" data-path="F10 · REGISTRATION">
+        <div class="cols one"><div>
+          <p class="k">Company</p><h3>Registered</h3>
+          <dl class="reg">
+            <dt>Company</dt><dd>F-Keys Creative LLC, Florida</dd>
+            <dt>Federal</dt><dd>SAM.gov active, all awards</dd>
+            <dt>UEI</dt><dd>VX5TBUJSHAS5</dd>
+            <dt>CAGE</dt><dd>25Y16</dd>
+            <dt>NAICS</dt><dd>541511, custom computer programming</dd>
+            <dt>Size</dt><dd>Small business</dd>
+          </dl>
+          <p class="up"><b>Merged upstream.</b> Accessibility fixes: curl, 2026-11-02. Caddy, 2026-11-04.</p>
+          <a class="go" href="/contact.html">Capability statement</a>
+          <a class="go2" href="/about.html">The record</a>
+        </div></div>
+      </section>
+
+      <section class="pane" id="p-f11" role="tabpanel" aria-labelledby="t-f11" data-path="F11 · RECORD">
+        <div class="cols one"><div>
+          <p class="k">Company</p><h3>The record</h3>
+          <p>Merged fixes and published work, with every link.</p>
+          <a class="go" href="/about.html">Open the record</a>
+        </div></div>
+      </section>
+
+      <section class="pane" id="p-f12" role="tabpanel" aria-labelledby="t-f12" data-path="F12 · TALK">
+        <div class="cols one"><div>
+          <p class="k">Company</p><h3>Talk</h3>
+          <p class="price"><a href="mailto:hello@f-keys.com" style="text-decoration:none">hello@f-keys.com</a></p>
+          <a class="go" href="/contact.html">Contact page</a>
+        </div></div>
+      </section>
+    </div>
   </div>
-  <ul class="merged"><li><b>curl</b> Alt text for the project&#x27;s home page, merged 2026-11-02.</li><li><b>Caddy</b> Alt text and a language attribute for the web server&#x27;s site, merged 2026-11-04.</li></ul>
-  <p class="more"><a href="/about.html">The record, with every link</a></p>
-</section>
+</main>
 
-</div>
-  </main>
-</div>
-<footer class="sitefoot">
-  <div class="in">
-    <nav aria-label="More of this site">
-      <a href="/#businesses">Businesses</a>
-      <a href="/about.html">Record</a>
-      <a href="/contact.html">Contact</a>
-      <a href="/privacy.html">Privacy</a>
-    </nav>
-    <p class="legal"><b>F-Keys Creative LLC</b>, a Florida limited liability
-    company, document L26000436157. Punta Gorda, Florida.
-    <!--email_off--><a href="mailto:hello@f-keys.com">hello@f-keys.com</a><!--/email_off--></p>
-    
+<footer class="foot">
+  <div class="wrap">
+    <div class="legal">
+      <b>F-Keys Creative LLC</b>, a Florida limited liability company, document L26000436157. Punta Gorda, Florida.
+      <nav aria-label="More of this site"><a href="/about.html">Record</a><a href="/contact.html">Contact</a><a href="/privacy.html">Privacy</a></nav>
+    </div>
+    <div class="counter" role="status">
+      <div class="lab">Visits, all time<br><span id="since">bots included</span></div>
+      <div class="digits" id="digits" aria-label="Visit count"><i>-</i><i>-</i><i>-</i><i>-</i><i>-</i><i>-</i><i>-</i></div>
+    </div>
   </div>
 </footer>
+
+<script>
+(function(){
+document.documentElement.classList.add('js');
+var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
+var panes=tabs.map(function(t){return document.getElementById(t.getAttribute('aria-controls'))});
+var path=document.getElementById('path');
+function show(i,focus,noHash){
+  tabs.forEach(function(t,j){var on=i===j;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;panes[j].classList.toggle('on',on)});
+  path.textContent=panes[i].getAttribute('data-path');
+  if(focus)tabs[i].focus();
+  if(!noHash&&history.replaceState)history.replaceState(null,'','#f'+(i+1));
+  if(i===0)simStart();else simStop();
+  if(i===2)gameStart();else gameStop();
+}
+tabs.forEach(function(t,i){
+  t.addEventListener('click',function(){show(i)});
+  t.addEventListener('keydown',function(e){
+    var n=-1;
+    if(e.key==='ArrowRight')n=(i+1)%tabs.length;
+    else if(e.key==='ArrowLeft')n=(i+tabs.length-1)%tabs.length;
+    else if(e.key==='Home')n=0;else if(e.key==='End')n=tabs.length-1;
+    if(n>=0){e.preventDefault();show(n,true)}
+  });
+});
+
+/* F1: boxes stacking into a trailer wall (illustration) */
+var calm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var sim=document.getElementById('cv-sim'),sx=sim.getContext('2d');
+var COLS=14,ROWS=8,CW=sim.width/COLS,CH=(sim.height-26)/ROWS,hts,cur,simT=null,tone=['#8d8f94','#a9a49a','#6f727a','#b8893a','#c9c5bb'];
+function simReset(){hts=[];for(var c=0;c<COLS;c++)hts.push(0);cur=null;sealT=0}
+var sealT=0;
+function pick(){
+  var w=1+Math.floor(Math.random()*3),best=1e9,bx=0,top;
+  for(var x=0;x<=COLS-w;x++){var m=0;for(var k=0;k<w;k++)m=Math.max(m,hts[x+k]);
+    var holes=0;for(var k2=0;k2<w;k2++)holes+=m-hts[x+k2];
+    var sc=holes*3+m+x*.01;if(sc<best){best=sc;bx=x;top=m}}
+  if(top>=ROWS)return null;
+  return{x:bx,w:w,row:top,y:-CH,c:tone[Math.floor(Math.random()*tone.length)]};
+}
+function drawSim(){
+  sx.fillStyle='#121316';sx.fillRect(0,0,sim.width,sim.height);
+  sx.strokeStyle='#2b2c30';sx.lineWidth=1;
+  for(var r=0;r<=ROWS;r++){var y=sim.height-26-r*CH;sx.beginPath();sx.moveTo(0,y);sx.lineTo(sim.width,y);sx.stroke()}
+  sx.fillStyle='#34353a';sx.fillRect(0,sim.height-26,sim.width,26);
+  sx.fillStyle='#c2bfb6';sx.font='13px Space Mono, monospace';sx.fillText('TRAILER FLOOR',10,sim.height-9);
+  stack.forEach(function(b){box(b.x,b.row,b.w,b.c,0)});
+  if(cur)box(cur.x,0,cur.w,cur.c,cur.y,true);
+  if(sealT>0){sx.fillStyle='rgba(23,24,27,.78)';sx.fillRect(0,0,sim.width,sim.height-26);sx.fillStyle='#ffd58a';sx.font='28px Bebas Neue, Impact, sans-serif';sx.textAlign='center';sx.fillText('WALL SEALED',sim.width/2,sim.height/2-6);sx.textAlign='left'}
+}
+var stack=[];
+function box(x,row,w,c,ypx,free){
+  var px=x*CW+2,wd=w*CW-4,y=free?ypx:sim.height-26-(row+1)*CH+2;
+  sx.fillStyle=c;sx.fillRect(px,y,wd,CH-4);
+  sx.fillStyle='rgba(255,255,255,.16)';sx.fillRect(px,y,wd,3);
+  sx.strokeStyle='rgba(0,0,0,.45)';sx.strokeRect(px+.5,y+.5,wd-1,CH-5);
+}
+function simStep(){
+  if(sealT>0){sealT--;if(sealT===0){stack=[];simReset()}drawSim();return}
+  if(!cur){cur=pick();if(!cur){sealT=40;drawSim();return}}
+  var ty=sim.height-26-(cur.row+1)*CH+2;cur.y+=Math.max(5,(ty-cur.y)*.18);
+  if(cur.y>=ty-.5){for(var k=0;k<cur.w;k++)hts[cur.x+k]=cur.row+1;stack.push(cur);cur=null}
+  drawSim();
+}
+function simStart(){if(simT)return;simReset();stack=[];if(calm){for(var n=0;n<40;n++){var p=pick();if(!p)break;for(var k=0;k<p.w;k++)hts[p.x+k]=p.row+1;stack.push(p)}drawSim();return}simT=setInterval(simStep,45)}
+function simStop(){clearInterval(simT);simT=null}
+
+/* F2: the phone answers on the row */
+var out=document.getElementById('phone-out');
+[].slice.call(document.querySelectorAll('.pad')).forEach(function(p){
+  p.addEventListener('click',function(){
+    var k=document.getElementById('t-'+p.getAttribute('data-k'));
+    k.classList.add('flash');out.textContent='sent: '+p.getAttribute('data-k').toUpperCase();
+    setTimeout(function(){k.classList.remove('flash')},320);
+  });
+});
+
+/* F3: a timing loop */
+var track=document.getElementById('track'),mark=document.getElementById('mark'),zone=document.getElementById('zone');
+var streak=0,best=0,pos=0,dir=1,speed=.9,zx=.4,zw=.16,gT=null,live=false;
+function setZone(){zx=.08+Math.random()*(.84-zw);zone.style.left=(zx*100)+'%';zone.style.width=(zw*100)+'%'}
+function gTick(){pos+=dir*speed*.012;if(pos>=1){pos=1;dir=-1}if(pos<=0){pos=0;dir=1}mark.style.left='calc('+(pos*100)+'% - 3px)'}
+function gameStart(){live=true;setZone();pos=0;if(calm){mark.style.left='50%';return}if(!gT)gT=setInterval(gTick,16)}
+function gameStop(){live=false;clearInterval(gT);gT=null}
+function hit(){
+  if(!live)return;
+  var ok=pos>=zx&&pos<=zx+zw;
+  if(ok){streak++;if(streak>best)best=streak;speed=Math.min(2.6,.9+streak*.14);zw=Math.max(.07,.16-streak*.008)}else{streak=0;speed=.9;zw=.16}
+  document.getElementById('streak').textContent=streak;document.getElementById('best').textContent=best;setZone();
+}
+document.getElementById('stop').addEventListener('click',hit);
+document.addEventListener('keydown',function(e){if(live&&(e.key===' '||e.code==='Space')&&e.target.tagName!=='BUTTON'){e.preventDefault();hit()}});
+
+/* start on the key in the address, else F1 */
+var m=/^#f(\d{1,2})$/.exec(location.hash),start=m?Math.min(12,Math.max(1,+m[1]))-1:(location.hash==='#businesses'?3:0);
+show(start,false,true);
+
+/* visitor counter: all time, bots included, counted at the server */
+fetch('/api/visits',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
+  var s=String(d.count);while(s.length<7)s='0'+s;
+  var el=document.getElementById('digits');el.innerHTML=s.split('').map(function(c){return '<i>'+c+'</i>'}).join('');
+  el.setAttribute('aria-label','Visit count '+d.count);
+  if(d.since)document.getElementById('since').textContent='since '+d.since+', bots included';
+}).catch(function(){document.getElementById('since').textContent='counter offline'});
+})();
+</script>
 </body>
 </html>

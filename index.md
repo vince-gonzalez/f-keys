@@ -1,6 +1,6 @@
-# F-Keys Creative — websites, record checks, training and color accessibility
+# F-Keys Creative — simulation, accessibility and games
 
-> F-Keys Creative LLC, Punta Gorda, Florida: websites for local business, Lotfile house checks, Epistemend reference checks, LOCK IN warehouse training, RemapWrap and OpticQuiz, with prices.
+> F-Keys Creative LLC, Punta Gorda, Florida. Training simulators, accessible input tools and games.
 
 Canonical: https://f-keys.com
 

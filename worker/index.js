@@ -486,6 +486,15 @@ async function serve(request, url, versioned, asked) {
   return withVary(htmlResponse, null);
 }
 
+import { countVisit, visitsResponse, VisitCounter } from "./visits.js";
+export { VisitCounter };
+
 export default {
-  fetch: function (request, env) { return handle(request, env); }
+  fetch: function (request, env, ctx) {
+    if (new URL(request.url).pathname === "/api/visits") {
+      return visitsResponse(env);
+    }
+    countVisit(request, env, ctx);
+    return handle(request, env);
+  }
 };
