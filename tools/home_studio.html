@@ -57,7 +57,6 @@ a{color:inherit}
 .eyebrow{font-family:var(--mono);font-size:13px;letter-spacing:.16em;color:var(--brass);text-transform:uppercase;font-weight:700}
 .headline{font-family:var(--disp);font-weight:400;font-size:clamp(58px,9.4vw,128px);line-height:.9;letter-spacing:.015em;margin:14px 0 22px;color:var(--ink2)}
 .headline span{display:flex;align-items:flex-start;gap:14px}
-.headline em{font-style:normal;font-family:var(--mono);font-size:13px;letter-spacing:.08em;color:var(--ink);background:var(--cap);border:1px solid #5a5c63;border-bottom-width:4px;border-radius:7px;padding:5px 9px 3px;line-height:1.2;margin-top:.22em}
 .headline .bridge{color:var(--brass)}
 .lede{font-size:19px;max-width:46ch;color:var(--ink2)}
 .lede b{font-weight:700}
@@ -69,25 +68,28 @@ a{color:inherit}
 .rowhead{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 24px;margin-bottom:18px}
 .rowhead h2{font-family:var(--disp);font-weight:400;font-size:40px;letter-spacing:.04em;color:var(--ink2);line-height:1}
 .rowhead p{font-family:var(--mono);font-size:13px;color:var(--dim);letter-spacing:.04em}
-.board{background:linear-gradient(#1c1d20,#131416);border:1px solid #2c2d31;border-radius:16px 16px 6px 6px;padding:16px 16px 20px;box-shadow:inset 0 1px 0 #2f3034}
-.keys{display:flex;flex-wrap:wrap;gap:6px 30px;justify-content:center}
-.grp{display:flex;flex-direction:column;gap:7px}
-.grp>i{font-family:var(--mono);font-style:normal;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink2);padding-left:2px}
-.grp>div{display:flex;gap:7px;flex-wrap:wrap}
-.key{appearance:none;font:inherit;cursor:pointer;width:80px;height:76px;border-radius:10px;border:1px solid #060607;
-  background:linear-gradient(var(--cap),var(--cap-lo));color:var(--ink);
-  box-shadow:0 1px 0 rgba(255,255,255,.16) inset,0 5px 0 #050506,0 8px 12px rgba(0,0,0,.6);
-  display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;padding:8px 9px 8px;text-align:left;position:relative;transition:transform .08s,box-shadow .08s;margin-bottom:5px}
-.key .n{font-family:var(--mono);font-size:13px;color:var(--dim);letter-spacing:.04em}
-.key .l{font-family:var(--disp);font-size:20px;letter-spacing:.06em;line-height:1;color:var(--ink2)}
-.key:hover{transform:translateY(1px);box-shadow:0 1px 0 rgba(255,255,255,.16) inset,0 4px 0 #050506,0 7px 10px rgba(0,0,0,.6)}
-.key[aria-selected=true]{background:linear-gradient(#f0c565,#d9a94a);border-color:#6d4d12;transform:translateY(4px);
-  box-shadow:0 1px 0 #fff0c4 inset,0 1px 0 #050506,0 3px 6px rgba(0,0,0,.6)}
-.key[aria-selected=true] .n{color:#2a1d04}
-.key[aria-selected=true] .l{color:#111214}
-.key[aria-selected=true]::after{content:"";position:absolute;right:9px;top:9px;width:7px;height:7px;border-radius:50%;background:#111214}
-.key.flash{background:linear-gradient(#fff6dc,#f1e2b8);transform:translateY(4px);box-shadow:0 1px 0 #fff inset,0 1px 0 #050506}
-.key.flash .n,.key.flash .l{color:#111214}
+.board{background:linear-gradient(#17181b,#0c0c0e);border:1px solid #2c2d31;border-radius:22px;padding:22px;box-shadow:inset 0 1px 0 #34353a,0 24px 50px rgba(0,0,0,.7)}
+.keys{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.key{appearance:none;font:inherit;cursor:pointer;position:relative;aspect-ratio:1/1;border-radius:16px;border:1px solid #303136;
+  background:radial-gradient(120% 120% at 50% 20%,#232428 0%,#0d0d0f 70%);color:#cfcdc6;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.07),inset 0 -12px 20px rgba(0,0,0,.55),0 3px 0 #000;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:10px 6px 12px;transition:transform .08s,box-shadow .08s,border-color .15s,color .15s}
+.key{min-width:0}
+.key svg{width:44%;height:auto;fill:none;stroke:currentColor;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round}
+.key .l{font-family:var(--mono);font-size:13px;letter-spacing:.12em;line-height:1;color:var(--screen-ink);text-transform:uppercase}
+.key .n{position:absolute;left:11px;top:9px;font-family:var(--mono);font-size:13px;letter-spacing:.04em;color:var(--dim)}
+.key.f{color:var(--brass)}
+.key:hover{border-color:#5a5c63;transform:translateY(1px)}
+.key[aria-selected=true]{border-color:var(--brass);color:#ffd58a;transform:translateY(2px);
+  background:radial-gradient(120% 120% at 50% 20%,#3a2c10 0%,#120d04 72%);
+  box-shadow:inset 0 0 0 1px rgba(224,177,82,.35),inset 0 -12px 20px rgba(0,0,0,.5),0 0 22px rgba(224,177,82,.28),0 1px 0 #000}
+.key[aria-selected=true] .n{color:#ffd58a}
+.key.flash{border-color:#fff6dc;color:#fff6dc;background:radial-gradient(120% 120% at 50% 20%,#5b4a22 0%,#1a1306 72%);transform:translateY(2px)}
+.tile{display:inline-flex;align-items:center;justify-content:center;width:62px;height:62px;border-radius:14px;border:1px solid #303136;
+  background:radial-gradient(120% 120% at 50% 20%,#232428 0%,#0d0d0f 70%);color:var(--ink2);margin-top:.2em;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 3px 0 #000}
+.tile svg{width:60%;height:auto;fill:none;stroke:currentColor;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round}
+.bridge .tile{color:var(--brass);border-color:var(--brass)}
 
 /* the screen */
 .screen{margin-top:22px;background:var(--screen);color:var(--screen-ink);border-radius:12px;border:1px solid #2c2d31;overflow:hidden}
@@ -148,19 +150,25 @@ dl.reg dt{font-family:var(--mono);font-size:13px;letter-spacing:.1em;text-transf
 
 /* no-js: show everything */
 @media (max-width:860px){
+  .keys{grid-template-columns:repeat(4,1fr);gap:10px}
+  .board{padding:14px}
+  .tile{width:48px;height:48px}
   .hero .wrap{grid-template-columns:1fr}
   .hero-logo{width:240px;order:-1;justify-self:start}
   .pane .cols{grid-template-columns:1fr}
-  .key{width:calc(25vw - 20px);min-width:68px;max-width:84px}
-  .keys{gap:14px 18px}
-  .grp{width:100%}
   .counter{flex-wrap:wrap}.counter .lab{text-align:left}
   .top .where{display:none}
+}
+@media (max-width:520px){
+  .keys{grid-template-columns:repeat(3,1fr)}
+  .key .n{display:none}
+  .key .l{letter-spacing:.06em}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.key{transition:none}}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="i-sim" viewBox="0 0 48 48"><rect x="6" y="28" width="12" height="10"/><rect x="18" y="28" width="14" height="10"/><rect x="32" y="28" width="10" height="10"/><rect x="10" y="18" width="14" height="10"/><rect x="24" y="18" width="12" height="10"/><rect x="16" y="8" width="12" height="10"/><path d="M4 41H44"/></symbol><symbol id="i-access" viewBox="0 0 48 48"><rect x="14" y="5" width="20" height="38" rx="4"/><rect x="18" y="12" width="5" height="5" rx="1"/><rect x="25" y="12" width="5" height="5" rx="1"/><rect x="18" y="20" width="5" height="5" rx="1"/><rect x="25" y="20" width="5" height="5" rx="1"/><path d="M21 37H27"/></symbol><symbol id="i-play" viewBox="0 0 48 48"><path d="M10 17h28a6 6 0 0 1 6 6v6a5 5 0 0 1-9 3l-3-4H16l-3 4a5 5 0 0 1-9-3v-6a6 6 0 0 1 6-6z"/><path d="M15 21v6M12 24h6"/><circle cx="32" cy="22" r="1.5"/><circle cx="36" cy="26" r="1.5"/></symbol><symbol id="i-sites" viewBox="0 0 48 48"><rect x="5" y="9" width="38" height="30" rx="3"/><path d="M5 17H43"/><circle cx="10" cy="13" r=".9"/><circle cx="14" cy="13" r=".9"/><path d="M11 24H29M11 30H23"/></symbol><symbol id="i-audit" viewBox="0 0 48 48"><rect x="9" y="6" width="30" height="36" rx="3"/><path d="M15 16l3 3 5-6M27 17H33M15 27l3 3 5-6M27 28H33M15 37H25"/></symbol><symbol id="i-lot" viewBox="0 0 48 48"><path d="M5 22L24 7l19 15"/><path d="M10 20v20h28V20"/><path d="M18 30l4 4 8-9"/></symbol><symbol id="i-refs" viewBox="0 0 48 48"><path d="M8 11H40M8 19H40M8 27H24"/><circle cx="35" cy="34" r="7"/><path d="M31.5 34l2.5 2.5 4.5-5"/></symbol><symbol id="i-color" viewBox="0 0 48 48"><circle cx="18" cy="19" r="10"/><circle cx="30" cy="19" r="10"/><circle cx="24" cy="29" r="10"/></symbol><symbol id="i-build" viewBox="0 0 48 48"><path d="M16 14L6 24l10 10M32 14l10 10-10 10M27 9L21 39"/></symbol><symbol id="i-reg" viewBox="0 0 48 48"><path d="M24 5l15 5v12c0 10-7 17-15 21-8-4-15-11-15-21V10z"/><path d="M17 24l5 5 9-10"/></symbol><symbol id="i-record" viewBox="0 0 48 48"><path d="M10 6h20l8 8v28H10z"/><path d="M30 6v8h8"/><path d="M16 22H32M16 29H32M16 36H25"/></symbol><symbol id="i-talk" viewBox="0 0 48 48"><path d="M8 9h32a2 2 0 0 1 2 2v20a2 2 0 0 1-2 2H22l-9 8v-8H8a2 2 0 0 1-2-2V11a2 2 0 0 1 2-2z"/><circle cx="16" cy="21" r="1.4"/><circle cx="24" cy="21" r="1.4"/><circle cx="32" cy="21" r="1.4"/></symbol></defs></svg>
 <a class="skip" href="#row">Skip to the function row</a>
 
 <header class="top">
@@ -174,7 +182,7 @@ dl.reg dt{font-family:var(--mono);font-size:13px;letter-spacing:.1em;text-transf
   <div class="wrap">
     <div>
       <h1 class="eyebrow">F-Keys Creative LLC · Punta Gorda, Florida</h1>
-      <p class="headline"><span>Simulation. <em>F1</em></span><span>Accessibility. <em>F2</em></span><span class="bridge">Games. <em>F3</em></span></p>
+      <p class="headline"><span>Simulation. <i class="tile" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#i-sim"/></svg></i></span><span>Accessibility. <i class="tile" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#i-access"/></svg></i></span><span class="bridge">Games. <i class="tile" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#i-play"/></svg></i></span></p>
       <p class="lede">Training simulators and accessible input tools, built the way games are built.</p>
     </div>
     <div class="hero-logo"><img src="/assets/fkeys-creative-mark-512.png" width="400" height="400" alt="F-Keys Creative logo: the name in stone letters inside a ring, with a script F running through it."></div>
@@ -189,25 +197,20 @@ dl.reg dt{font-family:var(--mono);font-size:13px;letter-spacing:.1em;text-transf
     </div>
 
     <div class="board">
-      <div class="keys" role="tablist" aria-label="Studio function row">
-        <div class="grp"><i>Focus</i><div>
-          <button class="key" role="tab" id="t-f1" aria-controls="p-f1" aria-selected="true"><span class="n">F1</span><span class="l">SIM</span></button>
-          <button class="key" role="tab" id="t-f2" aria-controls="p-f2" aria-selected="false" tabindex="-1"><span class="n">F2</span><span class="l">ACCESS</span></button>
-          <button class="key" role="tab" id="t-f3" aria-controls="p-f3" aria-selected="false" tabindex="-1"><span class="n">F3</span><span class="l">PLAY</span></button>
-        </div></div>
-        <div class="grp" id="businesses"><i>Other services</i><div>
-          <button class="key" role="tab" id="t-f4" aria-controls="p-f4" aria-selected="false" tabindex="-1"><span class="n">F4</span><span class="l">SITES</span></button>
-          <button class="key" role="tab" id="t-f5" aria-controls="p-f5" aria-selected="false" tabindex="-1"><span class="n">F5</span><span class="l">AUDIT</span></button>
-          <button class="key" role="tab" id="t-f6" aria-controls="p-f6" aria-selected="false" tabindex="-1"><span class="n">F6</span><span class="l">LOTFILE</span></button>
-          <button class="key" role="tab" id="t-f7" aria-controls="p-f7" aria-selected="false" tabindex="-1"><span class="n">F7</span><span class="l">REFS</span></button>
-          <button class="key" role="tab" id="t-f8" aria-controls="p-f8" aria-selected="false" tabindex="-1"><span class="n">F8</span><span class="l">COLOR</span></button>
-          <button class="key" role="tab" id="t-f9" aria-controls="p-f9" aria-selected="false" tabindex="-1"><span class="n">F9</span><span class="l">BUILD</span></button>
-        </div></div>
-        <div class="grp"><i>Company</i><div>
-          <button class="key" role="tab" id="t-f10" aria-controls="p-f10" aria-selected="false" tabindex="-1"><span class="n">F10</span><span class="l">REG</span></button>
-          <button class="key" role="tab" id="t-f11" aria-controls="p-f11" aria-selected="false" tabindex="-1"><span class="n">F11</span><span class="l">RECORD</span></button>
-          <button class="key" role="tab" id="t-f12" aria-controls="p-f12" aria-selected="false" tabindex="-1"><span class="n">F12</span><span class="l">TALK</span></button>
-        </div></div>
+      <span id="businesses"></span>
+      <div class="keys" role="tablist" aria-label="Studio keys">
+        <button class="key f" role="tab" id="t-f1" aria-controls="p-f1" aria-selected="true" aria-label="F1 SIM"><span class="n" aria-hidden="true">F1</span><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-sim"/></svg><span class="l">SIM</span></button>
+        <button class="key f" role="tab" id="t-f2" aria-controls="p-f2" aria-selected="false" tabindex="-1" aria-label="F2 ACCESS"><span class="n" aria-hidden="true">F2</span><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-access"/></svg><span class="l">ACCESS</span></button>
+        <button class="key f" role="tab" id="t-f3" aria-controls="p-f3" aria-selected="false" tabindex="-1" aria-label="F3 PLAY"><span class="n" aria-hidden="true">F3</span><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-play"/></svg><span class="l">PLAY</span></button>
+        <button class="key" role="tab" id="t-f4" aria-controls="p-f4" aria-selected="false" tabindex="-1" aria-label="F4 SITES"><span class="n" aria-hidden="true">F4</span><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-sites"/></svg><span class="l">SITES</span></button>
+        <button class="key" role="tab" id="t-f5" aria-controls="p-f5" aria-selected="false" tabindex="-1" aria-label="F5 AUDIT"><span class="n" aria-hidden="true">F5</span><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-audit"/></svg><span class="l">AUDIT</span></button>
+        <button class="key" role="tab" id="t-f6" aria-controls="p-f6" aria-selected="false" tabindex="-1" aria-label="F6 LOTFILE"><span class="n" aria-hidden="true">F6</span><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-lot"/></svg><span class="l">LOTFILE</span></button>
+        <button class="key" role="tab" id="t-f7" aria-controls="p-f7" aria-selected="false" tabindex="-1" aria-label="F7 REFS"><span class="n" aria-hidden="true">F7</span><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-refs"/></svg><span class="l">REFS</span></button>
+        <button class="key" role="tab" id="t-f8" aria-controls="p-f8" aria-selected="false" tabindex="-1" aria-label="F8 COLOR"><span class="n" aria-hidden="true">F8</span><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-color"/></svg><span class="l">COLOR</span></button>
+        <button class="key" role="tab" id="t-f9" aria-controls="p-f9" aria-selected="false" tabindex="-1" aria-label="F9 BUILD"><span class="n" aria-hidden="true">F9</span><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-build"/></svg><span class="l">BUILD</span></button>
+        <button class="key" role="tab" id="t-f10" aria-controls="p-f10" aria-selected="false" tabindex="-1" aria-label="F10 REG"><span class="n" aria-hidden="true">F10</span><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-reg"/></svg><span class="l">REG</span></button>
+        <button class="key" role="tab" id="t-f11" aria-controls="p-f11" aria-selected="false" tabindex="-1" aria-label="F11 RECORD"><span class="n" aria-hidden="true">F11</span><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-record"/></svg><span class="l">RECORD</span></button>
+        <button class="key" role="tab" id="t-f12" aria-controls="p-f12" aria-selected="false" tabindex="-1" aria-label="F12 TALK"><span class="n" aria-hidden="true">F12</span><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-talk"/></svg><span class="l">TALK</span></button>
       </div>
     </div>
 
