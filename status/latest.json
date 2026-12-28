@@ -1,18 +1,18 @@
 {
   "cloudflare": {
     "bots_24h": {
-      "AI Assistant": 81,
-      "AI Crawler": 338,
-      "AI Search": 81,
+      "AI Assistant": 80,
+      "AI Crawler": 339,
+      "AI Search": 85,
       "Academic Research": 30,
       "Accessibility": 1,
       "Archiver": 2,
       "Monitoring & Analytics": 93,
-      "Page Preview": 5983,
-      "Search Engine Crawler": 2056,
-      "Search Engine Optimization": 398,
+      "Page Preview": 5933,
+      "Search Engine Crawler": 2059,
+      "Search Engine Optimization": 399,
       "Security": 1,
-      "Unverified": 42063
+      "Unverified": 42065
     },
     "bots_error": null,
     "days": 7,
@@ -346,7 +346,7 @@
     }
   },
   "date": "2026-12-28",
-  "generated_at": "2026-12-28 05:40 UTC",
+  "generated_at": "2026-12-28 05:57 UTC",
   "github": [
     {
       "archived": false,
@@ -359,7 +359,7 @@
       "license": null,
       "open_issues": 0,
       "owner": "vince-gonzalez",
-      "pushed_at": "2026-12-27T05:10:33Z",
+      "pushed_at": "2026-12-28T05:42:27Z",
       "repo": "f-keys",
       "size_kb": 79345,
       "stars": 3,
@@ -2055,7 +2055,7 @@
       "zenodo_views": 4168
     }
   ],
-  "mode": "daily",
+  "mode": "weekly",
   "npm": [
     {
       "all_time": 809,
@@ -2515,11 +2515,11 @@
   ],
   "redacted": "GitHub repo traffic is owner-only and lives in the private KPI repo, not here. Cloudflare zones that are not published F-Keys properties are omitted from this file entirely.",
   "summary": {
-    "bot_requests_24h": 51127,
+    "bot_requests_24h": 51087,
     "github_forks": 0,
     "github_repos": 34,
     "github_stars": 52,
-    "median_response_ms": 272,
+    "median_response_ms": 231,
     "npm_all_time": 12483,
     "npm_weekly": 523,
     "open_issues": 1,
@@ -2544,7 +2544,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 285,
+      "ms": 322,
       "name": "f-keys.com",
       "up": true,
       "url": "https://f-keys.com"
@@ -2552,7 +2552,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 230,
+      "ms": 261,
       "name": "opticquiz.com",
       "up": true,
       "url": "https://opticquiz.com"
@@ -2560,7 +2560,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 402,
+      "ms": 224,
       "name": "poticas.com",
       "up": true,
       "url": "https://poticas.com"
@@ -2568,7 +2568,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 144,
+      "ms": 116,
       "name": "5best2buy.com",
       "up": true,
       "url": "https://www.5best2buy.com"
@@ -2576,7 +2576,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 464,
+      "ms": 458,
       "name": "trailer-load.com",
       "up": true,
       "url": "https://trailer-load.com"
@@ -2584,7 +2584,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 277,
+      "ms": 216,
       "name": "tipstreams.com",
       "up": true,
       "url": "https://tipstreams.com"
@@ -2592,7 +2592,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 268,
+      "ms": 220,
       "name": "dogefundme.com",
       "up": true,
       "url": "https://dogefundme.com"
@@ -2600,7 +2600,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 518,
+      "ms": 379,
       "name": "modulign.org",
       "up": true,
       "url": "https://modulign.org"
@@ -2608,7 +2608,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 467,
+      "ms": 418,
       "name": "epistemend.org",
       "up": true,
       "url": "https://epistemend.org"
@@ -2616,7 +2616,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 231,
+      "ms": 225,
       "name": "prompt.f-keys.com",
       "up": true,
       "url": "https://prompt.f-keys.com"
@@ -2624,7 +2624,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 165,
+      "ms": 143,
       "name": "dp.f-keys.com",
       "up": true,
       "url": "https://dp.f-keys.com"
@@ -2632,7 +2632,7 @@
     {
       "code": 200,
       "error": null,
-      "ms": 221,
+      "ms": 238,
       "name": "qv.f-keys.com",
       "up": true,
       "url": "https://qv.f-keys.com"
@@ -2642,36 +2642,12 @@
     "error": null,
     "records": [
       {
-        "downloads": 44,
-        "id": "19643322",
-        "title": "Inter-Rater Reliability of Automated Modulign Standard Classifiers",
-        "unique_downloads": 40,
-        "unique_views": 57,
-        "views": 58
-      },
-      {
-        "downloads": 77,
-        "id": "21866882",
-        "title": "Why Tactic-Level Rates Cannot Attribute Classical Dependencies in Lean",
-        "unique_downloads": 75,
-        "unique_views": 92,
-        "views": 94
-      },
-      {
-        "downloads": 35,
-        "id": "22162430",
-        "title": "Verified Software Assumes What Its Arithmetic Requires: An Axiom Census of Four Rocq Developments",
-        "unique_downloads": 35,
-        "unique_views": 59,
-        "views": 60
-      },
-      {
-        "downloads": 6,
-        "id": "22037150",
-        "title": "Independent US Food Makers: direct-to-consumer producers, with named halal and kosher certifying authorities",
-        "unique_downloads": 6,
-        "unique_views": 58,
-        "views": 61
+        "downloads": 57,
+        "id": "21937797",
+        "title": "Voynichese as a Structured, Positionally Constrained System: A Null-Tested Characterization Across Transcription Traditions",
+        "unique_downloads": 54,
+        "unique_views": 38,
+        "views": 40
       },
       {
         "downloads": 31,
@@ -2682,28 +2658,20 @@
         "views": 11
       },
       {
-        "downloads": 19,
-        "id": "21922825",
-        "title": "The gonzalgo Indexes: standing measurements of what formal mathematical libraries rest on",
-        "unique_downloads": 18,
-        "unique_views": 153,
-        "views": 168
+        "downloads": 6,
+        "id": "22037150",
+        "title": "Independent US Food Makers: direct-to-consumer producers, with named halal and kosher certifying authorities",
+        "unique_downloads": 6,
+        "unique_views": 58,
+        "views": 61
       },
       {
-        "downloads": 45,
-        "id": "21937805",
-        "title": "Currier A and B as Degrees of One System: A Gradient Model of Voynichese Variation",
-        "unique_downloads": 42,
-        "unique_views": 24,
-        "views": 24
-      },
-      {
-        "downloads": 57,
-        "id": "21937797",
-        "title": "Voynichese as a Structured, Positionally Constrained System: A Null-Tested Characterization Across Transcription Traditions",
-        "unique_downloads": 54,
-        "unique_views": 38,
-        "views": 40
+        "downloads": 35,
+        "id": "20013337",
+        "title": "Competitive Context as a Jailbreak Accelerant: Inter-Model Rivalry as a Novel Adversarial Vector in Large Language Model Safety",
+        "unique_downloads": 34,
+        "unique_views": 73,
+        "views": 82
       },
       {
         "downloads": 62,
@@ -2715,27 +2683,19 @@
       },
       {
         "downloads": 36,
-        "id": "19559689",
-        "title": "Public Commitment Document",
-        "unique_downloads": 32,
-        "unique_views": 57,
-        "views": 57
+        "id": "21937801",
+        "title": "One Grammar, a Continuous Register Dial: Section, Locus, and Onset Variation in Voynichese",
+        "unique_downloads": 33,
+        "unique_views": 27,
+        "views": 28
       },
       {
-        "downloads": 31,
-        "id": "21708693",
-        "title": "The added-vector code of the odd-sign construction is maximal in dimensions 20 and 21",
-        "unique_downloads": 29,
-        "unique_views": 114,
-        "views": 121
-      },
-      {
-        "downloads": 12,
-        "id": "21716006",
-        "title": "Exact calculator for Norton's abundancy bound a(j) on odd perfect numbers",
-        "unique_downloads": 11,
-        "unique_views": 54,
-        "views": 55
+        "downloads": 77,
+        "id": "21866882",
+        "title": "Why Tactic-Level Rates Cannot Attribute Classical Dependencies in Lean",
+        "unique_downloads": 75,
+        "unique_views": 92,
+        "views": 94
       },
       {
         "downloads": 28,
@@ -2746,12 +2706,12 @@
         "views": 41
       },
       {
-        "downloads": 36,
-        "id": "21937801",
-        "title": "One Grammar, a Continuous Register Dial: Section, Locus, and Onset Variation in Voynichese",
-        "unique_downloads": 33,
-        "unique_views": 27,
-        "views": 28
+        "downloads": 31,
+        "id": "21708693",
+        "title": "The added-vector code of the odd-sign construction is maximal in dimensions 20 and 21",
+        "unique_downloads": 29,
+        "unique_views": 114,
+        "views": 121
       },
       {
         "downloads": 74,
@@ -2762,28 +2722,12 @@
         "views": 232
       },
       {
-        "downloads": 35,
-        "id": "20013337",
-        "title": "Competitive Context as a Jailbreak Accelerant: Inter-Model Rivalry as a Novel Adversarial Vector in Large Language Model Safety",
-        "unique_downloads": 34,
-        "unique_views": 73,
-        "views": 82
-      },
-      {
-        "downloads": 4,
-        "id": "21311369",
-        "title": "OpticQuiz PPPG \u2014 Procedural Pseudoisochromatic Plate Generator (source code)",
-        "unique_downloads": 4,
-        "unique_views": 71,
-        "views": 75
-      },
-      {
-        "downloads": 46,
-        "id": "21701081",
-        "title": "A certified opaque barrier for the unit disc of length 4.79984937\u2026",
-        "unique_downloads": 44,
-        "unique_views": 85,
-        "views": 87
+        "downloads": 44,
+        "id": "19643322",
+        "title": "Inter-Rater Reliability of Automated Modulign Standard Classifiers",
+        "unique_downloads": 40,
+        "unique_views": 57,
+        "views": 58
       },
       {
         "downloads": 63,
@@ -2802,92 +2746,68 @@
         "views": 118
       },
       {
+        "downloads": 45,
+        "id": "21937805",
+        "title": "Currier A and B as Degrees of One System: A Gradient Model of Voynichese Variation",
+        "unique_downloads": 42,
+        "unique_views": 24,
+        "views": 24
+      },
+      {
+        "downloads": 36,
+        "id": "19559689",
+        "title": "Public Commitment Document",
+        "unique_downloads": 32,
+        "unique_views": 57,
+        "views": 57
+      },
+      {
+        "downloads": 35,
+        "id": "22162430",
+        "title": "Verified Software Assumes What Its Arithmetic Requires: An Axiom Census of Four Rocq Developments",
+        "unique_downloads": 35,
+        "unique_views": 59,
+        "views": 60
+      },
+      {
+        "downloads": 12,
+        "id": "21716006",
+        "title": "Exact calculator for Norton's abundancy bound a(j) on odd perfect numbers",
+        "unique_downloads": 11,
+        "unique_views": 54,
+        "views": 55
+      },
+      {
+        "downloads": 19,
+        "id": "21922825",
+        "title": "The gonzalgo Indexes: standing measurements of what formal mathematical libraries rest on",
+        "unique_downloads": 18,
+        "unique_views": 153,
+        "views": 168
+      },
+      {
+        "downloads": 46,
+        "id": "21701081",
+        "title": "A certified opaque barrier for the unit disc of length 4.79984937\u2026",
+        "unique_downloads": 44,
+        "unique_views": 85,
+        "views": 87
+      },
+      {
+        "downloads": 4,
+        "id": "21311369",
+        "title": "OpticQuiz PPPG \u2014 Procedural Pseudoisochromatic Plate Generator (source code)",
+        "unique_downloads": 4,
+        "unique_views": 71,
+        "views": 75
+      },
+      {
         "downloads": 18,
         "id": "19644043",
         "title": "Version 3.1 Amendment Document",
         "unique_downloads": 18,
         "unique_views": 34,
         "views": 35
-      },
-      {
-        "downloads": 56,
-        "id": "19350848",
-        "title": "The Formal Logic of Modulign",
-        "unique_downloads": 52,
-        "unique_views": 109,
-        "views": 109
-      },
-      {
-        "downloads": 37,
-        "id": "21883964",
-        "title": "Which Constant Is Responsible? Dominator Analysis of Classical Dependence in Mathlib",
-        "unique_downloads": 31,
-        "unique_views": 65,
-        "views": 75
-      },
-      {
-        "downloads": 44,
-        "id": "21937803",
-        "title": "Compositional Reuse and Grade Operators in Voynichese",
-        "unique_downloads": 43,
-        "unique_views": 27,
-        "views": 27
-      },
-      {
-        "downloads": 44,
-        "id": "19642437",
-        "title": "AI-Generated Evidence Admissibility:  A Formal Classification Framework for Synthetic Content",
-        "unique_downloads": 42,
-        "unique_views": 87,
-        "views": 91
-      },
-      {
-        "downloads": 43,
-        "id": "22149628",
-        "title": "Interface Assumptions Are Not Mathematical Assumptions: An Axiom Census of Five Libraries Across Four Proof Systems",
-        "unique_downloads": 43,
-        "unique_views": 91,
-        "views": 92
-      },
-      {
-        "downloads": 131,
-        "id": "23418394",
-        "title": "Pseudoisochromatic plate design type is recoverable from delivered colour and dot geometry alone",
-        "unique_downloads": 127,
-        "unique_views": 47,
-        "views": 48
-      },
-      {
-        "downloads": 28,
-        "id": "21777108",
-        "title": "A congruence obstruction on the Euler prime of an odd perfect number",
-        "unique_downloads": 26,
-        "unique_views": 79,
-        "views": 83
-      },
-      {
-        "downloads": 32,
-        "id": "19726393",
-        "title": "Federated Classification Infrastructure: Registry Governance, Node Architecture, and Decentralized Stewardship for DAG-OR",
-        "unique_downloads": 29,
-        "unique_views": 43,
-        "views": 45
-      },
-      {
-        "downloads": 43,
-        "id": "19642557",
-        "title": "Architecture, Epistemic Enforcement, and Empirical Implementation of a Universal Classification System for Sensor-Heterogeneous Environments",
-        "unique_downloads": 39,
-        "unique_views": 61,
-        "views": 62
-      },
-      {
-        "downloads": 10,
-        "id": "22131388",
-        "title": "THE RECORD: a hash-chained Modulign address ledger of 1,000,000 legal documents",
-        "unique_downloads": 10,
-        "unique_views": 51,
-        "views": 51
       },
       {
         "downloads": 6,
@@ -2904,6 +2824,22 @@
         "unique_downloads": 34,
         "unique_views": 103,
         "views": 114
+      },
+      {
+        "downloads": 44,
+        "id": "19642437",
+        "title": "AI-Generated Evidence Admissibility:  A Formal Classification Framework for Synthetic Content",
+        "unique_downloads": 42,
+        "unique_views": 87,
+        "views": 91
+      },
+      {
+        "downloads": 27,
+        "id": "22541788",
+        "title": "Discretionary-Axiom Reach Is Not Comparable Across Proof Systems: A Cross-Foundation Kernel Census",
+        "unique_downloads": 26,
+        "unique_views": 40,
+        "views": 40
       },
       {
         "downloads": 31,
@@ -2938,12 +2874,60 @@
         "views": 44
       },
       {
+        "downloads": 32,
+        "id": "19726393",
+        "title": "Federated Classification Infrastructure: Registry Governance, Node Architecture, and Decentralized Stewardship for DAG-OR",
+        "unique_downloads": 29,
+        "unique_views": 43,
+        "views": 45
+      },
+      {
+        "downloads": 10,
+        "id": "22131388",
+        "title": "THE RECORD: a hash-chained Modulign address ledger of 1,000,000 legal documents",
+        "unique_downloads": 10,
+        "unique_views": 51,
+        "views": 51
+      },
+      {
+        "downloads": 37,
+        "id": "21883964",
+        "title": "Which Constant Is Responsible? Dominator Analysis of Classical Dependence in Mathlib",
+        "unique_downloads": 31,
+        "unique_views": 65,
+        "views": 75
+      },
+      {
+        "downloads": 44,
+        "id": "21937803",
+        "title": "Compositional Reuse and Grade Operators in Voynichese",
+        "unique_downloads": 43,
+        "unique_views": 27,
+        "views": 27
+      },
+      {
+        "downloads": 56,
+        "id": "19350848",
+        "title": "The Formal Logic of Modulign",
+        "unique_downloads": 52,
+        "unique_views": 109,
+        "views": 109
+      },
+      {
         "downloads": 23,
         "id": "19726994",
         "title": "Modulign: Architecture, Implementation, and Applications of a Dimensional Address Grammar for Observable Reality",
         "unique_downloads": 19,
         "unique_views": 40,
         "views": 43
+      },
+      {
+        "downloads": 43,
+        "id": "19642557",
+        "title": "Architecture, Epistemic Enforcement, and Empirical Implementation of a Universal Classification System for Sensor-Heterogeneous Environments",
+        "unique_downloads": 39,
+        "unique_views": 61,
+        "views": 62
       },
       {
         "downloads": 41,
@@ -2954,12 +2938,28 @@
         "views": 27
       },
       {
-        "downloads": 27,
-        "id": "22541788",
-        "title": "Discretionary-Axiom Reach Is Not Comparable Across Proof Systems: A Cross-Foundation Kernel Census",
+        "downloads": 43,
+        "id": "22149628",
+        "title": "Interface Assumptions Are Not Mathematical Assumptions: An Axiom Census of Five Libraries Across Four Proof Systems",
+        "unique_downloads": 43,
+        "unique_views": 91,
+        "views": 92
+      },
+      {
+        "downloads": 28,
+        "id": "21777108",
+        "title": "A congruence obstruction on the Euler prime of an odd perfect number",
         "unique_downloads": 26,
-        "unique_views": 40,
-        "views": 40
+        "unique_views": 79,
+        "views": 83
+      },
+      {
+        "downloads": 131,
+        "id": "23418394",
+        "title": "Pseudoisochromatic plate design type is recoverable from delivered colour and dot geometry alone",
+        "unique_downloads": 127,
+        "unique_views": 47,
+        "views": 48
       },
       {
         "downloads": 34,
@@ -2986,68 +2986,12 @@
         "views": 21
       },
       {
-        "downloads": 31,
-        "id": "19644070",
-        "title": "On The Record: Toward a Formal Epistemology of Journalistic Attestation",
-        "unique_downloads": 29,
-        "unique_views": 62,
-        "views": 63
-      },
-      {
-        "downloads": 32,
-        "id": "19726226",
-        "title": "The Epistemology of Observation: A Formal Certification Framework for Human and Automated Classifiers in DAG-OR",
-        "unique_downloads": 29,
-        "unique_views": 37,
-        "views": 38
-      },
-      {
-        "downloads": 132,
-        "id": "21937799",
-        "title": "Positional Rigidity in the Voynich Manuscript: Cross-Tradition Replication Without Glyph Mapping",
-        "unique_downloads": 124,
-        "unique_views": 31,
-        "views": 32
-      },
-      {
-        "downloads": 35,
-        "id": "21310578",
-        "title": "A Procedural Method for Generating Pseudoisochromatic Plates in the Browser, and the Calibration Limits of Screen-Based Colour-Vision Screening",
-        "unique_downloads": 32,
-        "unique_views": 205,
-        "views": 224
-      },
-      {
         "downloads": 26,
         "id": "19726407",
         "title": "The Human Attestation Protocol: Confrontation Clause Compliance for Automated Classifications in DAG-OR",
         "unique_downloads": 24,
         "unique_views": 29,
         "views": 31
-      },
-      {
-        "downloads": 57,
-        "id": "19348704",
-        "title": "MODULIGN Standard, A Dimensional Address Grammar for Observable Reality",
-        "unique_downloads": 51,
-        "unique_views": 117,
-        "views": 121
-      },
-      {
-        "downloads": 30,
-        "id": "21629399",
-        "title": "First-Return Walks on Vertex-Transitive Graphs",
-        "unique_downloads": 29,
-        "unique_views": 31,
-        "views": 32
-      },
-      {
-        "downloads": 38,
-        "id": "21618222",
-        "title": "An independent exact verification of an 11948-point kissing configuration in 19 dimensions",
-        "unique_downloads": 37,
-        "unique_views": 40,
-        "views": 40
       },
       {
         "downloads": 26,
@@ -3058,44 +3002,28 @@
         "views": 36
       },
       {
-        "downloads": 33,
-        "id": "21701339",
-        "title": "A machine-checked proof of opacity for a Faber\u2013Mycielski barrier",
-        "unique_downloads": 32,
-        "unique_views": 46,
-        "views": 47
+        "downloads": 38,
+        "id": "21618222",
+        "title": "An independent exact verification of an 11948-point kissing configuration in 19 dimensions",
+        "unique_downloads": 37,
+        "unique_views": 40,
+        "views": 40
       },
       {
-        "downloads": 57,
-        "id": "19351056",
-        "title": "Synthetic Content As Epistemic Category",
-        "unique_downloads": 52,
-        "unique_views": 126,
-        "views": 127
+        "downloads": 30,
+        "id": "21629399",
+        "title": "First-Return Walks on Vertex-Transitive Graphs",
+        "unique_downloads": 29,
+        "unique_views": 31,
+        "views": 32
       },
       {
-        "downloads": 7,
-        "id": "23293585",
-        "title": "d1bench: which Cloudflare D1 write strategy wins, and which limit stops you first",
-        "unique_downloads": 6,
-        "unique_views": 41,
-        "views": 41
-      },
-      {
-        "downloads": 3,
-        "id": "23736765",
-        "title": "LocationHint-Bench: measured placement fidelity of Cloudflare Durable Objects locationHint",
-        "unique_downloads": 3,
-        "unique_views": 16,
-        "views": 17
-      },
-      {
-        "downloads": 4,
-        "id": "23422998",
-        "title": "plateaudit: measuring pseudoisochromatic colour-vision plates from the stimulus a browser actually delivers",
-        "unique_downloads": 4,
-        "unique_views": 10,
-        "views": 10
+        "downloads": 132,
+        "id": "21937799",
+        "title": "Positional Rigidity in the Voynich Manuscript: Cross-Tradition Replication Without Glyph Mapping",
+        "unique_downloads": 124,
+        "unique_views": 31,
+        "views": 32
       },
       {
         "downloads": 16,
@@ -3106,28 +3034,92 @@
         "views": 28
       },
       {
+        "downloads": 3,
+        "id": "23736765",
+        "title": "LocationHint-Bench: measured placement fidelity of Cloudflare Durable Objects locationHint",
+        "unique_downloads": 3,
+        "unique_views": 16,
+        "views": 17
+      },
+      {
+        "downloads": 57,
+        "id": "19351056",
+        "title": "Synthetic Content As Epistemic Category",
+        "unique_downloads": 52,
+        "unique_views": 126,
+        "views": 127
+      },
+      {
+        "downloads": 32,
+        "id": "19726226",
+        "title": "The Epistemology of Observation: A Formal Certification Framework for Human and Automated Classifiers in DAG-OR",
+        "unique_downloads": 29,
+        "unique_views": 37,
+        "views": 38
+      },
+      {
+        "downloads": 35,
+        "id": "21310578",
+        "title": "A Procedural Method for Generating Pseudoisochromatic Plates in the Browser, and the Calibration Limits of Screen-Based Colour-Vision Screening",
+        "unique_downloads": 32,
+        "unique_views": 205,
+        "views": 224
+      },
+      {
+        "downloads": 20,
+        "id": "22030569",
+        "title": "Specialisation Loss: Avoidable Classical Dependence from Correctly-Stated Lemmas",
+        "unique_downloads": 19,
+        "unique_views": 37,
+        "views": 37
+      },
+      {
+        "downloads": 4,
+        "id": "23422998",
+        "title": "plateaudit: measuring pseudoisochromatic colour-vision plates from the stimulus a browser actually delivers",
+        "unique_downloads": 4,
+        "unique_views": 10,
+        "views": 10
+      },
+      {
+        "downloads": 31,
+        "id": "19644070",
+        "title": "On The Record: Toward a Formal Epistemology of Journalistic Attestation",
+        "unique_downloads": 29,
+        "unique_views": 62,
+        "views": 63
+      },
+      {
+        "downloads": 7,
+        "id": "23293585",
+        "title": "d1bench: which Cloudflare D1 write strategy wins, and which limit stops you first",
+        "unique_downloads": 6,
+        "unique_views": 41,
+        "views": 41
+      },
+      {
+        "downloads": 57,
+        "id": "19348704",
+        "title": "MODULIGN Standard, A Dimensional Address Grammar for Observable Reality",
+        "unique_downloads": 51,
+        "unique_views": 117,
+        "views": 121
+      },
+      {
+        "downloads": 33,
+        "id": "21701339",
+        "title": "A machine-checked proof of opacity for a Faber\u2013Mycielski barrier",
+        "unique_downloads": 32,
+        "unique_views": 46,
+        "views": 47
+      },
+      {
         "downloads": 46,
         "id": "19642385",
         "title": "Chain of Custody Formalisation in Digital Forensics: The Modulign ^EVID Architecture as a Registry-Based Evidentiary Framework",
         "unique_downloads": 40,
         "unique_views": 74,
         "views": 76
-      },
-      {
-        "downloads": 205,
-        "id": "21946925",
-        "title": "Voynichometry: analysis code and replication package",
-        "unique_downloads": 203,
-        "unique_views": 36,
-        "views": 37
-      },
-      {
-        "downloads": 25,
-        "id": "22647226",
-        "title": "Half of Mathlib's Choice Is Classical Logic: Unbundling the Axiom-of-Choice Reach of a Formal Library",
-        "unique_downloads": 24,
-        "unique_views": 54,
-        "views": 55
       },
       {
         "downloads": 73,
@@ -3146,11 +3138,19 @@
         "views": 69
       },
       {
-        "downloads": 20,
-        "id": "22030569",
-        "title": "Specialisation Loss: Avoidable Classical Dependence from Correctly-Stated Lemmas",
-        "unique_downloads": 19,
-        "unique_views": 37,
+        "downloads": 25,
+        "id": "22647226",
+        "title": "Half of Mathlib's Choice Is Classical Logic: Unbundling the Axiom-of-Choice Reach of a Formal Library",
+        "unique_downloads": 24,
+        "unique_views": 54,
+        "views": 55
+      },
+      {
+        "downloads": 205,
+        "id": "21946925",
+        "title": "Voynichometry: analysis code and replication package",
+        "unique_downloads": 203,
+        "unique_views": 36,
         "views": 37
       },
       {
