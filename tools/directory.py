@@ -41,10 +41,8 @@ WINGS = [
       ("OpticQuiz Corrector", "The correction app, listed in the Windows package manager.", "live", "/opticquiz/"),
       ("Color tools for developers", "Fail a build when colors collapse for color-blind viewers: a CI check, a palette gate, two local servers.", "pkg", GH + "cvd-action"),
       ("coldHat", "Your rules on any chat. Type one line and the assistant works your way.", "live", "https://coldhat.f-keys.com"),
-      ("WikiPolish", "Grammar scout for Wikipedia. Finds a first edit nobody will revert.", "live", "/wikipolish/"),
       ("Tip widget", "An embeddable tip QR. One script tag; nothing leaves the browser.", "pkg", "https://tipstreams.com/widget/"),
       ("keyjockey", "Guitar tablature to notes: eight tunings, capo offsets, MIDI and frequency.", "pkg", "/keyjockey/"),
-      ("LeadSeer", "Finds the local businesses that still have no website.", "work", "/leadseer/"),
     ]),
     ("Build checks", False, [
       ("a11yhat", "An open WCAG 2.2 accessibility machine.", "pub", GH + "a11yhat"),

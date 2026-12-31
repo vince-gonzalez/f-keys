@@ -107,13 +107,7 @@ CATALOGUE = [
      "The blink version: lunge, dash, counter-tag on an open arena. Code 5571-1708-8987.", "/tagpro/"),
     ("football-friends", "FOOTBALL FRIENDS", "play", "Fortnite island", FORTNITE,
      "Eleven-a-side stadium football. Bots fill every empty spot. Code 5032-7322-4960.", "/football-friends/"),
-    ("fytecraft", "FyteCraft", "play", "Game", ALPHA,
-     "An RTS built around combat rather than base-building. Early, and openly so.", "https://github.com/vince-gonzalez/fytecraft.com"),
 
-    ("wikipolish", "WikiPolish", "tools", "Web tool", READY,
-     "Grammar scout for Wikipedia. Finds a first edit nobody will revert.", "/wikipolish/"),
-    ("leadseer", "LeadSeer", "tools", "Desktop tool", SETUP,
-     "Finds the local businesses that still have no website.", "/leadseer/"),
     ("plumhud", "PlumHUD", "hardware", "Python package", PIP,
      "Miner fleet monitor. Overlay HUD, alerts, and local history.", "/plumhud/"),
 
@@ -138,8 +132,6 @@ CATALOGUE = [
      "Which Cloudflare D1 write strategy wins, and which of its limits stops you first. Measured, not cited.", "/d1bench/"),
 
     # 2026-08-31. Four packages that were live on PyPI with no page here.
-    ("mmforge", "mmforge", "research", "Python package", PIP,
-     "Find avoidable axiom dependencies in Metamath, and build the proofs that remove them.", "/mmforge/"),
     ("loadbearing", "loadbearing", "research", "Python package", PIP,
      "What a claim asserts, separated from what its derivation consumed.", "/loadbearing/"),
     ("certivl", "certivl", "check", "Python package", PIP,
@@ -582,82 +574,6 @@ per-call total.</p>
 <div class="btnrow">
   <a class="btn default" href="https://github.com/vince-gonzalez/d1bench" rel="noopener">The harness</a>
   <a class="btn" href="https://github.com/vince-gonzalez/d1bench/blob/main/results/FINDINGS.md" rel="noopener">The findings</a>
-  <a class="btn" href="/papers/">The papers</a>
-</div>"""),"mmforge": dict(
-  title="mmforge", tagline="Find the axiom a theorem did not need.",
-  lede="Finds a theorem that pays for an axiom it does not need, then builds "
-       "the proof that removes the dependence and checks it.",
-  cta=[("Install it", "https://pypi.org/project/mmforge/"),
-       ("Source", "https://github.com/vince-gonzalez/mmforge"),
-       ("The papers", "/papers/")],
-  herometa="<b>0.2.0</b> &middot; <code>pip install mmforge</code> &middot; "
-           "MIT &middot; eight pull requests merged into set.mm",
-  steps=[("Install it",
-          "<code>pip install mmforge</code>. One entry point, seven "
-          "subcommands."),
-         ("Measure",
-          "<code>mmforge reach set.mm --axiom ax-ac</code> shows what reaches "
-          "an axiom and how each one gets there. <code>impact</code> ranks "
-          "theorems by how many others a repair would free."),
-         ("Build the repair",
-          "The construction half writes the replacement proof and verifies "
-          "it. Eight of the repairs that came out of this loop are merged "
-          "upstream.")],
-  features_title="What it finds",
-  features=[("Three invocations, 583 dependents",
-             "Choice enters set.mm at <code>ac2</code>, <code>axac3</code> and "
-             "<code>zfac</code>. Everything else inherits."),
-            ("The measure-theory tail",
-             "<code>difelsiga</code> says a sigma-algebra is closed under set "
-             "difference. Below it sit 64 results including <b>Bayes' "
-             "theorem</b>, none of which needs choice."),
-            ("Repairs do not add up",
-             "<code>fimact</code> alone frees one theorem; in the stack it "
-             "frees fourteen. Every per-repair figure is a lower bound and "
-             "the tool says so rather than summing them."),
-            ("Conformance",
-             "Round-trips every proof through the compressed format and "
-             "verifies the result."),
-            ("The guard census",
-             "Reads the database's own <code>$j 'avoids'</code> directives "
-             "and checks the declarations are still true."),
-            ("Merged upstream",
-             "Eight pull requests into metamath/set.mm.")],
-  faq=[("Do I need a Metamath install?",
-        "For verification, yes. The analysis reads the database directly."),
-       ("Is this only about the axiom of choice?",
-        "No &mdash; that is the worked example. <code>--axiom</code> takes "
-        "whichever constant you want to trace.")],
-  facts=[("Install", "pip install mmforge"), ("Version", "0.2.0"),
-         ("License", "MIT"), ("Reads", "Metamath databases"),
-         ("Upstream", "8 pull requests merged into set.mm"),
-         ("Source", "vince-gonzalez/mmforge")],
-  body="""
-<h2>What it does</h2>
-<p>Two halves of one loop. The analysis finds a theorem that pays for an
-axiom it does not need; the construction writes the replacement proof and
-checks it.</p>
-<pre><b>pip install mmforge</b>
-mmforge reach      set.mm --axiom ax-ac
-mmforge impact     set.mm --axiom ax-ac --top 40
-mmforge domination set.mm
-mmforge conformance set.mm</pre>
-<h2>The finding it came from</h2>
-<p>set.mm is 47,621 theorems deep. 583 of them reach the axiom of choice and
-<b>three</b> actually invoke it &mdash; everything else inherits. 418 of the 583
-inherit through exactly one step, which means each has a single place where the
-dependence could be removed.</p>
-<p>The lower half of that table is measure theory, which has no business being
-there. <code>difelsiga</code> says a sigma-algebra is closed under set
-difference; below it sit 64 results including <b>Bayes' theorem</b>.</p>
-<h2>Repairs do not add up</h2>
-<p>Fixing one statement frees a count that is not the count you get when you
-fix it alongside the others. <code>fimact</code> alone frees one theorem; in the
-stack it frees fourteen. Every per-repair figure this reports is a lower bound,
-and it says so rather than adding them for you.</p>
-<div class="btnrow">
-  <a class="btn default" href="https://pypi.org/project/mmforge/" rel="noopener">PyPI</a>
-  <a class="btn" href="https://github.com/vince-gonzalez/mmforge" rel="noopener">Source</a>
   <a class="btn" href="/papers/">The papers</a>
 </div>"""),
 
@@ -1449,58 +1365,6 @@ turns out that is most of what a dice tool needs to do.</p>
   <a class="btn default" href="https://dp.f-keys.com" rel="noopener">Open it</a>
 </div>"""),
 
- "fytecraft": dict(
-  title="FyteCraft", tagline="An RTS built around the fight, not the build order.",
-  lede="A real-time strategy game where combat is the game rather than the "
-       "reward for twenty minutes of economy. It is alpha, it says so on the "
-       "front page, and the source is public while that is true.",
-  cta=[("Read the source", "https://github.com/vince-gonzalez/fytecraft.com"),
-       ("What alpha means here", "#it-is-early")],
-  herometa="<b>Alpha</b> &middot; free &middot; source public &middot; "
-           "things are missing and will change",
-  steps=[("Look at it as source",
-          "It is public, and that is currently the honest way in."),
-         ("Understand the inversion",
-          "Most RTS makes you spend the opening building something before "
-          "anything happens. This starts at the part people stayed for."),
-         ("Expect it to change",
-          "Alpha is not a marketing word here.")],
-  features_title="The idea",
-  features=[("The fight is the game",
-             "Not the reward for surviving an economy phase."),
-            ("No build order to memorise",
-             "The opening is not a script you either know or lose to."),
-            ("Real-time",
-             "It is an RTS, with the part people actually replay."),
-            ("Alpha, said out loud",
-             "On the front page, rather than discovered on launch."),
-            ("Public source",
-             "Readable while it is being built, not once it is finished."),
-            ("Free",
-             "There is nothing to buy and nothing to pre-order.")],
-  faq=[("Can I play it right now?",
-        "It is alpha. If you want a finished game, this is not one yet, and "
-        "the page says so rather than letting you find out."),
-       ("Why is the source public?",
-        "Because it is unfinished, and that is the honest state to be "
-        "readable in."),
-       ("Will it cost money later?",
-        "Nothing is being sold and nothing is being promised.")],
-  facts=[("Where","github.com/vince-gonzalez/fytecraft.com"),
-         ("Status","Alpha, and openly so"),("Cost","Free")],
-  body="""
-<h2>What it is</h2>
-<p>A real-time strategy game where combat is the game rather than the reward
-for twenty minutes of economy. Most RTS makes you spend the opening building
-something before anything happens; this starts at the part people stayed for.</p>
-<h2 id="it-is-early">It is early</h2>
-<p>Alpha, and said so on the front page rather than discovered on launch.
-Things are missing, things will change, and the source is public while that is
-true. If you want a finished game this is not one yet.</p>
-<div class="btnrow">
-  <a class="btn default" href="https://github.com/vince-gonzalez/fytecraft.com" rel="noopener">Source</a>
-</div>"""),
-
  "modulign": dict(
   title="Modulign", tagline="A dimensional address grammar for observable reality.",
   facts=[("Where","modulign.org"),("Standard","DAG-OR v3"),
@@ -2261,145 +2125,6 @@ you play.</p>
 <b>5571-1708-8987</b></pre>
 <div class="btnrow">
   <a class="btn default" href="https://www.fortnite.com/@d00b/5571-1708-8987">Play now</a>
-</div>"""),
-
- "wikipolish": dict(
-  title="WikiPolish", tagline="Ten good edits is the hard part. This finds them.",
-  lede="Finding ten good edits is the hard part of contributing to Wikipedia. "
-       "This finds them &mdash; it reads the API, surfaces specific fixable "
-       "things, and you make the edit under your own account.",
-  cta=[("Open WikiPolish", "https://vince-gonzalez.github.io/wikiscout/"),
-       ("Source", "https://github.com/vince-gonzalez/wikiscout")],
-  herometa="<b>Live</b> &middot; browser &middot; nothing to install &middot; "
-           "your own Wikipedia login &middot; reads the public API",
-  steps=[("Open it",
-          "In a browser. There is nothing to install."),
-         ("Get a list of specific fixes",
-          "Not 'go improve an article' &mdash; particular things, in "
-          "particular places, that are wrong or missing."),
-         ("Edit under your own account",
-          "It never edits for you. Your login, your edit, your history.")],
-  features_title="What it does",
-  features=[("It finds the work",
-             "Wanting to contribute is easy. Knowing which ten edits are "
-             "worth making is the part that stops people."),
-            ("Specific, not vague",
-             "A named fix in a named place, rather than a category to "
-             "browse."),
-            ("Reads the public API",
-             "Nothing scraped and nothing cached that should not be."),
-            ("Your account, always",
-             "It does not edit on your behalf. Attribution and "
-             "responsibility stay with you."),
-            ("Nothing to install",
-             "A browser and a Wikipedia login."),
-            ("Public source",
-             "Read what it looks for before you trust what it finds.")],
-  faq=[("Does it edit Wikipedia for me?",
-        "No, and deliberately. Automated editing is somebody else's problem "
-        "to have. It finds the work; you do it under your own account."),
-       ("Do I need a Wikipedia account?",
-        "To make the edits, yes. To look at what it finds, no."),
-       ("Is this a bot?",
-        "No. It reads the public API and shows you a list.")],
-  facts=[("Status","Live"),("Platform","Browser"),("Install","None"),
-         ("Reads","Wikipedia API"),("Account","Your own Wikipedia login")],
-  body="""
-<h2>The problem it solves</h2>
-<p>A new Wikipedia account cannot do much. Ten edits and four days turns it into an
-autoconfirmed one, which is when the encyclopedia starts trusting you. The barrier is not
-the ten edits &mdash; it is finding ten changes you are genuinely sure are improvements,
-in an encyclopedia where being wrong in public is the thing everyone fears.</p>
-
-<h2>What it does</h2>
-<p>Type an article, or press <b>Shuffle</b> and take whatever comes. WikiPolish pulls the
-live text through the Wikipedia API and reads it back to you looking for the small,
-defensible things: grammar, agreement, punctuation, the sentence that says the opposite of
-what it meant.</p>
-<p>Each finding links straight to the edit view for that article, so the fix happens on
-Wikipedia in your own account, under your own name, with your own judgement. Nothing is
-edited for you.</p>
-
-<h2>It counts</h2>
-<p><b>Log Edit</b> records the ones you actually made, so ten stops being a number you are
-trying to remember and becomes a number you can see. <b>Next Article</b> keeps the queue
-moving when one turns out to be already clean.</p>
-
-<div class="btnrow">
-  <a class="btn default" href="https://vince-gonzalez.github.io/wikiscout/">Open WikiPolish</a>
-  <a class="btn" href="https://github.com/vince-gonzalez/wikiscout">Source</a>
-</div>"""),
-
- "leadseer": dict(
-  title="LeadSeer", tagline="Which businesses near you have no website at all?",
-  lede="Answers one question: which businesses near you have no website at "
-       "all. It is archived, it works, and it runs from source with your own "
-       "Google Places key.",
-  cta=[("Get the source", "https://github.com/vince-gonzalez/LeadSeer"),
-       ("What archived means", "#archived")],
-  herometa="<b>Archived, working</b> &middot; Node 18+ and Electron &middot; "
-           "needs your own Google Places API key &middot; run from source",
-  steps=[("Clone it and install",
-          "Node 18 or newer, plus Electron."),
-         ("Add a Google Places API key",
-          "Your own. There is no shared key and no service in the middle."),
-         ("Search an area",
-          "It comes back with the businesses that have no website &mdash; "
-          "which is the list, because everyone else already has one.")],
-  features_title="What it does",
-  features=[("One question, answered",
-             "Not a CRM, not a pipeline, not a dashboard. Which businesses "
-             "have no site."),
-            ("Your key, your quota",
-             "Nothing is proxied through anybody. You bring the Places key "
-             "and you own the usage."),
-            ("Desktop, via Electron",
-             "It runs on your machine."),
-            ("Archived and honest about it",
-             "The repository is archived. It works; it is not being "
-             "developed."),
-            ("Source-only",
-             "There is no installer, and the page does not pretend there is."),
-            ("Useful as-is",
-             "Archived is not broken. It answers the question it was built "
-             "for.")],
-  faq=[("Is this maintained?",
-        "No. It is archived and the page says so rather than letting you find "
-        "out after installing it."),
-       ("Do I need to pay Google?",
-        "You need a Places API key, and its usage is billed to you by Google "
-        "under their terms."),
-       ("Is there a packaged download?",
-        "No. Run it from source.")],
-  facts=[("Status","Archived, working"),("Runtime","Node 18+, Electron"),
-         ("Needs","A Google Places API key"),("Install","Run from source"),
-         ("Source","vince-gonzalez/LeadSeer")],
-  body="""
-<h2>What it does</h2>
-<p>Search a place and a trade &mdash; plumbers in Toledo, salons in Sarasota, and
-LeadSeer asks the Google Places API for every match, then keeps only the ones whose record
-has no website on it.</p>
-<p>That absence is the whole qualification. A business with no website cannot already have
-a web designer, which makes it the shortest possible answer to "who would actually take
-this call". Everything else about lead lists is guessing; this is a field that is either
-empty or not.</p>
-
-<h2>What comes back</h2>
-<p>Name, phone, address and a Google Maps link for each result, with the ones missing a
-website surfaced first. Searches are kept in a local history so you can return to a town
-without paying for the same lookups twice, and the list exports to a file.</p>
-
-<h2>The key is yours</h2>
-<p>LeadSeer has no server and no account. It calls Google Places with <b>your</b> API key,
-stored in a local config, so the quota and the billing are yours and nothing routes through
-anyone else. That is also the catch: without a key it cannot search at all.</p>
-
-<h2>Archived, and honest about it</h2>
-<p>It works and it is not being developed. There has never been a packaged installer &mdash;
-it runs from source with Node and Electron. The code stays readable because a tool that
-answers a real question is worth keeping.</p>
-<div class="btnrow">
-  <a class="btn default" href="https://github.com/vince-gonzalez/LeadSeer">Get the source</a>
 </div>"""),
 
  "plumhud": dict(
@@ -3570,9 +3295,6 @@ and no registration step.</p>
 <table class="facts">
 <tr><th>gonzalgo</th><td><code>pip install gonzalgo</code>. Axiom
 provenance for Lean 4 and Metamath. Apache-2.0.</td></tr>
-<tr><th>mmforge</th><td><code>pip install mmforge</code>. Find avoidable
-axiom dependencies in Metamath, and build the proofs that remove
-them.</td></tr>
 <tr><th>loadbearing</th><td><code>pip install loadbearing</code>. What a
 claim asserts, separated from what its derivation consumed.</td></tr>
 <tr><th>axsent</th><td><code>pip install axsent</code>. What a formal
@@ -4598,8 +4320,6 @@ APP_CATEGORY = {
     "pixelstaff": "MultimediaApplication",
     "qv": "UtilitiesApplication",
     "micdrop": "GameApplication",
-    "wikipolish": "UtilitiesApplication",
-    "leadseer": "BusinessApplication",
     "plumhud": "UtilitiesApplication",
     "streamsniper": "MultimediaApplication",
     "moonbeam": "DeveloperApplication",

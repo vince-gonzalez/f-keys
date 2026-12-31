@@ -153,8 +153,7 @@ BOAST_COUNTS = [
     # counts recited as achievement
     # A bare number plus a noun is not a boast on its own: the intake
     # form offers "Online Store (up to 20 products)", which is a
-    # customer's store, and ROADMAP.md says "8 of 22 products are not
-    # shipped", which is self-critical. Only a possessive frame counts.
+    # customer's store. Only a possessive frame counts.
     (r"(?i)\b(?:my|our|his) \d{2,}\+? (?:packages|products|repos|deposits|works)\b", 3, 1),
     (r"(?i)\b\d{2,}\+? (?:packages|products) (?:across|shipped|published|live on)\b", 3, 1),
     (r"(?i)\b(?:forty-seven|fifty-six|thirty-five|twenty-eight|nineteen|nine) (?:packages|works|deposits|servers|merges|pull requests)\b", 3, 1),

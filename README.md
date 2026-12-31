@@ -22,7 +22,7 @@ the site, the products it lists, and the tools that keep the two honest.
 |---|---|
 | `index.html`, `*.html`, `win98.css` | the site, generated |
 | `keyj/`, `moonbeam/`, `plumhud/`, `streamsniper/` | shipping products, each with its own README |
-| `leadseer/`, `pixelstaff/`, `qv/`, `remapwrap/`, `micdrop/`, `wikipolish/` | product pages |
+| `pixelstaff/`, `qv/`, `remapwrap/`, `micdrop/` | product pages |
 | `gonzalgo/`, `papers/` | the indexes and the deposited work |
 | `log/`, `status/` | the working log and the measured numbers |
 | `tools/` | everything that builds or checks the above |

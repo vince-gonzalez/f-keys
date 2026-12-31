@@ -242,15 +242,15 @@ var MOVED = {
   "/developers.html": "/",
   "/directory/": "/#businesses",
   "/fundoge/": "https://dogefundme.com",
-  "/fytecraft/": "https://github.com/vince-gonzalez/fytecraft.com",
+  "/fytecraft/": "/",
   "/games.html": "/",
   "/hardware.html": "/",
   "/ishihara/": "https://github.com/vince-gonzalez/ishihara",
   "/keyjockey/": "https://www.npmjs.com/package/keyjockey",
-  "/leadseer/": "https://github.com/vince-gonzalez/LeadSeer",
+  "/leadseer/": "/",
   "/legible/": "https://github.com/vince-gonzalez/typefloor",
   "/loadbearing/": "https://github.com/vince-gonzalez/loadbearing",
-  "/mmforge/": "https://github.com/vince-gonzalez/mmforge",
+  "/mmforge/": "/",
   "/modulign/": "https://modulign.org",
   "/moonbeam/": "https://github.com/vince-gonzalez/f-keys/tree/main/moonbeam",
   "/openapi-drift/": "https://github.com/vince-gonzalez/openapi-drift",
@@ -277,7 +277,7 @@ var MOVED = {
   "/tools.html": "/",
   "/trailer-load/": "https://trailer-load.com/programs/",
   "/training.html": "/",
-  "/wikipolish/": "https://github.com/vince-gonzalez/wikiscout",
+  "/wikipolish/": "/",
   "/work.html": "/"
 };
 

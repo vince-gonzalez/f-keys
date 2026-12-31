@@ -88,30 +88,6 @@
   "group": "play"
  },
  {
-  "name": "FyteCraft",
-  "kind": "Game",
-  "status": "Alpha",
-  "text": "An RTS built around combat rather than base-building. Early, and openly so.",
-  "href": "https://github.com/vince-gonzalez/fytecraft.com",
-  "group": "play"
- },
- {
-  "name": "WikiPolish",
-  "kind": "Web tool",
-  "status": "Ready",
-  "text": "Grammar scout for Wikipedia. Finds a first edit nobody will revert.",
-  "href": "/wikipolish/",
-  "group": "tools"
- },
- {
-  "name": "LeadSeer",
-  "kind": "Desktop tool",
-  "status": "Needs setup",
-  "text": "Finds the local businesses that still have no website.",
-  "href": "/leadseer/",
-  "group": "tools"
- },
- {
   "name": "PlumHUD",
   "kind": "Python package",
   "status": "pip install",
@@ -173,14 +149,6 @@
   "status": "Published",
   "text": "Which Cloudflare D1 write strategy wins, and which of its limits stops you first. Measured, not cited.",
   "href": "/d1bench/",
-  "group": "research"
- },
- {
-  "name": "mmforge",
-  "kind": "Python package",
-  "status": "pip install",
-  "text": "Find avoidable axiom dependencies in Metamath, and build the proofs that remove them.",
-  "href": "/mmforge/",
   "group": "research"
  },
  {

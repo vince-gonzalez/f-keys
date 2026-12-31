@@ -155,11 +155,10 @@ GITHUB_REPOS = [
     "vince-gonzalez/poticas", "vince-gonzalez/5best2buy.com",
     "vince-gonzalez/trailer-load.com", "vince-gonzalez/tipstreams.com",
     "vince-gonzalez/prompt-game", "vince-gonzalez/daisupop", "vince-gonzalez/qv",
-    "vince-gonzalez/fytecraft.com", "vince-gonzalez/modulign.org",
-    "vince-gonzalez/Moonbeam-NerdMiner",
+    "vince-gonzalez/modulign.org",
     "vince-gonzalez/gonzalgo", "vince-gonzalez/certivl",
-    "vince-gonzalez/ishihara", "vince-gonzalez/mmforge",
-    "vince-gonzalez/apriori", "vince-gonzalez/loadbearing",
+    "vince-gonzalez/ishihara", 
+    "vince-gonzalez/loadbearing",
     "vince-gonzalez/certified-covers", "vince-gonzalez/epistemend.org",
     "vince-gonzalez/openapi-drift", "vince-gonzalez/changewatch",
     "vince-gonzalez/typefloor", "vince-gonzalez/contrast-gate",
@@ -169,8 +168,7 @@ GITHUB_REPOS = [
     # repository count on the page was 29 against 35 on the account. The
     # last of them is the profile README, which is a public repository
     # like any other and is counted as one.
-    "vince-gonzalez/LeadSeer", "vince-gonzalez/dogefundme.com",
-    "vince-gonzalez/wikiscout", "vince-gonzalez/the-record",
+    "vince-gonzalez/dogefundme.com",
     "vince-gonzalez/independent-us-food-makers",
     "vince-gonzalez/vince-gonzalez",
 ]
